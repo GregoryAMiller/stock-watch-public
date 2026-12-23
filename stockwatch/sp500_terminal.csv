@@ -1,0 +1,3 @@
+company,last_bar,value,reason,source
+SIVB,2023-03-09,0,"Silicon Valley Bank was closed by its regulator on 2023-03-10, the day after its last bar; the shares were halted and holders were left with close to nothing","The lead's general knowledge of the failure, unverified; the last bar is in data/model/q2_ended_early_2026-12-18.csv. Zero is the cautious value: the true one was a small positive amount on the over-the-counter market"
+FRC,2023-04-28,0,"First Republic Bank was closed by its regulator on 2023-05-01, the next trading day after its last bar, and sold to JPMorgan with nothing for shareholders","The lead's general knowledge of the failure, unverified; the last bar is in data/model/q2_ended_early_2026-12-18.csv"

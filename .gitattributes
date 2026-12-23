@@ -1,0 +1,3 @@
+# Keep every file byte-for-byte as it is on disk: no line-ending conversion.
+# The graded assignment files and the test fixtures must not change in a fresh clone.
+* -text

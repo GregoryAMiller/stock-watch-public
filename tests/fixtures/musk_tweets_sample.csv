@@ -1,0 +1,8 @@
+text,type,created_at,tweet_id
+example post one,Reply,24-01-25 1:16,'1882553086138634445'
+example post two,Tweet,03-11-24 6:22,1.85E+18
+example post three,Tweet,03-11-24 6:22,'1852914164093550795'
+example post three again,Reply,01-01-25 12:00,'1852914164093550795'
+RT @example: example post four,Tweet,02-01-25 10:00,1853179959164207471
+example post outside,Tweet,01-01-20 12:00,1.85E+18
+example post none,Tweet,01-01-20 12:00,1234567890

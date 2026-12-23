@@ -1,0 +1,1503 @@
+alias,company,cik,from,to,phrase,decision,reason
+20230930 dk butterfly 1,BBBY,0000886158,,,20230930-DK-Butterfly-1,keep,the SEC name
+3m,MMM,0000066740,,,3M,keep,the SEC name
+3m health care,SOLV,0001964738,,2024-02-09,3M Health Care,keep,the SEC name
+abbott laboratories,ABT,0000001800,,,Abbott Laboratories,keep,the SEC name
+abbvie,ABBV,0001551152,,,AbbVie,keep,the SEC name
+abiomed,ABMD,0000815094,,,Abiomed,keep,the SEC name
+accenture,ACN,0001467373,,2026-12-17,Accenture,keep,the SEC name
+accenture,ACN,0001467373,,,Accenture,keep,the SEC name
+ace,CB,0000896159,,2016-01-15,ACE,drop,a common word
+actavis,AGN,0001578845,,2013-07-30,Actavis,keep,the SEC name
+actavis,AGN,0001578845,,2015-06-14,Actavis,keep,the SEC name
+activision,ATVI,0000718877,,2008-07-06,Activision,keep,the SEC name
+activision blizzard,ATVI,0000718877,,,Activision Blizzard,keep,the SEC name
+acuity brands,AYI,0001144215,,2025-04-17,Acuity Brands,keep,the SEC name
+acuity de,AYI,0001144215,,,Acuity INC. (DE),keep,the SEC name
+adobe,ADBE,0000796343,,,Adobe,keep,the SEC name
+adobe systems,ADBE,0000796343,,2018-10-03,Adobe Systems,keep,the SEC name
+adt,ADT,0001546640,,,ADT,keep,"the SEC name, an acronym"
+advance auto parts,AAP,0001158449,,,Advance Auto Parts,keep,the SEC name
+advanced micro devices,AMD,0000002488,,,Advanced Micro Devices,keep,the SEC name
+aes,AES,0000874761,,2005-01-11,AES,keep,"the SEC name, an acronym"
+aes,AES,0000874761,,,AES,keep,"the SEC name, an acronym"
+aetna,AET,0001122304,,,Aetna,keep,the SEC name
+aetna u s healthcare,AET,0001122304,,2000-11-30,Aetna U S Healthcare,keep,the SEC name
+affiliated managers,AMG,0001004434,,2013-09-20,Affiliated Managers,keep,the SEC name
+affiliated managers,AMG,0001004434,,,Affiliated Managers,keep,the SEC name
+aflac,AFL,0000004977,,,Aflac,keep,the SEC name
+agilent technologies,A,0001090872,,2019-09-16,Agilent Technologies,keep,the SEC name
+agilent technologies,A,0001090872,,,Agilent Technologies,keep,the SEC name
+agl resources,GAS,0001004155,,2016-07-11,AGL Resources,keep,the SEC name
+air products and chemicals,APD,0000002969,,2022-04-07,AIR Products & Chemicals,keep,the SEC name
+air products and chemicals,APD,0000002969,,,Air Products & Chemicals,keep,the SEC name
+airbnb,ABNB,0001559720,,2026-12-17,Airbnb,keep,the SEC name
+airbnb,ABNB,0001559720,,,Airbnb,keep,the SEC name
+airgas,ARG,0000804212,,,Airgas,keep,the SEC name
+akamai technologies,AKAM,0001086222,,,Akamai Technologies,keep,the SEC name
+alaska air,ALK,0000766421,,2012-05-18,Alaska AIR,keep,the SEC name
+alaska air,ALK,0000766421,,,Alaska AIR,keep,the SEC name
+albemarle,ALB,0000915913,,,Albemarle,keep,the SEC name
+alcoa,AA_2016,0000004281,,2014-10-03,Alcoa,keep,the SEC name
+alcoa,AA_2016,0000004281,,2016-10-27,Alcoa,keep,the SEC name
+alcoa,ARNC_2020,0000004281,,2014-10-03,Alcoa,keep,the SEC name
+alcoa,ARNC_2020,0000004281,,2016-10-27,Alcoa,keep,the SEC name
+alcoa,HWM,0000004281,,2014-10-03,Alcoa,keep,the SEC name
+alcoa,HWM,0000004281,,2016-10-27,Alcoa,keep,the SEC name
+alexandria real estate equities,ARE,0001035443,,2019-08-09,Alexandria Real Estate Equities,keep,the SEC name
+alexandria real estate equities,ARE,0001035443,,2026-12-17,Alexandria Real Estate Equities,keep,the SEC name
+alexandria real estate equities,ARE,0001035443,,,Alexandria Real Estate Equities,keep,the SEC name
+alexion pharmaceuticals,ALXN,0000899866,,2018-06-28,Alexion Pharmaceuticals,keep,the SEC name
+alexion pharmaceuticals,ALXN,0000899866,,,Alexion Pharmaceuticals,keep,the SEC name
+align technology,ALGN,0001097149,,,Align Technology,keep,the SEC name
+allegion,ALLE,0001579241,,,Allegion,keep,the SEC name
+allergan,AGN,0001578845,,,Allergan,keep,the SEC name
+alliance data systems,ADS,0001101215,,2022-03-23,Alliance Data Systems,keep,the SEC name
+alliant energy,LNT,0000352541,,2026-12-18,Alliant Energy,keep,the SEC name
+alliant energy,LNT,0000352541,,,Alliant Energy,keep,the SEC name
+allied signal,HON,0000773840,,1994-08-15,Allied Signal,keep,the SEC name
+alliedsignal,HON,0000773840,,1999-11-12,Alliedsignal,keep,the SEC name
+allstate,ALL,0000899051,,,Allstate,keep,the SEC name
+alpha industries,SWKS,0000004127,,2002-06-17,Alpha Industries,keep,the SEC name
+alphabet,GOOG,0001652044,,,Alphabet,keep,the SEC name
+alphabet,GOOGL,0001652044,,,Alphabet,keep,the SEC name
+altaba,YHOO,0001011006,,,Altaba,keep,the SEC name
+altria,MO,0000764180,,2006-02-07,Altria,keep,the SEC name
+altria,MO,0000764180,,,Altria,keep,the SEC name
+aluminum of america,AA_2016,0000004281,,1999-01-04,Aluminum CO OF America,keep,the SEC name
+aluminum of america,ARNC_2020,0000004281,,1999-01-04,Aluminum CO OF America,keep,the SEC name
+aluminum of america,HWM,0000004281,,1999-01-04,Aluminum CO OF America,keep,the SEC name
+amazon,AMZN,0001018724,,,,keep,added by hand: the SEC name is Amazon Com
+amazon com,AMZN,0001018724,,,Amazon COM,keep,the SEC name
+amazon holdco,AMTM,0002011286,,2024-09-18,Amazon Holdco,keep,the SEC name
+amb property,PLD,0001045609,,2011-06-03,AMB Property,keep,the SEC name
+amcor,AMCR,0001748790,,,Amcor,keep,the SEC name
+amentum,AMTM,0002011286,,,Amentum,keep,the SEC name
+amerada hess,HES,0000004447,,2006-05-01,Amerada Hess,keep,the SEC name
+ameren,AEE,0001002910,,,Ameren,keep,the SEC name
+american airlines,AAL,0000006201,,,American Airlines,keep,the SEC name
+american electric power,AEP,0000004904,,2002-01-10,American Electric Power,keep,the SEC name
+american electric power,AEP,0000004904,,,American Electric Power,keep,the SEC name
+american express,AXP,0000004962,,,American Express,keep,the SEC name
+american express financial,AMP,0000820027,,2005-07-26,American Express Financial,keep,the SEC name
+american express financial advisors,AMP,0000820027,,2003-03-10,American Express Financial Advisors,keep,the SEC name
+american international,AIG,0000005272,,2021-02-10,American International,keep,the SEC name
+american international,AIG,0000005272,,,American International,keep,the SEC name
+american tower,AMT,0001053507,,,American Tower,keep,the SEC name
+american tower systems,AMT,0001053507,,1998-05-08,American Tower Systems,keep,the SEC name
+american water works,AWK,0001410636,,,American Water Works,keep,the SEC name
+ameriprise financial,AMP,0000820027,,,Ameriprise Financial,keep,the SEC name
+amerisource bergen,COR,0001140859,,2001-10-09,Amerisource Bergen,keep,the SEC name
+amerisourcebergen,COR,0001140859,,2023-08-15,Amerisourcebergen,keep,the SEC name
+ametek,AME,0001037868,,,Ametek INC/,keep,the SEC name
+amgen,AMGN,0000318154,,,Amgen,keep,the SEC name
+amphenol,APH,0000820313,,,Amphenol,keep,the SEC name
+amr,AAL,0000006201,,2013-12-08,AMR,keep,"the SEC name, an acronym"
+amvescap london,IVZ,0000914208,,1999-12-17,Amvescap /LONDON/,keep,the SEC name
+amvescap london,IVZ,0000914208,,2007-05-24,Amvescap PLC/LONDON/,keep,the SEC name
+anadarko petroleum,APC,0000773910,,,Anadarko Petroleum,keep,the SEC name
+analog devices,ADI,0000006281,,,Analog Devices,keep,the SEC name
+andeavor,ANDV,0000050104,,2018-10-10,Andeavor,keep,the SEC name
+andeavor,ANDV,0000050104,,,Andeavor,keep,the SEC name
+ansys,ANSS,0001013462,,,Ansys,keep,the SEC name
+anthem,ELV,0001156039,,2004-11-30,Anthem,drop,a common word (national anthem)
+anthem,ELV,0001156039,,2022-06-24,Anthem,drop,a common word (national anthem)
+aol time warner,TWX,0001105705,,2003-10-13,AOL Time Warner,keep,the SEC name
+aon,AON,0000315293,,2012-04-02,AON,keep,"the SEC name, an acronym"
+aon,AON,0000315293,,,Aon,keep,the SEC name
+apa,APA,0001841666,,,APA,drop,"also Austria Presse Agentur, a news agency, and the American Psychological Association"
+apa corp,APA,0001841666,,,APA,keep,the SEC's full name; the short form 'apa' is dropped
+apache,APA,0000006769,,,Apache,drop,the Apache software foundation and the helicopter
+apache corp,APA,0000006769,,,Apache,keep,the SEC's full name; the short form 'apache' is dropped
+apartment investment and management,AIV,0000922864,,,Apartment Investment & Management,keep,the SEC name
+apollo global management,APO,0001858681,,,Apollo Global Management,keep,the SEC name
+apple,AAPL,0000320193,,2019-08-05,Apple,keep,in GDELT's organizations field Apple is the company
+apple,AAPL,0000320193,,,Apple,keep,in GDELT's organizations field Apple is the company
+apple computer,AAPL,0000320193,,2007-01-04,Apple Computer,keep,the SEC name
+apple computer fa,AAPL,0000320193,,1997-07-28,Apple Computer INC/ FA,keep,the SEC name
+applied materials,AMAT,0000006951,,,Applied Materials,keep,the SEC name
+applovin,APP,0001751008,,2026-11-24,Applovin,keep,the SEC name
+applovin,APP,0001751008,,,AppLovin,keep,the SEC name
+aptiv,APTV,0001521332,,,Aptiv,keep,the SEC name
+aptiv,DLPH_2017,0001521332,,,Aptiv,keep,the SEC name
+arch capital,ACGL,0000947484,,2005-03-10,Arch Capital,keep,the SEC name
+arch capital,ACGL,0000947484,,,Arch Capital,keep,the SEC name
+archer daniels midland,ADM,0000007084,,2019-05-07,Archer Daniels Midland,keep,the SEC name
+archer daniels midland,ADM,0000007084,,2026-12-11,Archer-Daniels-Midland,keep,the SEC name
+archer daniels midland,ADM,0000007084,,,Archer-Daniels-Midland,keep,the SEC name
+arconic,AA_2016,0000004281,,2020-03-26,Arconic,keep,the SEC name
+arconic,ARNC_2020,0000004281,,2020-03-26,Arconic,keep,the SEC name
+arconic,HWM,0000004281,,2020-03-26,Arconic,keep,the SEC name
+arctic jersey,AMCR,0001748790,,2018-10-12,Arctic Jersey,keep,the SEC name
+ares management,ARES,0001176948,,2018-11-26,Ares Management,keep,the SEC name
+ares management,ARES,0001176948,,,Ares Management,keep,the SEC name
+arista networks,ANET,0001596532,,,Arista Networks,keep,the SEC name
+aristotle,ESRX,0001532063,,2011-11-17,Aristotle,drop,a person; a code name of Express Scripts' for a month
+arthur j gallagher,AJG,0000354190,,,Arthur J. Gallagher,keep,the SEC name
+assurant,AIZ,0001267238,,2019-08-22,Assurant,keep,the SEC name
+assurant,AIZ,0001267238,,,Assurant,keep,the SEC name
+at and t,T,0000732717,,,AT&T,keep,the SEC name
+at and t comcast,CMCSA,0001166691,,2002-11-18,AT&T Comcast,keep,the SEC name
+atmos energy,ATO,0000731802,,,Atmos Energy,keep,the SEC name
+autodesk,ADSK,0000769397,,2019-09-25,Autodesk,keep,the SEC name
+autodesk,ADSK,0000769397,,,Autodesk,keep,the SEC name
+automatic data processing,ADP,0000008670,,,Automatic Data Processing,keep,the SEC name
+autonation,AN,0000350698,,2009-08-06,Autonation,keep,the SEC name
+autonation,AN,0000350698,,,Autonation,keep,the SEC name
+autozone,AZO,0000866787,,2026-12-18,Autozone,keep,the SEC name
+autozone,AZO,0000866787,,,Autozone,keep,the SEC name
+avago technologies,AVGO,0001441634,,,Avago Technologies,keep,the SEC name
+avalon bay communities,AVB,0000915912,,1998-10-05,Avalon BAY Communities,keep,the SEC name
+avalonbay communities,AVB,0000915912,,,Avalonbay Communities,keep,the SEC name
+avery dennison,AVY,0000008818,,2011-03-17,Avery Dennison,keep,the SEC name
+avery dennison,AVY,0000008818,,,Avery Dennison,keep,the SEC name
+axon enterprise,AXON,0001069183,,,Axon Enterprise,keep,the SEC name
+baker hughes,BHI_2017,0000808362,,2017-06-30,Baker Hughes,keep,the SEC name
+baker hughes,BHI_2017,0000808362,,,Baker Hughes,keep,the SEC name
+baker hughes,BKR,0001701605,,,Baker Hughes,keep,the SEC name
+baker hughes a ge,BHI_2017,0000808362,,2020-04-13,Baker Hughes a GE,keep,the SEC name
+baker hughes a ge,BKR,0001701605,,2019-10-10,Baker Hughes a GE,keep,the SEC name
+ball,BALL,0000009389,,,Ball,drop,a common noun and surname
+ball corp,BALL,0000009389,,,Ball,keep,the SEC's full name; the short form 'ball' is dropped
+ball corporation,BALL,0000009389,,,,keep,added by hand: the full name; 'ball' is dropped
+bank of america,BAC,0000070858,,,Bank OF America,keep,the SEC name
+bank of new york mellon,BNY,0001390777,,,Bank of New York Mellon,keep,the SEC name
+bankamerica,BAC,0000070858,,1999-04-23,Bankamerica,keep,the SEC name
+bard c r,BCR,0000009892,,,Bard C R,keep,the SEC name
+bath and body works,BBWI,0000701985,,,Bath & Body Works,keep,the SEC name
+bath and body works,LB_2021,0000701985,,,Bath & Body Works,keep,the SEC name
+baxalta,BXLT,0001620546,,,Baxalta,keep,the SEC name
+baxter international,BAX,0000010456,,,Baxter International,keep,the SEC name
+bay apartment communities,AVB,0000915912,,1998-06-01,BAY Apartment Communities,keep,the SEC name
+bb and t,TFC,0000092230,,2019-12-06,BB&T,keep,the SEC name
+bear newco,BKR,0001701605,,2017-05-30,Bear Newco,keep,the SEC name
+becton dickinson,BDX,0000010795,,,Becton Dickinson,keep,the SEC name
+bed bath and beyond,BBBY,0000886158,,2023-09-19,BED Bath & Beyond,keep,the SEC name
+bell atlantic,VZ,0000732712,,2000-09-13,Bell Atlantic,keep,the SEC name
+berkley w r,WRB,0000011544,,,Berkley W R,keep,the SEC name
+berkshire hathaway,BRK.B,0001067983,,,Berkshire Hathaway,keep,the SEC name
+best buy,BBY,0000764478,,,Best BUY,keep,"two words, the retailer"
+bio rad laboratories,BIO,0000012208,,2018-06-18,BIO RAD Laboratories,keep,the SEC name
+bio rad laboratories,BIO,0000012208,,,Bio-Rad Laboratories,keep,the SEC name
+bio techne,TECH,0000842023,,,Bio-Techne,keep,the SEC name
+biogen,BIIB,0000875045,,,Biogen,keep,the SEC name
+biogen idec,BIIB,0000875045,,2007-04-25,Biogen Idec,keep,the SEC name
+biogen idec,BIIB,0000875045,,2015-03-20,Biogen Idec,keep,the SEC name
+blackrock,BLK,0001364742,,2024-09-25,BlackRock,keep,the SEC name
+blackrock,BLK,0001364742,,2006-10-04,BlackRock,keep,the SEC name
+blackrock,BLK,0002012383,,2026-12-09,BlackRock,keep,the SEC name
+blackrock,BLK,0002012383,,,BlackRock,keep,the SEC name
+blackrock finance,BLK,0001364742,,,BlackRock Finance,keep,the SEC name
+blackrock funding,BLK,0002012383,,2024-10-01,BlackRock Funding,keep,the SEC name
+blackstone,BX,0001393818,,2021-08-05,Blackstone,keep,the SEC name
+blackstone,BX,0001393818,,2022-04-07,Blackstone,keep,the SEC name
+blackstone,BX,0001393818,,,Blackstone,keep,the SEC name
+blackstone l p,BX,0001393818,,2019-06-28,Blackstone Group L.P.,keep,the SEC name
+block,XYZ,0001512673,,,Block,drop,a common word
+block inc,XYZ,0001512673,,,Block,keep,the SEC's full name; the short form 'block' is dropped
+bloom energy,BE,0001664703,,,Bloom Energy,keep,the SEC name
+boeing,BA,0000012927,,,Boeing,keep,the SEC name
+booking,BKNG,0001075531,,,Booking,drop,a common word
+booking holdings,BKNG,0001075531,,,,keep,added by hand: the full name; 'booking' is dropped
+booking holdings inc,BKNG,0001075531,,,Booking,keep,the SEC's full name; the short form 'booking' is dropped
+borg warner automotive,BWA,0000908255,,2000-02-15,Borg Warner Automotive,keep,the SEC name
+borgwarner,BWA,0000908255,,,Borgwarner,keep,the SEC name
+boston properties,BXP,0001037540,,2024-06-20,Boston Properties,keep,the SEC name
+boston scientific,BSX,0000885725,,,Boston Scientific,keep,the SEC name
+bread financial,ADS,0001101215,,,Bread Financial,keep,the SEC name
+brighthouse financial,BHF,0001685040,,,Brighthouse Financial,keep,the SEC name
+bristol myers squibb,BMY,0000014272,,,Bristol Myers Squibb,keep,the SEC name
+broadcom,AVGO,0001649338,,2018-04-03,Broadcom,keep,the SEC name
+broadcom,AVGO,0001730168,,2018-03-09,Broadcom,keep,the SEC name
+broadcom,AVGO,0001730168,,,Broadcom,keep,the SEC name
+broadcom,BRCM,0001054374,,,Broadcom,keep,the SEC name
+broadcom pte,AVGO,0001649338,,,Broadcom Pte.,keep,the SEC name
+broadridge financial solutions,BR,0001383312,,2007-03-21,Broadridge Financial Solutions,keep,the SEC name
+broadridge financial solutions,BR,0001383312,,2026-12-09,Broadridge Financial Solutions,keep,the SEC name
+broadridge financial solutions,BR,0001383312,,,Broadridge Financial Solutions,keep,the SEC name
+brookfield property reit,GGP,0001496048,,,Brookfield Property Reit,keep,the SEC name
+brown and brown,BRO,0000079282,,2017-11-03,Brown & Brown,keep,the SEC name
+brown and brown,BRO,0000079282,,2017-11-13,Brown & Brown,keep,the SEC name
+brown and brown,BRO,0000079282,,,Brown & Brown,keep,the SEC name
+brown forman,BF.B,0000014693,,,Brown Forman,keep,the SEC name
+bsg,BR,0001383312,,2006-12-19,BSG,keep,"the SEC name, an acronym"
+builders firstsource,BLDR,0001316835,,,Builders FirstSource,keep,the SEC name
+bunge,BG,0001144519,,2020-04-08,Bunge,keep,the SEC name
+bunge global,BG,0001996862,,,Bunge Global,keep,the SEC name
+bungeltd,BG,0001144519,,,Bungeltd,keep,the SEC name
+bxp,BXP,0001037540,,,BXP,keep,"the SEC name, an acronym"
+c h robinson worldwide,CHRW,0001043277,,2019-07-02,C H Robinson Worldwide,keep,the SEC name
+c h robinson worldwide,CHRW,0001043277,,,C. H. Robinson Worldwide,keep,the SEC name
+ca,CA,0000356028,,,CA,drop,an acronym of fewer than three letters
+ca inc,CA,0000356028,,,CA,keep,the SEC's full name; the short form 'ca' is dropped
+cablevision systems,CVC,0001053112,,,Cablevision Systems,keep,the SEC name
+cablevisions system,CVC,0001053112,,1998-03-15,Cablevisions System,keep,the SEC name
+cabot oil and gas,CTRA,0000858470,,2021-09-28,Cabot OIL & GAS,keep,the SEC name
+cadence design systems,CDNS,0000813672,,,Cadence Design Systems,keep,the SEC name
+caesars entertainment,CZR,0001590895,,,Caesars Entertainment,keep,the SEC name
+camden property,CPT,0000906345,,,Camden Property,keep,the SEC name
+cameron international,CAM,0000941548,,,Cameron International,keep,the SEC name
+campbell soup,CPB,0000016732,,2024-11-12,Campbell Soup,keep,the SEC name
+campbells,CPB,0000016732,,,CAMPBELL'S,keep,the SEC name
+canandaigua brands,STZ,0000016918,,2000-01-14,Canandaigua Brands,keep,the SEC name
+canandaigua wine,STZ,0000016918,,1997-01-31,Canandaigua Wine,keep,the SEC name
+capital one financial,COF,0000927628,,,Capital ONE Financial,keep,the SEC name
+capri,CPRI,0001530721,,,Capri,keep,the SEC name
+cardinal distribution,CAH,0000721371,,1994-02-17,Cardinal Distribution,keep,the SEC name
+cardinal health,CAH,0000721371,,2026-12-03,Cardinal Health,keep,the SEC name
+cardinal health,CAH,0000721371,,,Cardinal Health,keep,the SEC name
+carmax,KMX,0001170010,,,Carmax,keep,the SEC name
+carnival,CCL,0000815097,,2026-04-29,Carnival,keep,in the organizations field mostly the cruise line
+carnival,CCL,0000815097,,,Carnival,keep,in the organizations field mostly the cruise line
+carnival cruise lines,CCL,0000815097,,1994-01-21,Carnival Cruise Lines,keep,the SEC name
+carrier global,CARR,0001783180,,,Carrier Global,keep,the SEC name
+carvana,CVNA,0001690820,,,Carvana,keep,the SEC name
+caseys general stores,CASY,0000726958,,,Caseys General Stores,keep,the SEC name
+catalent,CTLT,0001596783,,,Catalent,keep,the SEC name
+caterpillar,CAT,0000018230,,,Caterpillar,keep,the SEC name
+cb richard ellis,CBRE,0001138118,,2011-09-09,CB Richard Ellis,keep,the SEC name
+cb richard ellis services,CBRE,0001138118,,2004-02-17,CB Richard Ellis Services,keep,the SEC name
+cboe,CBOE,0001374310,,2017-10-13,Cboe,keep,the SEC name
+cboe global markets,CBOE,0001374310,,,Cboe Global Markets,keep,the SEC name
+cbre,CBRE,0001138118,,2003-12-05,Cbre,keep,the SEC name
+cbre,CBRE,0001138118,,,Cbre,keep,the SEC name
+cbs,PARA,0000813828,,2019-12-03,CBS,keep,"the SEC name, an acronym"
+cce spinco,LYV,0001335258,,2006-01-10,CCE Spinco,keep,the SEC name
+cdw,CDW,0001402057,,,CDW,keep,"the SEC name, an acronym"
+celanese,CE,0001306830,,,Celanese,keep,the SEC name
+celgene,CELG,0000816284,,,Celgene,keep,the SEC name
+cencora,COR,0001140859,,,Cencora,keep,the SEC name
+centene,CNC,0001071739,,,Centene,keep,the SEC name
+centerpoint energy,CNP,0001130310,,2026-12-02,Centerpoint Energy,keep,the SEC name
+centerpoint energy,CNP,0001130310,,,Centerpoint Energy,keep,the SEC name
+century telephone enterprises,LUMN,0000018926,,1999-05-14,Century Telephone Enterprises,keep,the SEC name
+centurylink,LUMN,0000018926,,2021-01-20,Centurylink,keep,the SEC name
+centurytel,LUMN,0000018926,,2010-11-08,Centurytel,keep,the SEC name
+ceridian hcm,DAY,0001725057,,2024-01-25,Ceridian HCM,keep,the SEC name
+cerner,CERN,0000804753,,2019-07-16,Cerner,keep,the SEC name
+cerner,CERN,0000804753,,,Cerner,keep,the SEC name
+certegy,FIS,0001136893,,2006-02-01,Certegy,keep,the SEC name
+cf industries,CF,0001324404,,,CF Industries,keep,the SEC name
+charles river laboratories,CRL,0001100682,,2000-01-28,Charles River Laboratories,keep,the SEC name
+charles river laboratories international,CRL,0001100682,,2019-05-30,Charles River Laboratories International,keep,the SEC name
+charles river laboratories international,CRL,0001100682,,,Charles River Laboratories International,keep,the SEC name
+charter communications,CHTR,0001091667,,2009-12-15,Charter Communications,keep,the SEC name
+charter communications,CHTR,0001091667,,,Charter Communications,keep,the SEC name
+chase manhattan,JPM,0000019617,,2000-11-21,Chase Manhattan,keep,the SEC name
+chemical banking,JPM,0000019617,,1996-03-28,Chemical Banking,keep,the SEC name
+chesapeake energy,CHK,0000895126,,2024-09-26,Chesapeake Energy,keep,the SEC name
+chesapeake energy,EXE,0000895126,,2024-09-26,Chesapeake Energy,keep,the SEC name
+chevron,CVX,0000093410,,,Chevron,keep,in the organizations field the oil company
+chevrontexaco,CVX,0000093410,,2005-05-04,Chevrontexaco,keep,the SEC name
+chicago mercantile exchange,CME,0001156375,,2007-07-13,Chicago Mercantile Exchange,keep,the SEC name
+chipotle mexican grill,CMG,0001058090,,,Chipotle Mexican Grill,keep,the SEC name
+chubb,CB,0000896159,,,Chubb,keep,the SEC name
+church and dwight,CHD,0000313927,,,Church & Dwight,keep,the SEC name
+ciena,CIEN,0000936395,,,Ciena,keep,the SEC name
+cigna,CI,0000701221,,2018-12-18,Cigna,keep,the SEC name
+cigna,CI,0000701221,,,Cigna,keep,the SEC name
+cigna,CI,0001739940,,2023-02-09,Cigna,keep,the SEC name
+cimarex energy,XEC,0001168054,,,Cimarex Energy,keep,the SEC name
+cincinnati financial,CINF,0000020286,,,Cincinnati Financial,keep,the SEC name
+cintas,CTAS,0000723254,,,Cintas,keep,the SEC name
+cisco systems,CSCO,0000858877,,2011-11-22,Cisco Systems,keep,the SEC name
+cisco systems,CSCO,0000858877,,2026-12-17,Cisco Systems,keep,the SEC name
+cisco systems,CSCO,0000858877,,,Cisco Systems,keep,the SEC name
+citigroup,C,0000831001,,2026-12-18,Citigroup,keep,the SEC name
+citigroup,C,0000831001,,,Citigroup,keep,the SEC name
+citizens communications,FTR,0000020520,,2008-07-20,Citizens Communications,keep,the SEC name
+citizens financial,CFG,0000759944,,2000-02-08,Citizens Financial,keep,the SEC name
+citizens financial,CFG,0000759944,,,Citizens Financial,keep,the SEC name
+citizens utilities,FTR,0000020520,,2000-03-21,Citizens Utilities,keep,the SEC name
+citrix systems,CTXS,0000877890,,,Citrix Systems,keep,the SEC name
+clorox,CLX,0000021076,,2026-12-17,Clorox,keep,the SEC name
+clorox,CLX,0000021076,,,Clorox,keep,the SEC name
+cme,CME,0001156375,,,CME,keep,"the SEC name, an acronym"
+cms energy,CMS,0000811156,,,CMS Energy,keep,the SEC name
+cnx resources,CNX,0001070412,,,CNX Resources,keep,the SEC name
+coach,TPR,0001116132,,2017-10-11,Coach,drop,a common word
+coca cola,KO,0000021344,,,Coca Cola,keep,the SEC name
+coca cola enterprises,CCE,0001491675,,2016-05-25,Coca-Cola Enterprises,keep,the SEC name
+coca cola european partners us,CCE,0001491675,,,Coca-Cola European Partners US,keep,the SEC name
+cognizant technology solutions,CTSH,0001058290,,,Cognizant Technology Solutions,keep,the SEC name
+coherent,COHR,0000820318,,,Coherent,drop,a common word
+coherent corp,COHR,0000820318,,,Coherent,keep,the SEC's full name; the short form 'coherent' is dropped
+coinbase global,COIN,0001679788,,,Coinbase Global,keep,the SEC name
+colgate palmolive,CL,0000021665,,2026-12-04,Colgate Palmolive,keep,the SEC name
+colgate palmolive,CL,0000021665,,,Colgate Palmolive,keep,the SEC name
+columbia hca healthcare,HCA,0000860730,,2000-02-16,Columbia HCA Healthcare CORP/,keep,the SEC name
+columbia healthcare,HCA,0000860730,,1994-03-01,Columbia Healthcare,keep,the SEC name
+columbia pipeline,CPGX,0001629995,,,Columbia Pipeline,keep,the SEC name
+comcast,CMCSA,0001166691,,,Comcast,keep,the SEC name
+comerica,CMA,0000028412,,2025-08-24,Comerica,keep,the SEC name
+comerica,CMA,0000028412,,,Comerica,keep,the SEC name
+comfort systems usa,FIX,0001035983,,2026-12-18,Comfort Systems USA,keep,the SEC name
+comfort systems usa,FIX,0001035983,,,Comfort Systems USA,keep,the SEC name
+computer associates international,CA,0000356028,,2006-01-31,Computer Associates International,keep,the SEC name
+computer sciences government services,CSRA,0001646383,,2015-11-05,Computer Sciences Government Services,keep,the SEC name
+conagra,CAG,0000023217,,2000-06-30,Conagra,keep,the SEC name
+conagra brands,CAG,0000023217,,,Conagra Brands,keep,the SEC name
+conagra foods,CAG,0000023217,,2016-10-21,Conagra Foods,keep,the SEC name
+concho resources,CXO,0001358071,,,Concho Resources,keep,the SEC name
+conco resources,CXO,0001358071,,2006-03-13,Conco Resources,keep,the SEC name
+conocophillips,COP,0001163165,,,Conocophillips,keep,the SEC name
+consol energy,CNX,0001070412,,2017-11-17,Consol Energy,keep,the SEC name
+consolidated edison,ED,0001047862,,,Consolidated Edison,keep,the SEC name
+constellation brands,STZ,0000016918,,2004-05-05,Constellation Brands,keep,the SEC name
+constellation brands,STZ,0000016918,,,Constellation Brands,keep,the SEC name
+constellation energy,CEG,0001868275,,,Constellation Energy,keep,the SEC name
+constellation newholdco,CEG,0001868275,,2021-11-12,Constellation Newholdco,keep,the SEC name
+cooper cameron,CAM,0000941548,,2006-05-16,Cooper Cameron,keep,the SEC name
+cooper companies,COO,0000711404,,2019-06-26,Cooper Companies,keep,the SEC name
+cooper companies,COO,0000711404,,,Cooper Companies,keep,the SEC name
+coors adolph,TAP,0000024545,,2005-02-08,Coors Adolph,keep,the SEC name
+copart,CPRT,0000900075,,,Copart,keep,the SEC name
+corning,GLW,0000024741,,,Corning,keep,"the town is a place, not an organization"
+corning clinical laboratories,DGX,0001022079,,1997-03-19,Corning Clinical Laboratories,keep,the SEC name
+corpay,CPAY,0001175454,,,Corpay,keep,the SEC name
+corporate property investors,SPG,0001063761,,1998-09-25,Corporate Property Investors,keep,the SEC name
+corteva,CTVA,0001755672,,,Corteva,keep,the SEC name
+corvetteporsche,COP,0001163165,,2001-12-07,Corvetteporsche,keep,the SEC name
+costar,CSGP,0001057352,,2019-06-25,Costar,keep,the SEC name
+costar,CSGP,0001057352,,2026-11-16,Costar,keep,the SEC name
+costar,CSGP,0001057352,,,Costar,keep,the SEC name
+costco,COST,0000909832,,,,keep,added by hand: the SEC name is Costco Wholesale
+costco companies,COST,0000909832,,1999-06-29,Costco Companies,keep,the SEC name
+costco wholesale,COST,0000909832,,,Costco Wholesale,keep,the SEC name
+coterra energy,CTRA,0000858470,,,Coterra Energy,keep,the SEC name
+coty,COTY,0001024305,,2013-06-13,Coty INC /,keep,the SEC name
+coty,COTY,0001024305,,,Coty,keep,the SEC name
+crh public,CRH,0000849395,,,CRH Public,keep,the SEC name
+crowdstrike,CRWD,0001535527,,,CrowdStrike,keep,the SEC name
+crown castle,CCI,0001051470,,,Crown Castle,keep,the SEC name
+crown castle international,CCI,0001051470,,2022-07-24,Crown Castle International,keep,the SEC name
+csab,KDP,0001418135,,2007-11-13,Csab,keep,the SEC name
+csc parent,CVC,0001053112,,1998-03-03,CSC Parent,keep,the SEC name
+csra,CSRA,0001646383,,,Csra,keep,the SEC name
+csx,CSX,0000277948,,,CSX,keep,"the SEC name, an acronym"
+cummins,CMI,0000026172,,,Cummins,keep,the SEC name
+cummins engine,CMI,0000026172,,2001-08-29,Cummins Engine,keep,the SEC name
+cvg controlled,EW,0001099800,,2000-01-21,CVG Controlled,keep,the SEC name
+cvs,CVS,0000064803,,2007-03-22,CVS,keep,"the SEC name, an acronym"
+cvs caremark,CVS,0000064803,,2014-09-03,CVS Caremark,keep,the SEC name
+cvs caremark,CVS,0000064803,,2007-05-08,CVS/CAREMARK,keep,the SEC name
+cvs health,CVS,0000064803,,,CVS Health,keep,the SEC name
+danaher,DHR,0000313616,,,Danaher,keep,the SEC name
+darden restaurants,DRI,0000940944,,,Darden Restaurants,keep,the SEC name
+datadog,DDOG,0001561550,,,Datadog,keep,the SEC name
+davita,DVA,0000927066,,2012-11-02,Davita,keep,the SEC name
+davita,DVA,0000927066,,,Davita,keep,the SEC name
+davita healthcare partners,DVA,0000927066,,2016-08-12,Davita Healthcare Partners,keep,the SEC name
+dayforce,DAY,0001725057,,,Dayforce,keep,the SEC name
+dayton hudson,TGT,0000027419,,1999-04-12,Dayton Hudson,keep,the SEC name
+dc holdco,DIS,0001001039,,1996-01-17,DC Holdco,keep,the SEC name
+dean witter discover,MS,0000895421,,1997-05-08,Dean Witter Discover,keep,the SEC name
+deckers outdoor,DECK,0000910521,,,Deckers Outdoor,keep,the SEC name
+deer,DUK,0001326160,,2005-06-22,Deer,drop,a common word
+deere,DE,0000315189,,,Deere,keep,the SEC name
+dell technologies,DELL,0001571996,,2020-01-29,Dell Technologies,keep,the SEC name
+dell technologies,DELL,0001571996,,,Dell Technologies,keep,the SEC name
+delphi automotive,APTV,0001521332,,2017-11-29,Delphi Automotive,keep,the SEC name
+delphi automotive,DLPH_2017,0001521332,,2017-11-29,Delphi Automotive,keep,the SEC name
+delta air lines,DAL,0000027904,,2019-08-08,Delta AIR Lines,keep,the SEC name
+delta air lines,DAL,0000027904,,,Delta AIR Lines,keep,the SEC name
+denali,DELL,0001571996,,2016-07-21,Denali,drop,a place; a code name of Dell's for a few years
+dentsply international,XRAY,0000818479,,2016-02-29,Dentsply International,keep,the SEC name
+dentsply sirona,XRAY,0000818479,,,Dentsply Sirona,keep,the SEC name
+devon energy,DVN,0001090012,,2000-05-31,Devon Energy,keep,the SEC name
+devon energy,DVN,0001090012,,,Devon Energy,keep,the SEC name
+dexcom,DXCM,0001093557,,,Dexcom,keep,the SEC name
+diamond offshore drilling,DO,0000949039,,2017-01-29,Diamond Offshore Drilling,keep,the SEC name
+diamond offshore drilling,DO,0000949039,,,Diamond Offshore Drilling,keep,the SEC name
+diamondback energy,FANG,0001539838,,2026-12-14,Diamondback Energy,keep,the SEC name
+diamondback energy,FANG,0001539838,,,Diamondback Energy,keep,the SEC name
+digital realty,DLR,0001297996,,2026-10-30,Digital Realty,keep,the SEC name
+digital realty,DLR,0001297996,,,Digital Realty,keep,the SEC name
+discover financial services,DFS,0001393612,,,Discover Financial Services,keep,the SEC name
+discovery,DISCA,0001437107,,2022-04-07,Discovery,drop,a common noun and many other bodies; a false match in the samples
+discovery,DISCK,0001437107,,2022-04-07,Discovery,drop,a common noun and many other bodies; a false match in the samples
+discovery,WBD,0001437107,,2022-04-07,Discovery,drop,a common noun and many other bodies; a false match in the samples
+discovery communications,DISCA,0001437107,,2018-03-04,Discovery Communications,keep,the SEC name
+discovery communications,DISCK,0001437107,,2018-03-04,Discovery Communications,keep,the SEC name
+discovery communications,WBD,0001437107,,2018-03-04,Discovery Communications,keep,the SEC name
+dish network,DISH,0001001082,,,Dish Network,keep,the SEC name
+disney,DIS,0001001039,,,,keep,added by hand: the form GDELT writes
+dollar general,DG,0000029534,,,Dollar General,keep,the SEC name
+dollar tree,DLTR,0000935703,,2019-07-12,Dollar Tree,keep,the SEC name
+dollar tree,DLTR,0000935703,,,Dollar Tree,keep,the SEC name
+dollar tree stores,DLTR,0000935703,,2008-03-28,Dollar Tree Stores,keep,the SEC name
+dominion energy,D,0000715957,,2019-10-03,Dominion Energy,keep,the SEC name
+dominion energy,D,0000715957,,,Dominion Energy,keep,the SEC name
+dominion resources,D,0000715957,,2017-05-15,Dominion Resources,keep,the SEC name
+dominos pizza,DPZ,0001286681,,,Dominos Pizza,keep,the SEC name
+doordash,DASH,0001792789,,2021-02-24,DoorDash,keep,the SEC name
+doordash,DASH,0001792789,,2026-12-18,DoorDash,keep,the SEC name
+doordash,DASH,0001792789,,,DoorDash,keep,the SEC name
+dover,DOV,0000029905,,,Dover,drop,a place
+dover corp,DOV,0000029905,,,Dover,keep,the SEC's full name; the short form 'dover' is dropped
+dover corporation,DOV,0000029905,,,,keep,added by hand: the full name; 'dover' is dropped
+dow,DOW,0001751788,,2019-02-12,Dow,drop,mostly the Dow Jones index; Dow Inc matches as 'dow chemical' or its other names
+dow,DOW,0001751788,,2026-12-01,Dow,drop,mostly the Dow Jones index; Dow Inc matches as 'dow chemical' or its other names
+dow,DOW,0001751788,,,DOW,drop,mostly the Dow Jones index; Dow Inc matches as 'dow chemical' or its other names
+dow chemical,DOW,0001751788,,,,keep,"added by hand: Dow Inc's main operating company, the form the news uses"
+dow chemical,DOW_2017,0000029915,,,DOW Chemical,keep,the SEC name
+dow inc,DOW,0001751788,,,DOW,keep,the SEC's full name; the short form 'dow' is dropped
+dowdupont,DD,0001666700,,2019-05-31,DowDuPont,keep,the SEC name
+dr pepper snapple,KDP,0001418135,,2018-07-02,Dr Pepper Snapple,keep,the SEC name
+dte energy,DTE,0000936340,,,DTE Energy,keep,the SEC name
+duke energy,DUK,0001326160,,2006-04-03,Duke Energy,keep,the SEC name
+duke energy,DUK,0001326160,,,Duke Energy,keep,the SEC name
+duke realty,DRE,0000783280,,,Duke Realty,keep,the SEC name
+duke realty investments,DRE,0000783280,,1999-05-03,Duke Realty Investments,keep,the SEC name
+duke weeks realty,DRE,0000783280,,2001-04-17,Duke Weeks Realty,keep,the SEC name
+dun and bradstreet,DNB,0001115222,,,DUN & Bradstreet,keep,the SEC name
+dun and bradstreet,MCO,0001059556,,2000-02-04,DUN & Bradstreet,drop,Moody's name to 2000; Dun & Bradstreet is a separate company since
+dupont de nemours,DD,0001666700,,,DuPont de Nemours,keep,the SEC name
+dupont e i de nemours,DD_2017,0000030554,,2022-11-04,Dupont E I DE Nemours,keep,the SEC name
+duriron,FLS,0000030625,,1997-03-13,Duriron,keep,the SEC name
+dxc technology,DXC,0001688568,,,DXC Technology,keep,the SEC name
+e trade,ETFC,0001015780,,2003-09-30,E Trade,keep,the SEC name
+e trade financial,ETFC,0001015780,,,E Trade Financial,keep,the SEC name
+eastman chemical,EMN,0000915389,,,Eastman Chemical,keep,the SEC name
+eaton,ETN,0001551182,,2012-11-16,Eaton,keep,the SEC name
+eaton,ETN,0001551182,,,Eaton,keep,the SEC name
+ebay,EBAY,0001065088,,,Ebay,keep,the SEC name
+echostar,ECHO,0001415404,,2008-01-11,EchoStar,keep,the SEC name
+echostar,ECHO,0001415404,,,EchoStar,keep,the SEC name
+echostar communications,DISH,0001001082,,2008-01-13,Echostar Communications,keep,the SEC name
+eclair,CZR,0001590895,,2014-09-19,Eclair,drop,a common word
+ecolab,ECL,0000031462,,2015-09-09,Ecolab,keep,the SEC name
+ecolab,ECL,0000031462,,,Ecolab,keep,the SEC name
+edison international,EIX,0000827052,,,Edison International,keep,the SEC name
+edwards lifesciences,EW,0001099800,,,Edwards Lifesciences,keep,the SEC name
+eg and g,RVTY,0000031791,,1999-07-26,EG&G,keep,the SEC name
+eidp,DD_2017,0000030554,,,Eidp,keep,the SEC name
+eldorado resorts,CZR,0001590895,,2020-07-17,Eldorado Resorts,keep,the SEC name
+electronic arts,EA,0000712515,,2007-09-04,Electronic Arts,keep,the SEC name
+electronic arts,EA,0000712515,,,Electronic Arts,keep,the SEC name
+elevance health,ELV,0001156039,,,Elevance Health,keep,the SEC name
+eli lilly,LLY,0000059478,,,ELI Lilly,keep,the SEC name
+emc,EMC,0000790070,,,EMC,keep,"the SEC name, an acronym"
+emcor,EME,0000105634,,2019-07-31,Emcor,keep,the SEC name
+emcor,EME,0000105634,,,Emcor,keep,the SEC name
+emerson electric,EMR,0000032604,,,Emerson Electric,keep,the SEC name
+endo international,ENDP,0001593034,,2014-01-26,Endo International,keep,the SEC name
+endo international,ENDP,0001593034,,,Endo International,keep,the SEC name
+energy service,ESV,0000314808,,1995-03-28,Energy Service,keep,the SEC name
+enphase energy,ENPH,0001463101,,,Enphase Energy,keep,the SEC name
+enron oil and gas,EOG,0000821189,,1999-08-10,Enron OIL & GAS,keep,the SEC name
+ensco,ESV,0000314808,,2019-03-29,Ensco,keep,the SEC name
+ensco international,ESV,0000314808,,2009-12-23,Ensco International,keep,the SEC name
+ensco international,ESV,0000314808,,2010-03-31,Ensco International,keep,the SEC name
+ensco rowan,ESV,0000314808,,2019-08-01,Ensco Rowan,keep,the SEC name
+entergy,ETR,0000065984,,,Entergy,keep,the SEC name
+envision healthcare,EVHC,0001678531,,,Envision Healthcare,keep,the SEC name
+eog resources,EOG,0000821189,,,EOG Resources,keep,the SEC name
+epam systems,EPAM,0001352010,,2007-12-12,Epam Systems,keep,the SEC name
+epam systems,EPAM,0001352010,,,Epam Systems,keep,the SEC name
+eqt,EQT,0000033213,,,EQT,drop,"also EQT AB, a private equity firm often in the news (lead, 2026-12-20: drop for now)"
+eqt corp,EQT,0000033213,,,EQT,keep,the SEC's full name; the short form 'eqt' is dropped
+equifax,EFX,0000033185,,2026-11-18,Equifax,keep,the SEC name
+equifax,EFX,0000033185,,,Equifax,keep,the SEC name
+equifax ps,FIS,0001136893,,2001-05-18,Equifax PS,keep,the SEC name
+equinix,EQIX,0001101239,,,Equinix,keep,the SEC name
+equitable resources,EQT,0000033213,,2009-02-04,Equitable Resources,keep,the SEC name
+equity residential,VMRK,0000906107,,2026-08-12,Equity Residential,keep,the SEC name
+equity residential properties,VMRK,0000906107,,2002-10-30,Equity Residential Properties,keep,the SEC name
+erie indemnity,ERIE,0000922621,,,Erie Indemnity,keep,the SEC name
+essex portfolio,ESS,0000920522,,2018-12-11,Essex Portfolio,keep,the SEC name
+essex property,ESS,0000920522,,2018-12-10,Essex Property,keep,the SEC name
+essex property,ESS,0000920522,,,Essex Property,keep,the SEC name
+estee lauder companies,EL,0001001250,,,Estee Lauder Companies,keep,the SEC name
+etsy,ETSY,0001370637,,,Etsy,keep,the SEC name
+everest,EG,0001095073,,,Everest,drop,"the mountain and Everest Group (a consultancy, seen in the samples)"
+everest group ltd,EG,0001095073,,,Everest,keep,the SEC's full name; the short form 'everest' is dropped
+everest re,EG,0001095073,,2023-07-06,Everest RE,keep,the SEC name
+everest reinsurance,EG,0001095073,,2000-03-08,Everest Reinsurance,keep,the SEC name
+everett spinco,DXC,0001688568,,2017-03-31,Everett SpinCo,keep,the SEC name
+evergy,EVRG,0001711269,,,Evergy,keep,the SEC name
+everpure,P,0001474432,,,Everpure,keep,the SEC name
+eversource energy,ES,0000072741,,,Eversource Energy,keep,the SEC name
+exel,XL,0000875159,,1999-02-18,Exel,keep,the SEC name
+exel,XL_2016,0000875159,,1999-02-18,Exel,keep,the SEC name
+exelon,EXC,0001109357,,,Exelon,keep,the SEC name
+expand energy,CHK,0000895126,,,Expand Energy,keep,the SEC name
+expand energy,EXE,0000895126,,,Expand Energy,keep,the SEC name
+expedia,EXPE,0001324424,,2018-03-20,Expedia,keep,the SEC name
+expedia,EXPE,0001324424,,,Expedia,keep,the SEC name
+expeditors international of washington,EXPD,0000746515,,,Expeditors International OF Washington,keep,the SEC name
+express scripts,ESRX,0001532063,,,Express Scripts,keep,the SEC name
+extra space storage,EXR,0001289490,,,Extra Space Storage,keep,the SEC name
+exxon,XOM,0000034088,,1999-11-30,Exxon,keep,the SEC name
+exxon,XOM,0002115436,,,,keep,added by hand: the short form
+exxon mobil,XOM,0000034088,,,Exxon Mobil,keep,the SEC name
+exxonmobil,XOM,0002115436,,,ExxonMobil,keep,the SEC name
+f5,FFIV,0001048695,,,F5,keep,the SEC name
+f5 networks,FFIV,0001048695,,2019-05-31,F5 Networks,keep,the SEC name
+f5 networks,FFIV,0001048695,,2021-11-12,F5 Networks,keep,the SEC name
+facebook,META,0001326801,,2021-10-27,Facebook,keep,the SEC name
+factset research systems,FDS,0001013237,,,Factset Research Systems,keep,the SEC name
+fair isaac,FICO,0000814547,,2003-04-01,Fair Isaac,keep,the SEC name
+fair isaac,FICO,0000814547,,,Fair Isaac,keep,the SEC name
+fastenal,FAST,0000815556,,2002-03-03,Fastenal,keep,the SEC name
+fastenal,FAST,0000815556,,,Fastenal,keep,the SEC name
+fdx,FDX,0001048911,,2000-02-10,FDX,keep,"the SEC name, an acronym"
+federal realty investment,FRT,0000034903,,,Federal Realty Investment,keep,the SEC name
+federated department stores,M,0000794367,,2007-05-31,Federated Department Stores,keep,the SEC name
+fedex,FDX,0001048911,,,Fedex,keep,the SEC name
+fedex freight,FDXF,0002082247,,,FedEx Freight,keep,the SEC name
+ferguson enterprises,FERG,0002011641,,,Ferguson Enterprises,keep,the SEC name
+fidelity national information services,FIS,0001136893,,,Fidelity National Information Services,keep,the SEC name
+fifth third bancorp,FITB,0000035527,,,Fifth Third Bancorp,keep,the SEC name
+first bank system,USB,0000036104,,1997-03-28,First Bank System,keep,the SEC name
+first empire state,MTB,0000036270,,1998-05-18,First Empire State,keep,the SEC name
+first republic,FRC,,,,,keep,"added by hand: a bank that filed with the FDIC, so no SEC name"
+first republic bank,FRC,,,,,keep,"added by hand: a bank that filed with the FDIC, so no SEC name"
+first solar,FSLR,0001274494,,2003-12-23,First Solar,keep,the SEC name
+first solar,FSLR,0001274494,,,First Solar,keep,the SEC name
+firstenergy,FE,0001031296,,,Firstenergy,keep,the SEC name
+fiserv,FISV,0000798354,,,Fiserv,keep,the SEC name
+fleetcor technologies,CPAY,0001175454,,2024-03-14,Fleetcor Technologies,keep,the SEC name
+flex,FLEX,0000866374,,,Flex,drop,a common word
+flex ltd,FLEX,0000866374,,,Flex,keep,the SEC's full name; the short form 'flex' is dropped
+flextronics international,FLEX,0000866374,,2006-05-31,Flextronics International,keep,the SEC name
+flextronics international,FLEX,0000866374,,2016-09-06,Flextronics International,keep,the SEC name
+flir systems,FLIR,0000354908,,2021-05-13,Flir Systems,keep,the SEC name
+flowserve,FLS,0000030625,,,Flowserve,keep,the SEC name
+fluor,FLR,0001124198,,,Fluor,keep,the SEC name
+fmc,FMC,0000037785,,,FMC,keep,"the SEC name, an acronym"
+fmc technologies,FTI_2017,0001135152,,,FMC Technologies,keep,the SEC name
+foot locker,FL,0000850209,,2016-04-03,Foot Locker,keep,the SEC name
+foot locker,FL,0000850209,,,Foot Locker,keep,the SEC name
+ford motor,F,0000037996,,,Ford Motor,keep,the SEC name
+fortinet,FTNT,0001262039,,2019-05-08,Fortinet,keep,the SEC name
+fortinet,FTNT,0001262039,,,Fortinet,keep,the SEC name
+fortive,FTV,0001659166,,,Fortive,keep,the SEC name
+fortune brands home and security,FBHS,0001519751,,2011-08-22,Fortune Brands Home & Security,keep,the SEC name
+fortune brands home and security,FBHS,0001519751,,2022-12-14,Fortune Brands Home & Security,keep,the SEC name
+fortune brands innovations,FBHS,0001519751,,,Fortune Brands Innovations,keep,the SEC name
+fossil,FOSL,0000883569,,1994-02-14,Fossil,drop,a common word (fossil fuels)
+fossil,FOSL,0000883569,,2013-05-24,Fossil,drop,a common word (fossil fuels)
+fossil,FOSL,0000883569,,,Fossil,drop,a common word (fossil fuels)
+fossil group inc,FOSL,0000883569,,,Fossil,keep,the SEC's full name; the short form 'fossil' is dropped
+fox,FOX,0001754301,,,Fox,drop,"Fox News, Fox Sports and surnames; neither Fox share class can be told from the other"
+fox,FOXA,0001754301,,,Fox,drop,"Fox News, Fox Sports and surnames; neither Fox share class can be told from the other"
+fox corp,FOX,0001754301,,,Fox,keep,the SEC's full name; the short form 'fox' is dropped
+fox corp,FOXA,0001754301,,,Fox,keep,the SEC's full name; the short form 'fox' is dropped
+fox corporation,FOX,0001754301,,,,keep,added by hand: the full name; 'fox' is dropped
+fox corporation,FOXA,0001754301,,,,keep,added by hand: the full name; 'fox' is dropped
+fpl,NEE,0000753308,,2010-05-21,FPL,keep,"the SEC name, an acronym"
+franklin resources,BEN,0000038777,,2026-08-14,Franklin Resources,keep,the SEC name
+franklin templeton,BEN,0000038777,,,Franklin Templeton,keep,the SEC name
+freeport mcmoran,FCX,0000831259,,,Freeport-Mcmoran,keep,the SEC name
+freeport mcmoran copper and gold,FCX,0000831259,,2014-07-02,Freeport Mcmoran Copper & Gold,keep,the SEC name
+frontier communications,FTR,0000020520,,2021-05-02,Frontier Communications,keep,the SEC name
+frontier communications parent,FTR,0000020520,,,Frontier Communications Parent,keep,the SEC name
+gallagher arthur j,AJG,0000354190,,2019-08-14,Gallagher Arthur J,keep,the SEC name
+gamestop,GME,0001326380,,,GameStop,keep,the SEC name
+gannett,TGNA,0000039899,,2015-06-25,Gannett,keep,the SEC name
+gap,GPS,0000039911,,,GAP,drop,a common noun
+gap inc,GPS,0000039911,,,GAP,keep,the SEC's full name; the short form 'gap' is dropped
+gardner denver,IR,0001699150,,2020-02-26,Gardner Denver,keep,the SEC name
+garmin,GRMN,0001121788,,,Garmin,keep,the SEC name
+gartner,IT,0000749251,,2001-02-08,Gartner,keep,the SEC name
+gartner,IT,0000749251,,,Gartner,keep,the SEC name
+gas spinco,SE,0001373835,,2006-10-22,Gas SpinCo,keep,the SEC name
+ge healthcare,GEHC,0001932393,,2022-12-14,GE Healthcare,keep,the SEC name
+ge healthcare technologies,GEHC,0001932393,,,GE HealthCare Technologies,keep,the SEC name
+ge vernova,GEV,0001996810,,2024-03-13,GE Vernova,keep,the SEC name
+ge vernova,GEV,0001996810,,,GE Vernova,keep,the SEC name
+gen digital,GEN,0000849399,,,Gen Digital,keep,the SEC name
+generac,GNRC,0001474735,,,Generac,keep,the SEC name
+general dynamics,GD,0000040533,,,General Dynamics,keep,the SEC name
+general electric,GE,0000040545,,2026-12-03,General Electric,keep,the SEC name
+general electric,GE,0000040545,,,General Electric,keep,the SEC name
+general growth properties,GGP,0001496048,,2017-01-23,General Growth Properties,keep,the SEC name
+general mills,GIS,0000040704,,,General Mills,keep,the SEC name
+general motors,GM,0001467858,,,General Motors,keep,the SEC name
+genuine parts,GPC,0000040987,,,Genuine Parts,keep,the SEC name
+ggp,GGP,0001496048,,2018-08-14,GGP,keep,"the SEC name, an acronym"
+gilead sciences,GILD,0000882095,,2022-02-17,Gilead Sciences,keep,the SEC name
+gilead sciences,GILD,0000882095,,,Gilead Sciences,keep,the SEC name
+global nutrition solutions,MOS,0001285785,,2004-06-18,Global Nutrition Solutions,keep,the SEC name
+global payments,GPN,0001123360,,,Global Payments,keep,the SEC name
+globe life,GL,0000320335,,,Globe Life,keep,the SEC name
+godaddy,GDDY,0001609711,,,GoDaddy,keep,the SEC name
+goldman sachs,GS,0000886982,,2008-03-04,Goldman Sachs Group INC/,keep,the SEC name
+goldman sachs,GS,0000886982,,,Goldman Sachs,keep,the SEC name
+goodyear tire and rubber,GT,0000042582,,,Goodyear Tire & Rubber,keep,the SEC name
+google,GOOG,0001652044,,,,keep,"added by hand: Alphabet's main brand, the form GDELT writes"
+google,GOOGL,0001652044,,,,keep,"added by hand: Alphabet's main brand, the form GDELT writes"
+grace,SEE,0001012100,,1996-10-06,Grace,drop,a common word and name
+grace holdinging,SEE,0001012100,,1996-08-01,Grace Holdinging,keep,the SEC name
+grainger w w,GWW,0000277135,,2019-10-15,Grainger W W,keep,the SEC name
+green mountain coffee,GMCR,0000909954,,2003-02-13,Green Mountain Coffee,keep,the SEC name
+green mountain coffee roasters,GMCR,0000909954,,2014-03-05,Green Mountain Coffee Roasters,keep,the SEC name
+gs acquisition,VRT,0001674101,,2020-02-06,GS Acquisition,keep,the SEC name
+gsc,GME,0001326380,,2005-10-11,GSC,keep,"the SEC name, an acronym"
+h and r block,HRB,0000012659,,,H&R Block,keep,the SEC name
+h j heinz,KHC,0001637459,,2015-07-01,H.J. Heinz,keep,the SEC name
+half robert international,RHI,0000315213,,2019-05-29,Half Robert International,keep,the SEC name
+halfmoon parent,CI,0001739940,,2018-12-20,Halfmoon Parent,keep,the SEC name
+halliburton,HAL,0000045012,,,Halliburton,keep,the SEC name
+hanesbrands,HBI,0001359841,,2026-02-11,Hanesbrands,keep,the SEC name
+hanesbrands,HBI,0001359841,,,Hanesbrands,keep,the SEC name
+hansen natural,MNST,0000865752,,2011-12-21,Hansen Natural,keep,the SEC name
+harley davidson,HOG,0000793952,,2019-06-14,Harley Davidson,keep,the SEC name
+harley davidson,HOG,0000793952,,,Harley-Davidson,keep,the SEC name
+harman international industries,HAR,0000800459,,,Harman International Industries,keep,the SEC name
+harris,LHX,0000202058,,2019-06-25,Harris,drop,"a surname (Kamala Harris) and Harris County, Harris Poll; L3Harris matches by its other names"
+hartford financial services,HIG,0000874766,,2019-05-23,Hartford Financial Services,keep,the SEC name
+hartford financial services,HIG,0000874766,,2025-01-30,Hartford Financial Services,keep,the SEC name
+hartford insurance,HIG,0000874766,,2026-12-17,Hartford Insurance,keep,the SEC name
+hartford insurance,HIG,0000874766,,,Hartford Insurance,keep,the SEC name
+hasbro,HAS,0000046080,,2019-07-02,Hasbro,keep,the SEC name
+hasbro,HAS,0000046080,,,Hasbro,keep,the SEC name
+hca,HCA,0000860730,,2010-11-24,HCA,keep,"the SEC name, an acronym"
+hca,HCA,0000860730,,2017-05-05,HCA,keep,"the SEC name, an acronym"
+hca healthcare,HCA,0000860730,,2001-02-14,Hca-The Healthcare,keep,the SEC name
+hca healthcare,HCA,0000860730,,,HCA Healthcare,keep,the SEC name
+hcp,DOC,0000765880,,2019-10-01,HCP,keep,"the SEC name, an acronym"
+he,RTN,0001047122,,1997-11-11,HE,drop,an acronym of fewer than three letters
+health care property investors,DOC,0000765880,,2007-09-10,Health Care Property Investors,keep,the SEC name
+health care reit,WELL,0000766704,,2015-09-25,Health Care Reit,keep,the SEC name
+healthpeak properties,DOC,0000765880,,,Healthpeak Properties,keep,the SEC name
+helmerich and payne,HP,0000046765,,2015-08-07,Helmerich & Payne,keep,the SEC name
+helmerich and payne,HP,0000046765,,,Helmerich & Payne,keep,the SEC name
+helmerich and payne exploration and production,XEC,0001168054,,2002-04-23,Helmerich & Payne Exploration & Production,keep,the SEC name
+henry jack and associates,JKHY,0000779152,,2023-03-16,Henry Jack & Associates,keep,the SEC name
+henry schein,HSIC,0001000228,,,Henry Schein,keep,the SEC name
+hershey,HSY,0000047111,,,Hershey,keep,the SEC name
+hershey foods,HSY,0000047111,,2005-04-20,Hershey Foods,keep,the SEC name
+hess,HES,0000004447,,,Hess,keep,the SEC name
+hewlett packard,HPQ,0000047217,,2015-10-23,Hewlett Packard,keep,the SEC name
+hewlett packard enterprise,HPE,0001645590,,,Hewlett Packard Enterprise,keep,the SEC name
+hilton worldwide,HLT,0001585689,,,Hilton Worldwide,keep,the SEC name
+hmc merger,HST,0001070750,,1998-11-10,HMC Merger,keep,the SEC name
+holly,HFC,0000048039,,2011-06-28,Holly,drop,a name
+hollyfrontier,HFC,0000048039,,,HollyFrontier,keep,the SEC name
+hologic,HOLX,0000859737,,2026-04-29,Hologic,keep,the SEC name
+hologic,HOLX,0000859737,,,Hologic,keep,the SEC name
+home depot,HD,0000354950,,2019-07-01,Home Depot,keep,the SEC name
+home depot,HD,0000354950,,,Home Depot,keep,the SEC name
+honeywell aerospace,HONA,0002089271,,2026-01-27,Honeywell Aerospace,keep,the SEC name
+honeywell aerospace,HONA,0002089271,,,Honeywell Aerospace,keep,the SEC name
+honeywell international,HON,0000773840,,,Honeywell International,keep,the SEC name
+hormel foods,HRL,0000048465,,,Hormel Foods,keep,the SEC name
+hormel geo a,HRL,0000048465,,1995-03-14,Hormel GEO A,keep,the SEC name
+horton d r,DHI,0000882184,,,Horton D R,keep,the SEC name
+host hotels and resorts,HST,0001070750,,,Host Hotels & Resorts,keep,the SEC name
+host marriott,HST,0001070750,,2006-04-14,Host Marriott CORP/,keep,the SEC name
+hotel investors,HOT,0000316206,,1995-02-12,Hotel Investors,keep,the SEC name
+howmet aerospace,AA_2016,0000004281,,,Howmet Aerospace,keep,the SEC name
+howmet aerospace,ARNC_2020,0000004281,,,Howmet Aerospace,keep,the SEC name
+howmet aerospace,HWM,0000004281,,,Howmet Aerospace,keep,the SEC name
+hp,HPQ,0000047217,,,HP,drop,an acronym of fewer than three letters
+hp inc,HPQ,0000047217,,,HP,keep,the SEC's full name; the short form 'hp' is dropped
+hsn,MTCH,0000891103,,1998-02-04,HSN,keep,"the SEC name, an acronym"
+hubbell,HUBB,0000048898,,,Hubbell,keep,the SEC name
+humana,HUM,0000049071,,,Humana,keep,the SEC name
+hunt j b transport services,JBHT,0000728535,,,Hunt J B Transport Services,keep,the SEC name
+huntington bancshares,HBAN,0000049196,,2021-03-12,Huntington Bancshares,keep,the SEC name
+huntington bancshares,HBAN,0000049196,,2026-12-15,Huntington Bancshares,keep,the SEC name
+huntington bancshares,HBAN,0000049196,,,Huntington Bancshares,keep,the SEC name
+huntington ingalls industries,HII,0001501585,,2026-12-15,Huntington Ingalls Industries,keep,the SEC name
+huntington ingalls industries,HII,0001501585,,,Huntington Ingalls Industries,keep,the SEC name
+iac interactivecorp,MTCH,0000891103,,2020-07-01,IAC/INTERACTIVECORP,keep,the SEC name
+ibm,IBM,0000051143,,,,keep,added by hand: the form GDELT writes
+idec pharmaceuticals ca,BIIB,0000875045,,1997-02-14,Idec Pharmaceuticals Corp / CA,keep,the SEC name
+idec pharmaceuticals de,BIIB,0000875045,,2003-11-12,Idec Pharmaceuticals Corp / DE,keep,the SEC name
+idex,IEX,0000832101,,,Idex,keep,the SEC name
+idexx laboratories,IDXX,0000874716,,,Idexx Laboratories,keep,the SEC name
+ids financial,AMP,0000820027,,1995-02-06,IDS Financial,keep,the SEC name
+ihs markit,INFO,0001598014,,,IHS Markit,keep,the SEC name
+ii vi,COHR,0000820318,,2022-09-01,Ii-Vi,keep,the SEC name
+illinois tool works,ITW,0000049826,,,Illinois Tool Works,keep,the SEC name
+illumina,ILMN,0001110803,,2019-08-19,Illumina,keep,the SEC name
+illumina,ILMN,0001110803,,,Illumina,keep,the SEC name
+incyte,INCY,0000879169,,2003-03-28,Incyte,keep,the SEC name
+incyte,INCY,0000879169,,,Incyte,keep,the SEC name
+incyte genomics,INCY,0000879169,,2003-02-25,Incyte Genomics,keep,the SEC name
+incyte pharmaceuticals,INCY,0000879169,,2000-04-18,Incyte Pharmaceuticals,keep,the SEC name
+ingersoll rand,IR,0001699150,,,Ingersoll Rand,keep,the SEC name
+ingersoll rand,TT,0001466258,,2020-02-23,Ingersoll-Rand,keep,Trane Technologies' name to 2020-02-23; from 2020-02-24 Ingersoll Rand is IR
+inhale therapeutic systems,NKTR,0000906709,,1998-05-14,Inhale Therapeutic Systems,keep,the SEC name
+inhale therapeutic systems,NKTR,0000906709,,2003-01-10,Inhale Therapeutic Systems,keep,the SEC name
+insulet,PODD,0001145197,,,Insulet,keep,the SEC name
+intel,INTC,0000050863,,,Intel,keep,the SEC name
+interactive brokers,IBKR,0001381197,,,Interactive Brokers,keep,the SEC name
+interactivecorp,MTCH,0000891103,,2004-07-12,Interactivecorp,keep,the SEC name
+intercontinental exchange,ICE,0001571949,,,Intercontinental Exchange,keep,the SEC name
+intercontinentalexchange,ICE,0001571949,,2014-05-29,IntercontinentalExchange,keep,the SEC name
+international business machines,IBM,0000051143,,,International Business Machines,keep,the SEC name
+international cce,CCE,0001491675,,2010-09-30,International CCE,keep,the SEC name
+international flavors and fragrances,IFF,0000051253,,,International Flavors & Fragrances,keep,the SEC name
+international paper,IP,0000051434,,,International Paper,keep,the SEC name
+interpublic of companies,IPG,0000051644,,2004-05-19,Interpublic Group OF Companies,keep,the SEC name
+interpublic of companies,IPG,0000051644,,,Interpublic Group OF Companies,keep,the SEC name
+interstate energy,LNT,0000352541,,1999-05-13,Interstate Energy,keep,the SEC name
+intuit,INTU,0000896878,,2023-03-08,Intuit,keep,the SEC name
+intuit,INTU,0000896878,,,Intuit,keep,the SEC name
+intuitive surgical,ISRG,0001035267,,,Intuitive Surgical,keep,the SEC name
+invesco,IVZ,0000914208,,2008-05-16,Invesco,keep,the SEC name
+invesco,IVZ,0000914208,,,Invesco,keep,the SEC name
+invesco asset management deutschland gmbh,IVZ,0000914208,,2021-11-08,Invesco Asset Management Deutschland Gmbh,keep,the SEC name
+invesco london,IVZ,0000914208,,1994-01-07,Invesco PLC /LONDON,keep,the SEC name
+invesco london,IVZ,0000914208,,2007-12-04,Invesco PLC/LONDON/,keep,the SEC name
+invitation homes,INVH,0001687229,,,Invitation Homes,keep,the SEC name
+ipg photonics,IPGP,0001111928,,,IPG Photonics,keep,the SEC name
+iqvia,IQV,0001478242,,,Iqvia,keep,the SEC name
+iron mountain,IRM,0001020569,,2005-06-09,Iron Mountain,keep,the SEC name
+iron mountain,IRM,0001020569,,,Iron Mountain,keep,the SEC name
+itt hartford,HIG,0000874766,,1998-02-13,ITT Hartford,keep,the SEC name
+itt wco,XYL,0001524472,,2011-07-10,ITT WCO,keep,the SEC name
+j m smucker,SJM,0000091419,,,J M Smucker,keep,the SEC name
+j p morgan chase,JPM,0000019617,,2011-10-06,J P Morgan Chase,keep,the SEC name
+jabil,JBL,0000898293,,,Jabil,keep,the SEC name
+jabil circuit,JBL,0000898293,,2017-06-05,Jabil Circuit,keep,the SEC name
+jack henry and associates,JKHY,0000779152,,,Jack Henry & Associates,keep,the SEC name
+jacobs engineering,J,0000052988,,2022-08-19,Jacobs Engineering,keep,the SEC name
+jacobs solutions,J,0000052988,,,Jacobs Solutions,keep,the SEC name
+jefferies financial,JEF,0000096223,,2026-12-18,Jefferies Financial,keep,the SEC name
+jefferies financial,JEF,0000096223,,,Jefferies Financial,keep,the SEC name
+jntl,KVUE,0001944048,,2022-08-30,Jntl,keep,the SEC name
+johnson and johnson,JNJ,0000200406,,,Johnson & Johnson,keep,the SEC name
+johnson and johnson et al,JNJ,0000200406,,1996-01-23,Johnson & Johnson ET AL,keep,the SEC name
+johnson controls,JCI,0000053669,,2016-09-06,Johnson Controls,keep,the SEC name
+johnson controls international,JCI,0000833444,,,Johnson Controls International,keep,the SEC name
+jp morgan,JPM,0000019617,,,,keep,added by hand: the short form
+jpmorgan,JPM,0000019617,,,,keep,added by hand: the short form
+jpmorgan chase,JPM,0000019617,,2026-12-18,Jpmorgan Chase,keep,the SEC name
+jpmorgan chase,JPM,0000019617,,,Jpmorgan Chase,keep,the SEC name
+juniper networks,JNPR,0001043604,,2025-07-13,Juniper Networks,keep,the SEC name
+juniper networks,JNPR,0001043604,,,Juniper Networks,keep,the SEC name
+jwp,EME,0000105634,,1994-11-21,JWP,keep,"the SEC name, an acronym"
+kansas city southern,KSU,0000054480,,,Kansas City Southern,keep,the SEC name
+kansas city southern industries,KSU,0000054480,,2002-05-01,Kansas City Southern Industries,keep,the SEC name
+kaslion acquisition b v,NXPI,0001413447,,2010-04-16,Kaslion Acquisition B.V.,keep,the SEC name
+keenova therapeutics,MNK,0001567892,,,Keenova Therapeutics,keep,the SEC name
+kellanova,K,0000055067,,,Kellanova,keep,the SEC name
+kellogg,K,0000055067,,2023-09-27,Kellogg,keep,the SEC name
+kenvue,KVUE,0001944048,,,Kenvue,keep,the SEC name
+keurig dr pepper,KDP,0001418135,,,Keurig Dr Pepper,keep,the SEC name
+keurig green mountain,GMCR,0000909954,,,Keurig Green Mountain,keep,the SEC name
+keycorp,KEY,0000091576,,1995-02-14,Keycorp,keep,the SEC name
+keycorp,KEY,0000091576,,,Keycorp,keep,the SEC name
+keysight technologies,KEYS,0001601046,,,Keysight Technologies,keep,the SEC name
+kiewit peter sons,LVLT,0000794323,,1998-03-30,Kiewit Peter Sons,keep,the SEC name
+kimberly clark,KMB,0000055785,,,Kimberly Clark,keep,the SEC name
+kimco realty,KIM,0000879101,,,Kimco Realty,keep,the SEC name
+kinder morgan,KMI,0001506307,,,Kinder Morgan,keep,the SEC name
+kinder morgan holdco,KMI,0001506307,,2011-02-11,Kinder Morgan Holdco,keep,the SEC name
+kkr,KKR,0001404912,,,KKR,keep,"the SEC name, an acronym"
+kkr and l p,KKR,0001404912,,2018-06-29,KKR & Co. L.P.,keep,the SEC name
+kla,KLAC,0000319201,,,KLA,keep,"the SEC name, an acronym"
+kla instruments,KLAC,0000319201,,1997-02-11,KLA Instruments,keep,the SEC name
+kla tencor,KLAC,0000319201,,2019-07-03,KLA Tencor,keep,the SEC name
+kohls,KSS,0000885639,,2010-12-09,Kohls,keep,the SEC name
+kohls,KSS,0000885639,,,Kohls,keep,the SEC name
+kraft foods,MDLZ,0001103982,,2012-09-28,Kraft Foods,keep,the SEC name
+kraft heinz,KHC,0001637459,,,Kraft Heinz,keep,the SEC name
+kroger,KR,0000056873,,,Kroger,keep,the SEC name
+l 3 communications,LLL,0001039101,,2016-12-06,L 3 Communications,keep,the SEC name
+l and c spinco,AYI,0001144215,,2001-10-29,L&C Spinco,keep,the SEC name
+l brands,BBWI,0000701985,,2021-07-30,L Brands,keep,the SEC name
+l brands,LB_2021,0000701985,,2021-07-30,L Brands,keep,the SEC name
+l3 technologies,LLL,0001039101,,,L3 Technologies,keep,the SEC name
+l3harris technologies,LHX,0000202058,,,L3HARRIS Technologies,keep,the SEC name
+labcorp,LH,0000920148,,,Labcorp,keep,the SEC name
+laboratory of america,LH,0000920148,,2024-05-16,Laboratory Corp OF America,keep,the SEC name
+lam research,LRCX,0000707549,,,LAM Research,keep,the SEC name
+lamb weston,LW,0001679273,,,Lamb Weston,keep,the SEC name
+las vegas sands,LVS,0001300514,,,LAS Vegas Sands,keep,the SEC name
+legg mason,LM,0000704051,,2011-05-31,Legg Mason,keep,the SEC name
+legg mason,LM,0000704051,,,Legg Mason,keep,the SEC name
+leggett and platt,LEG,0000058492,,,Leggett & Platt,keep,the SEC name
+leidos,LDOS,0001336920,,,Leidos,keep,the SEC name
+lennar,LEN,0000920760,,,Lennar,keep,the SEC name
+lennox international,LII,0001069202,,,Lennox International,keep,the SEC name
+leucadia national,JEF,0000096223,,2018-05-15,Leucadia National,keep,the SEC name
+level 3 communications,LVLT,0000794323,,2017-11-02,Level 3 Communications,keep,the SEC name
+level 3 parent,LVLT,0000794323,,,Level 3 Parent,keep,the SEC name
+lilly eli,LLY,0000059478,,2019-10-24,Lilly ELI,keep,the SEC name
+lilly eli and et al,LLY,0000059478,,1994-10-13,Lilly ELI & CO ET AL,keep,the SEC name
+limited brands,BBWI,0000701985,,2013-03-22,Limited Brands,keep,the SEC name
+limited brands,LB_2021,0000701985,,2013-03-22,Limited Brands,keep,the SEC name
+lincoln national,LNC,0000059558,,,Lincoln National,keep,the SEC name
+lincoln national et al,LNC,0000059558,,1994-08-16,Lincoln National Corp ET AL,keep,the SEC name
+linde,LIN,0001707925,,,Linde,keep,the SEC name
+linde,PX,0000884905,,,Linde,drop,"Praxair's name after the merger; while PX was a member, Linde was Linde AG"
+linear technology,LLTC,0000791907,,,Linear Technology,keep,the SEC name
+live nation,LYV,0001335258,,2010-01-26,Live Nation,keep,the SEC name
+live nation entertainment,LYV,0001335258,,,Live Nation Entertainment,keep,the SEC name
+lkq,LKQ,0001065696,,2026-12-17,LKQ,keep,"the SEC name, an acronym"
+lkq,LKQ,0001065696,,,LKQ,keep,"the SEC name, an acronym"
+lockheed martin,LMT,0000936468,,2026-12-08,Lockheed Martin,keep,the SEC name
+lockheed martin,LMT,0000936468,,,Lockheed Martin,keep,the SEC name
+loews,L,0000060086,,,Loews,keep,the SEC name
+lomak petroleum,RRC,0000315852,,1998-07-16,Lomak Petroleum,keep,the SEC name
+lowes companies,LOW,0000060667,,,Lowes Companies,keep,the SEC name
+lululemon,LULU,0001397187,,2007-06-19,Lululemon,keep,the SEC name
+lululemon athletica,LULU,0001397187,,,lululemon athletica,keep,the SEC name
+lumen technologies,LUMN,0000018926,,,Lumen Technologies,keep,the SEC name
+lumentum,LITE,0001633978,,,Lumentum,keep,the SEC name
+lyondellbasell industries n v,LYB,0001489393,,,LyondellBasell Industries N.V.,keep,the SEC name
+m and t bank,MTB,0000036270,,,M&T Bank,keep,the SEC name
+macerich,MAC,0000912242,,,Macerich,keep,the SEC name
+macys,M,0000794367,,,Macy's,keep,the SEC name
+mallinckrodt,MNK,0001567892,,2025-11-10,Mallinckrodt,keep,the SEC name
+marathon oil,MRO,0000101778,,,Marathon OIL,keep,the SEC name
+marathon petroleum,MPC,0001510295,,,Marathon Petroleum,keep,the SEC name
+marketaxess,MKTX,0001278021,,2004-04-01,Marketaxess,keep,the SEC name
+marketaxess,MKTX,0001278021,,2026-12-18,Marketaxess,keep,the SEC name
+marketaxess,MKTX,0001278021,,,Marketaxess,keep,the SEC name
+markit,INFO,0001598014,,2016-07-10,Markit,keep,the SEC name
+marriott international,MAR,0001048286,,2026-12-18,Marriott International,keep,the SEC name
+marriott international,MAR,0001048286,,,Marriott International,keep,the SEC name
+marsh and mclennan companies,MRSH,0000062709,,2005-01-31,Marsh & Mclennan Companies,keep,the SEC name
+marsh and mclennan companies,MRSH,0000062709,,,Marsh & Mclennan Companies,keep,the SEC name
+martin marietta materials,MLM,0000916076,,,Martin Marietta Materials,keep,the SEC name
+marvell technology,MRVL,0001835632,,,Marvell Technology,keep,the SEC name
+masco,MAS,0000062996,,,Masco,keep,the SEC name
+mastercard,MA,0001141391,,,Mastercard,keep,the SEC name
+match,MTCH,0000891103,,,Match,drop,a common word
+match group,MTCH,0000891103,,,,keep,added by hand: the full name; 'match' is dropped
+match group inc,MTCH,0000891103,,,Match,keep,the SEC's full name; the short form 'match' is dropped
+mattel,MAT,0000063276,,,Mattel,keep,the SEC name
+maxim integrated products,MXIM,0000743316,,,Maxim Integrated Products,keep,the SEC name
+mccormick,MKC,0000063754,,2026-12-17,Mccormick,keep,the SEC name
+mccormick,MKC,0000063754,,,Mccormick,keep,the SEC name
+mcdonald,MCD,0000063908,,,,keep,added by hand: GDELT writes McDonald's as McDonald
+mcdonalds,MCD,0000063908,,,Mcdonalds,keep,the SEC name
+mcgraw hill,SPGI,0000064040,,1995-02-24,Mcgraw Hill,keep,the SEC name
+mcgraw hill companies,SPGI,0000064040,,2013-04-30,Mcgraw-Hill Companies,keep,the SEC name
+mcgraw hill financial,SPGI,0000064040,,2016-05-03,Mcgraw Hill Financial,keep,the SEC name
+mckesson,MCK,0000927653,,,Mckesson,keep,the SEC name
+mckesson hboc,MCK,0000927653,,2001-08-13,Mckesson Hboc,keep,the SEC name
+mead johnson nutrition,MJN,0001452575,,,Mead Johnson Nutrition,keep,the SEC name
+medtronic,MDT,0001613103,,2014-11-21,Medtronic,keep,the SEC name
+medtronic,MDT,0001613103,,2015-01-15,Medtronic,keep,the SEC name
+medtronic,MDT,0001613103,,,Medtronic,keep,the SEC name
+melville,CVS,0000064803,,1997-01-10,Melville,keep,the SEC name
+merck,MRK,0000310158,,2014-12-09,Merck,drop,"also Merck KGaA, which European news calls Merck (lead, 2026-12-20: drop for now)"
+merck,MRK,0000310158,,,Merck,drop,"also Merck KGaA, which European news calls Merck (lead, 2026-12-20: drop for now)"
+merck and co inc,MRK,0000310158,,,Merck,keep,the SEC's full name; the short form 'merck' is dropped
+meta platforms,META,0001326801,,,Meta Platforms,keep,the SEC name
+metlife,MET,0001099219,,,Metlife,keep,the SEC name
+metropcs communications,TMUS,0001283699,,2013-04-29,Metropcs Communications,keep,the SEC name
+mettler toledo international,MTD,0001037646,,1997-11-17,Mettler Toledo International,keep,the SEC name
+mettler toledo international,MTD,0001037646,,,Mettler Toledo International INC/,keep,the SEC name
+mgm grand,MGM,0000789570,,2000-05-19,MGM Grand,keep,the SEC name
+mgm mirage,MGM,0000789570,,2010-05-19,MGM Mirage,keep,the SEC name
+mgm resorts international,MGM,0000789570,,,MGM Resorts International,keep,the SEC name
+michael kors,CPRI,0001530721,,2018-12-21,Michael Kors,keep,the SEC name
+microchip technology,MCHP,0000827054,,,Microchip Technology,keep,the SEC name
+micron technology,MU,0000723125,,,Micron Technology,keep,the SEC name
+microsoft,MSFT,0000789019,,,Microsoft,keep,the SEC name
+mid america apartment communities,MAA,0000912595,,2018-05-03,MID America Apartment Communities,keep,the SEC name
+mid america apartment communities,MAA,0000912595,,,MID America Apartment Communities,keep,the SEC name
+mineral energy,SRE,0001032208,,1998-06-05,Mineral Energy,keep,the SEC name
+minnesota mining and manufacturing,MMM,0000066740,,2002-02-06,Minnesota Mining & Manufacturing,keep,the SEC name
+moderna,MRNA,0001682852,,,Moderna,keep,the SEC name
+moderna therapeutics,MRNA,0001682852,,2016-08-24,Moderna Therapeutics,keep,the SEC name
+mohawk industries,MHK,0000851968,,1995-02-08,Mohawk Industries,keep,the SEC name
+mohawk industries,MHK,0000851968,,,Mohawk Industries,keep,the SEC name
+molina healthcare,MOH,0001179929,,2019-07-03,Molina Healthcare,keep,the SEC name
+molina healthcare,MOH,0001179929,,,Molina Healthcare,keep,the SEC name
+molson coors beverage,TAP,0000024545,,,Molson Coors Beverage,keep,the SEC name
+molson coors brewing,TAP,0000024545,,2019-11-26,Molson Coors Brewing,keep,the SEC name
+monarch energy,EVRG,0001711269,,2017-11-16,Monarch Energy,keep,the SEC name
+mondelez international,MDLZ,0001103982,,,Mondelez International,keep,the SEC name
+monolithic power systems,MPWR,0001280452,,2026-07-15,Monolithic Power Systems,keep,the SEC name
+monolithic power systems,MPWR,0001280452,,,Monolithic Power Systems,keep,the SEC name
+monsanto,MON,0001110783,,,Monsanto,keep,the SEC name
+monster beverage,MNST,0000865752,,,Monster Beverage,keep,the SEC name
+moodys,MCO,0001059556,,,Moodys,keep,the SEC name
+morgan stanley,MS,0000895421,,2026-12-18,Morgan Stanley,keep,the SEC name
+morgan stanley,MS,0000895421,,,Morgan Stanley,keep,the SEC name
+morgan stanley dean witter,MS,0000895421,,2002-07-12,Morgan Stanley Dean Witter,keep,the SEC name
+morgan stanley dean witter discover,MS,0000895421,,1998-03-18,Morgan Stanley Dean Witter Discover,keep,the SEC name
+mosaic,MOS,0001285785,,,Mosaic,drop,a common word
+mosaic co,MOS,0001285785,,,Mosaic,keep,the SEC's full name; the short form 'mosaic' is dropped
+mosaic company,MOS,0001285785,,,,keep,added by hand: the full name; 'mosaic' is dropped
+motorola,MSI,0000068505,,2011-01-03,Motorola,keep,the SEC name
+motorola solutions,MSI,0000068505,,,Motorola Solutions,keep,the SEC name
+msci,MSCI,0001408198,,,Msci,keep,the SEC name
+mt investors,MTD,0001037646,,1997-11-10,MT Investors,keep,the SEC name
+mt investors,MTD,0001037646,,1998-02-13,MT Investors INC/,keep,the SEC name
+murphy oil,MUR,0000717423,,2019-07-12,Murphy OIL,keep,the SEC name
+murphy oil,MUR,0000717423,,,Murphy OIL,keep,the SEC name
+mylan ii b v,MYL,0001623613,,,Mylan II B.V.,keep,the SEC name
+mylan n v,MYL,0001623613,,2020-11-05,Mylan N.V.,keep,the SEC name
+nasdaq,NDAQ,0001120193,,,Nasdaq,drop,"mostly the exchange or its index, not Nasdaq Inc"
+nasdaq inc,NDAQ,0001120193,,,Nasdaq,keep,the SEC's full name; the short form 'nasdaq' is dropped
+nasdaq omx,NDAQ,0001120193,,2015-08-10,Nasdaq OMX,keep,the SEC name
+nasdaq stock market,NDAQ,0001120193,,2008-02-27,Nasdaq Stock Market,keep,the SEC name
+national health laboratories,LH,0000920148,,1995-02-13,National Health Laboratories,keep,the SEC name
+national medical enterprises,THC,0000070318,,1995-03-27,National Medical Enterprises,keep,the SEC name
+national oilwell,NOV,0001021860,,2005-03-08,National Oilwell,keep,the SEC name
+national oilwell varco,NOV,0001021860,,2020-12-22,National Oilwell Varco,keep,the SEC name
+nationsbank,BAC,0000070858,,1998-09-28,Nationsbank,keep,the SEC name
+navient,NAVI,0001593538,,2026-10-21,Navient,keep,the SEC name
+navient,NAVI,0001593538,,,Navient,keep,the SEC name
+nbh,BRK.B,0001067983,,1999-01-05,NBH,keep,"the SEC name, an acronym"
+nektar therapeutics,NKTR,0000906709,,,Nektar Therapeutics,keep,the SEC name
+netapp,NTAP,0001002047,,,NetApp,keep,the SEC name
+netflix,NFLX,0001065280,,,Netflix,keep,the SEC name
+netflix com,NFLX,0001065280,,2002-03-06,Netflix COM,keep,the SEC name
+network appliance,NTAP,0001002047,,2008-05-12,Network Appliance,keep,the SEC name
+new,NAVI,0001593538,,2014-02-28,New,drop,empty after normalising
+new amethyst,EVHC,0001678531,,2016-11-28,New Amethyst,keep,the SEC name
+new blackrock,BLK,0001364742,,2006-09-28,New BlackRock,keep,the SEC name
+new dun and bradstreet,MCO,0001059556,,1998-06-26,NEW DUN & Bradstreet,drop,Moody's name in 1998; Dun & Bradstreet is a separate company since
+new fox,FOX,0001754301,,2018-10-09,NEW FOX,keep,the SEC name
+new fox,FOXA,0001754301,,2018-10-09,NEW FOX,keep,the SEC name
+new ggp,GGP,0001496048,,2010-11-08,New GGP,keep,the SEC name
+new marriott mi,MAR,0001048286,,1998-03-20,NEW Marriott MI,keep,the SEC name
+new moon b v,MYL,0001623613,,2014-12-23,New Moon B.V.,keep,the SEC name
+new newscorp,NWS,0001564708,,2013-05-24,New Newscorp,keep,the SEC name
+new newscorp,NWS,0001564708,,2013-06-28,New Newscorp,keep,the SEC name
+new newscorp,NWSA,0001564708,,2013-05-24,New Newscorp,keep,the SEC name
+new newscorp,NWSA,0001564708,,2013-06-28,New Newscorp,keep,the SEC name
+new nisource,NI,0001111711,,2000-11-02,NEW Nisource,keep,the SEC name
+new pluto global,PSKY,0002041610,,2025-08-01,New Pluto Global,keep,the SEC name
+new rc,POM,0001135971,,2002-01-09,NEW RC,keep,the SEC name
+new regions financial,RF,0001281761,,2004-04-29,NEW Regions Financial,keep,the SEC name
+new rockwell collins,COL,0001137411,,2001-06-14,NEW Rockwell Collins,keep,the SEC name
+new rockwell international,ROK,0001024478,,1997-01-03,NEW Rockwell International,keep,the SEC name
+new ships,HII,0001501585,,2010-11-24,New Ships,keep,the SEC name
+new slider holdco,SYY,0002134688,,2026-07-20,New Slider Holdco,keep,the SEC name
+new viacom,VIAB,0001339947,,2006-01-05,New Viacom,keep,the SEC name
+new whale,TKO,0001973266,,2023-09-07,New Whale,keep,the SEC name
+newell,NWL,0000814453,,1999-03-23,Newell,keep,the SEC name
+newell brands,NWL,0000814453,,2019-10-09,Newell Brands,keep,the SEC name
+newell brands,NWL,0000814453,,2019-10-25,Newell Brands,keep,the SEC name
+newell brands,NWL,0000814453,,,Newell Brands,keep,the SEC name
+newell rubbermaid,NWL,0000814453,,2016-04-15,Newell Rubbermaid,keep,the SEC name
+newfield exploration,NFX,0000912750,,,Newfield Exploration,keep,the SEC name
+newmont,NEM,0001164727,,,Newmont,keep,the SEC name
+newmont goldcorp,NEM,0001164727,,2020-01-03,Newmont Goldcorp,keep,the SEC name
+newmont mining,NEM,0001164727,,2019-04-16,Newmont Mining,keep,the SEC name
+news,FOXA_2019,0001308161,,2013-06-23,News,drop,21st Century Fox's name until 2013; News Corp from 2013 is NWS and NWSA
+news,FOX_2019,0001308161,,2013-06-23,News,drop,21st Century Fox's name until 2013; News Corp from 2013 is NWS and NWSA
+news,NWS,0001564708,,2026-12-04,News,drop,a common word
+news,NWS,0001564708,,,News,drop,a common word
+news,NWSA,0001564708,,2026-12-04,News,drop,a common word
+news,NWSA,0001564708,,,News,drop,a common word
+news corp,NWS,0001564708,,,News,keep,the SEC's full name; the short form 'news' is dropped
+news corp,NWSA,0001564708,,,News,keep,the SEC's full name; the short form 'news' is dropped
+nextera energy,NEE,0000753308,,,Nextera Energy,keep,the SEC name
+nielsen,NLSN,0001492633,,,Nielsen,keep,the SEC name
+nielsen b v,NLSN,0001492633,,2011-01-20,Nielsen Holdings B.V.,keep,the SEC name
+nielsen n v,NLSN,0001492633,,2014-05-04,Nielsen Holdings N.V.,keep,the SEC name
+nielsen n v,NLSN,0001492633,,2015-08-27,Nielsen N.V.,keep,the SEC name
+nike,NKE,0000320187,,2019-08-05,Nike,keep,the SEC name
+nike,NKE,0000320187,,,Nike,keep,the SEC name
+nisource,NI,0001111711,,2019-06-26,Nisource,keep,the SEC name
+nisource,NI,0001111711,,,Nisource,keep,the SEC name
+nng,NOC,0001133421,,2001-04-02,NNG,keep,"the SEC name, an acronym"
+noble affiliates,NBL,0000072207,,2002-03-28,Noble Affiliates,keep,the SEC name
+noble energy,NBL,0000072207,,,Noble Energy,keep,the SEC name
+nordson,NDSN,0000072331,,,Nordson,keep,the SEC name
+nordstrom,JWN,0000072333,,,Nordstrom,keep,the SEC name
+norfolk southern,NSC,0000702165,,,Norfolk Southern,keep,the SEC name
+north tahoe power tools,WDAY,0001327811,,2006-12-18,North Tahoe Power Tools,keep,the SEC name
+northeast utilities,ES,0000072741,,2015-04-29,Northeast Utilities,keep,the SEC name
+northeast utilities system,ES,0000072741,,2004-11-30,Northeast Utilities System,keep,the SEC name
+northern,NTRS,0000073124,,,Northern,drop,a place word
+northern states power,XEL,0000072903,,2000-02-13,Northern States Power,keep,the SEC name
+northern trust,NTRS,0000073124,,,Northern,keep,the SEC's full name; the short form 'northern' is dropped
+northern trust corp,NTRS,0000073124,,,Northern,keep,the SEC's full name; the short form 'northern' is dropped
+northrop grumman,NOC,0001133421,,,Northrop Grumman,keep,the SEC name
+nortonlifelock,GEN,0000849399,,2022-10-12,NortonLifeLock,keep,the SEC name
+norwegian cruise line,NCLH,0001513761,,,Norwegian Cruise Line,keep,the SEC name
+norwest,WFC,0000072971,,1998-10-21,Norwest,keep,the SEC name
+nov,NOV,0001021860,,,NOV,keep,"the SEC name, an acronym"
+novus spinco 1,Q,0002058873,,2025-04-23,Novus SpinCo 1,keep,the SEC name
+nrg energy,NRG,0001013871,,2004-11-09,NRG Energy,keep,the SEC name
+nrg energy,NRG,0001013871,,2026-12-04,NRG Energy,keep,the SEC name
+nrg energy,NRG,0001013871,,,NRG Energy,keep,the SEC name
+nucor,NUE,0000073309,,,Nucor,keep,the SEC name
+nvidia,NVDA,0001045810,,2002-06-04,Nvidia,keep,the SEC name
+nvidia,NVDA,0001045810,,,Nvidia,keep,the SEC name
+nvr,NVR,0000906163,,,NVR,keep,"the SEC name, an acronym"
+nxp semiconductors n v,NXPI,0001413447,,,NXP Semiconductors N.V.,keep,the SEC name
+o i glass,OI,0000812074,,,O-I Glass,keep,the SEC name
+o reilly automotive,ORLY,0000898173,,,O Reilly Automotive,keep,the SEC name
+occidental petroleum,OXY,0000797468,,,Occidental Petroleum,keep,the SEC name
+okta,OKTA,0001660134,,,Okta,keep,the SEC name
+old dominion freight line,ODFL,0000878927,,2019-08-21,OLD Dominion Freight Line,keep,the SEC name
+old dominion freight line,ODFL,0000878927,,,OLD Dominion Freight Line,keep,the SEC name
+omnicom,OMC,0000029989,,2013-02-19,Omnicom,keep,the SEC name
+omnicom,OMC,0000029989,,,Omnicom,keep,the SEC name
+on semiconductor,ON,0001097864,,,ON Semiconductor,keep,the SEC name
+oneok,OKE,0001039684,,2026-12-11,Oneok,keep,the SEC name
+oneok,OKE,0001039684,,,Oneok,keep,the SEC name
+oracle,ORCL,0001341439,,,Oracle,keep,the SEC name
+oreilly automotive,ORLY,0000898173,,1998-04-10,Oreilly Automotive,keep,the SEC name
+organon,OGN,0001821825,,,Organon,keep,the SEC name
+os76,P,0001474432,,2009-11-06,Os76,keep,the SEC name
+otis worldwide,OTIS,0001781335,,,Otis Worldwide,keep,the SEC name
+owens illinois,OI,0000812074,,2019-12-19,Owens Illinois,keep,the SEC name
+ozark,ORCL,0001341439,,2006-02-01,Ozark,drop,a place and a TV series; a code name of Oracle's for a few months
+paccar,PCAR,0000075362,,,Paccar,keep,the SEC name
+pacific greystone,LEN,0000920760,,1997-09-26,Pacific Greystone,keep,the SEC name
+packaging of america,PKG,0000075677,,,Packaging Corp OF America,keep,the SEC name
+palantir technologies,PLTR,0001321655,,2011-09-07,Palantir Technologies,keep,the SEC name
+palantir technologies,PLTR,0001321655,,,Palantir Technologies,keep,the SEC name
+palo alto networks,PANW,0001327567,,2026-12-18,Palo Alto Networks,keep,the SEC name
+palo alto networks,PANW,0001327567,,,Palo Alto Networks,keep,the SEC name
+parametric technology,PTC,0000857005,,2013-01-24,Parametric Technology,keep,the SEC name
+paramount global,PARA,0000813828,,,Paramount Global,keep,the SEC name
+paramount skydance,PSKY,0002041610,,2026-10-06,Paramount Skydance,keep,the SEC name
+parker hannifin,PH,0000076334,,2024-12-11,Parker Hannifin,keep,the SEC name
+parker hannifin,PH,0000076334,,,Parker-Hannifin,keep,the SEC name
+patterson companies,PDCO,0000891024,,,Patterson Companies,keep,the SEC name
+patterson dental,PDCO,0000891024,,2004-06-30,Patterson Dental,keep,the SEC name
+pavonia,AVGO,0001649338,,2015-10-19,Pavonia,keep,the SEC name
+paychex,PAYX,0000723531,,,Paychex,keep,the SEC name
+paycom software,PAYC,0001590955,,,Paycom Software,keep,the SEC name
+paypal,PYPL,0001633917,,,PayPal,keep,the SEC name
+penn entertainment,PENN,0000921738,,,Penn Entertainment,keep,the SEC name
+penn national gaming,PENN,0000921738,,2022-06-15,Penn National Gaming,keep,the SEC name
+pentair,PNR,0000077360,,2012-10-02,Pentair,keep,the SEC name
+pentair,PNR,0000077360,,2014-06-03,Pentair,keep,the SEC name
+pentair,PNR,0000077360,,,Pentair,keep,the SEC name
+peoples united financial,PBCT,0001378946,,,People's United Financial,keep,the SEC name
+pepco,POM,0001135971,,2016-03-24,Pepco,keep,the SEC name
+pepco,POM,0001135971,,,Pepco,keep,the SEC name
+pepsico,PEP,0000077476,,,Pepsico,keep,the SEC name
+perkinelmer,RVTY,0000031791,,2023-04-14,Perkinelmer,keep,the SEC name
+perrigo,PRGO,0001585364,,2013-11-12,Perrigo,keep,the SEC name
+perrigo,PRGO,0001585364,,,Perrigo,keep,the SEC name
+pfizer,PFE,0000078003,,2026-12-17,Pfizer,keep,the SEC name
+pfizer,PFE,0000078003,,,Pfizer,keep,the SEC name
+pg and e,PCG,0001004980,,2026-11-25,PG&E,keep,the SEC name
+pg and e,PCG,0001004980,,,PG&E,keep,the SEC name
+philip morris companies,MO,0000764180,,2003-01-02,Philip Morris Companies,keep,the SEC name
+philip morris international,PM,0001413329,,,Philip Morris International,keep,the SEC name
+phillips 66,PSX,0001534701,,,Phillips 66,keep,the SEC name
+phillips van heusen,PVH,0000078239,,2011-06-23,Phillips VAN Heusen,keep,the SEC name
+pierce leahy,IRM,0001020569,,1999-02-16,Pierce Leahy,keep,the SEC name
+pinnacle west capital,PNW,0000764622,,,Pinnacle West Capital,keep,the SEC name
+pioneer natural resources,PXD,0001038357,,,Pioneer Natural Resources,keep,the SEC name
+pitney bowes,PBI,0000078814,,,Pitney Bowes,keep,the SEC name
+plum creek timber,PCL,0000849213,,,Plum Creek Timber,keep,the SEC name
+plum creek timber l p,PCL,0000849213,,1999-04-11,Plum Creek Timber CO L P,keep,the SEC name
+pnc bank,PNC,0000713676,,2000-02-11,PNC Bank,keep,the SEC name
+pnc financial services,PNC,0000713676,,2011-11-10,PNC Financial Services,keep,the SEC name
+pnc financial services,PNC,0000713676,,,PNC Financial Services,keep,the SEC name
+poe and brown,BRO,0000079282,,1999-03-15,POE & Brown,keep,the SEC name
+polo ralph lauren,RL,0001037038,,2011-08-11,Polo Ralph Lauren,keep,the SEC name
+pool,POOL,0000945841,,,Pool,drop,a common word
+pool corp,POOL,0000945841,,,Pool,keep,the SEC's full name; the short form 'pool' is dropped
+pool corporation,POOL,0000945841,,,,keep,added by hand: the full name; 'pool' is dropped
+pp and l resources,PPL,0000922224,,2000-02-07,PP&L Resources,keep,the SEC name
+ppg industries,PPG,0000079879,,,PPG Industries,keep,the SEC name
+ppl,PPL,0000922224,,,PPL,keep,"the SEC name, an acronym"
+praxair,PX,0000884905,,2022-02-02,Praxair,keep,the SEC name
+precision castparts,PCP,0000079958,,,Precision Castparts,keep,the SEC name
+price costco,COST,0000909832,,1997-01-06,PRICE/COSTCO,keep,the SEC name
+price t rowe,TROW,0001113169,,,Price T Rowe,keep,the SEC name
+priceline,BKNG,0001075531,,2018-02-16,Priceline,keep,the SEC name
+priceline com,BKNG,0001075531,,2014-03-19,Priceline COM,keep,the SEC name
+principal financial,PFG,0001126328,,,Principal Financial,keep,the SEC name
+procter and gamble,PG,0000080424,,,Procter & Gamble,keep,the SEC name
+progressive,PGR,0000080661,,,Progressive,drop,"a political word (progressive party, progressives)"
+progressive corp oh,PGR,0000080661,,,Progressive,keep,the SEC's full name; the short form 'progressive' is dropped
+progressive corporation,PGR,0000080661,,,,keep,added by hand: the full name; 'progressive' is dropped
+progressive oh,PGR,0000080661,,,Progressive,keep,the SEC's full name; the short form 'progressive' is dropped
+prologis,PLD,0001045609,,,Prologis,keep,the SEC name
+provident companies,UNM,0000005513,,1996-12-03,Provident Companies,keep,the SEC name
+provident companies,UNM,0000005513,,1999-07-01,Provident Companies,keep,the SEC name
+provident life and accident insurance of america,UNM,0000005513,,1996-01-09,Provident Life & Accident Insurance CO OF America,keep,the SEC name
+prudential financial,PRU,0001137774,,,Prudential Financial,keep,the SEC name
+ptc,PTC,0000857005,,,PTC,keep,"the SEC name, an acronym"
+pts,CTLT,0001596783,,2014-01-23,PTS,keep,"the SEC name, an acronym"
+public service enterprise,PEG,0000788784,,,Public Service Enterprise,keep,the SEC name
+public storage,PSA,0001393311,,,Public Storage,keep,"two words, the company"
+pulte,PHM,0000822416,,2001-05-02,Pulte,keep,the SEC name
+pulte homes,PHM,0000822416,,2010-03-23,Pulte Homes,keep,the SEC name
+pultegroup,PHM,0000822416,,,Pultegroup,keep,the SEC name
+pure storage,P,0001474432,,2026-01-09,Pure Storage,keep,the SEC name
+pvh,PVH,0000078239,,,PVH,keep,"the SEC name, an acronym"
+qnity electronics,Q,0002058873,,,Qnity Electronics,keep,the SEC name
+qorvo,QRVO,0001604778,,,Qorvo,keep,the SEC name
+qualcomm,QCOM,0000804328,,,Qualcomm,keep,the SEC name
+quanta services,PWR,0001050915,,2019-05-31,Quanta Services,keep,the SEC name
+quanta services,PWR,0001050915,,,Quanta Services,keep,the SEC name
+quest diagnostics,DGX,0001022079,,,Quest Diagnostics,keep,the SEC name
+quintiles ims,IQV,0001478242,,2017-11-03,Quintiles IMS,keep,the SEC name
+quintiles transnational,IQV,0001478242,,2016-09-22,Quintiles Transnational,keep,the SEC name
+ralph lauren,RL,0001037038,,,Ralph Lauren,keep,the SEC name
+range resources,RRC,0000315852,,,Range Resources,keep,the SEC name
+raymond james financial,RJF,0000720005,,,Raymond James Financial,keep,the SEC name
+raytheon,RTN,0001047122,,,Raytheon CO/,keep,the SEC name
+raytheon technologies,RTX,0000101829,,2023-06-29,Raytheon Technologies,keep,the SEC name
+realty income,O,0000726728,,,Realty Income,keep,the SEC name
+realty information,CSGP,0001057352,,1999-05-05,Realty Information,keep,the SEC name
+red hat,RHT,0001087423,,,RED HAT,keep,the SEC name
+reddit,RDDT,0001713445,,2026-12-18,Reddit,keep,the SEC name
+reddit,RDDT,0001713445,,,Reddit,keep,the SEC name
+regency centers,REG,0000910606,,,Regency Centers,keep,the SEC name
+regency realty,REG,0000910606,,2001-02-12,Regency Realty,keep,the SEC name
+regeneron pharmaceuticals,REGN,0000872589,,2019-06-19,Regeneron Pharmaceuticals,keep,the SEC name
+regeneron pharmaceuticals,REGN,0000872589,,,Regeneron Pharmaceuticals,keep,the SEC name
+regions financial,RF,0001281761,,,Regions Financial,keep,the SEC name
+reliant energy regco,CNP,0001130310,,2001-09-17,Reliant Energy Regco,keep,the SEC name
+republic industries,AN,0000350698,,1999-02-16,Republic Industries,keep,the SEC name
+republic services,RSG,0001060391,,2009-01-07,Republic Services,keep,the SEC name
+republic services,RSG,0001060391,,,Republic Services,keep,the SEC name
+resmed,RMD,0000943819,,,Resmed,keep,the SEC name
+revvity,RVTY,0000031791,,,Revvity,keep,the SEC name
+reynolds american,RAI,0001275283,,,Reynolds American,keep,the SEC name
+risk capital,ACGL,0000947484,,2000-03-16,Risk Capital,keep,the SEC name
+robert half,RHI,0000315213,,,Robert Half,keep,the SEC name
+robert half international,RHI,0000315213,,2023-05-19,Robert Half International,keep,the SEC name
+robinhood markets,HOOD,0001783879,,,Robinhood Markets,keep,the SEC name
+rocket companies,RKT,0001805284,,,Rocket Companies,keep,the SEC name
+rockwell automation,ROK,0001024478,,2006-11-07,Rockwell Automation,keep,the SEC name
+rockwell automation,ROK,0001024478,,2019-06-19,Rockwell Automation,keep,the SEC name
+rockwell automation,ROK,0001024478,,,Rockwell Automation,keep,the SEC name
+rockwell collins,COL,0001137411,,,Rockwell Collins,keep,the SEC name
+rockwell international,ROK,0001024478,,2002-05-07,Rockwell International,keep,the SEC name
+rocky,QRVO,0001604778,,2014-10-07,Rocky,drop,a name
+rollins,ROL,0000084839,,,Rollins,keep,the SEC name
+rome milan,SW,0001636023,,2015-05-18,Rome-Milan,keep,the SEC name
+roper industries,ROP,0000882835,,2008-05-14,Roper Industries,keep,the SEC name
+roper industries,ROP,0000882835,,2015-04-24,Roper Industries,keep,the SEC name
+roper technologies,ROP,0000882835,,2026-11-25,Roper Technologies,keep,the SEC name
+roper technologies,ROP,0000882835,,,Roper Technologies,keep,the SEC name
+ross stores,ROST,0000745732,,2019-07-14,Ross Stores,keep,the SEC name
+ross stores,ROST,0000745732,,,Ross Stores,keep,the SEC name
+royal caribbean cruises,RCL,0000884887,,,Royal Caribbean Cruises,keep,the SEC name
+rtx,RTX,0000101829,,,RTX,keep,"the SEC name, an acronym"
+ryder system,R,0000085961,,,Ryder System,keep,the SEC name
+s and p global,SPGI,0000064040,,,S&P Global,keep,the SEC name
+saic,LDOS,0001336920,,2013-09-27,Saic,keep,the SEC name
+salesforce,CRM,0001108524,,,Salesforce,keep,the SEC name
+salesforce com,CRM,0001108524,,2019-08-05,Salesforce COM,keep,the SEC name
+salesforce com,CRM,0001108524,,2022-03-31,SALESFORCE.COM,keep,the SEC name
+sandisk,SNDK,0002023554,,,Sandisk,keep,the SEC name
+sandisk,SNDK_2016,0001000180,,,Sandisk,keep,the SEC name
+sba communications,SBAC,0001034054,,,SBA Communications,keep,the SEC name
+sbc communications,T,0000732717,,2005-11-18,SBC Communications,keep,the SEC name
+scana,SCG,0000754737,,,Scana,keep,the SEC name
+scecorp,EIX,0000827052,,1996-01-12,Scecorp,keep,the SEC name
+scg,ON,0001097864,,2000-05-23,SCG,keep,"the SEC name, an acronym"
+schein henry,HSIC,0001000228,,2006-06-19,Schein Henry,keep,the SEC name
+schering plough,MRK,0000310158,,2009-10-29,Schering Plough,keep,the SEC name
+schlumberger,SLB,0000087347,,2002-08-09,Schlumberger,keep,the SEC name
+schlumberger,SLB,0000087347,,2016-10-03,Schlumberger,keep,the SEC name
+schlumberger,SLB,0000087347,,2025-09-12,Schlumberger,keep,the SEC name
+schwab charles,SCHW,0000316709,,,Schwab Charles,keep,the SEC name
+scp pool,POOL,0000945841,,2006-05-11,SCP Pool,keep,the SEC name
+scripps networks interactive,SNI,0001430602,,,Scripps Networks Interactive,keep,the SEC name
+seagate technology,STX,0001137789,,2002-12-12,Seagate Technology,keep,the SEC name
+seagate technology,STX,0001137789,,2010-07-06,Seagate Technology,keep,the SEC name
+seagate technology,STX,0001137789,,2021-05-19,Seagate Technology,keep,the SEC name
+seagate technology,STX,0001137789,,,Seagate Technology,keep,the SEC name
+sealed air,SEE,0001012100,,,Sealed AIR,keep,the SEC name
+seed external spinco,VYLR,0002128626,,2026-04-17,Seed External Spinco,keep,the SEC name
+sempra,SRE,0001032208,,,Sempra,keep,the SEC name
+sempra energy,SRE,0001032208,,2023-05-15,Sempra Energy,keep,the SEC name
+service now com,NOW,0001373715,,2012-05-01,SERVICE-NOW.COM,keep,the SEC name
+servicenow,NOW,0001373715,,,ServiceNow,keep,the SEC name
+sharkninja,SN,0001957132,,,SharkNinja,keep,the SEC name
+sharkninja global spv,SN,0001957132,,2023-05-16,SharkNinja Global SPV,keep,the SEC name
+sherwin williams,SHW,0000089800,,,Sherwin Williams,keep,the SEC name
+signet,SIG,0000832988,,2008-09-11,Signet,drop,a common word
+signet jewelers,SIG,0000832988,,,Signet Jewelers,keep,the SEC name
+silicon valley bancshares,SIVB,0000719739,,2005-05-23,Silicon Valley Bancshares,keep,the SEC name
+silver king communications,MTCH,0000891103,,1996-12-24,Silver King Communications,keep,the SEC name
+simon property,SPG,0001063761,,2025-11-03,Simon Property,keep,the SEC name
+simon property,SPG,0001063761,,,Simon Property,keep,the SEC name
+skydance,PSKY,0002041610,,,Skydance,keep,the SEC name
+skyworks solutions,SWKS,0000004127,,2011-06-17,Skyworks Solutions,keep,the SEC name
+skyworks solutions,SWKS,0000004127,,,Skyworks Solutions,keep,the SEC name
+sl green realty,SLG,0001040971,,,SL Green Realty,keep,the SEC name
+slb,SLB,0000087347,,,SLB,keep,"the SEC name, an acronym"
+smith a o,AOS,0000091142,,,Smith A O,keep,the SEC name
+smucker j m,SJM,0000091419,,2014-10-06,Smucker J M,keep,the SEC name
+smurfit westrock,SW,0002005951,,2024-06-20,Smurfit WestRock,keep,the SEC name
+smurfit westrock,SW,0002005951,,,Smurfit Westrock,keep,the SEC name
+snap on,SNA,0000091440,,2008-08-21,Snap ON,keep,the SEC name
+snap on,SNA,0000091440,,,Snap-on,keep,the SEC name
+snap on tools,SNA,0000091440,,1994-03-03,Snap ON Tools,keep,the SEC name
+society,KEY,0000091576,,1994-04-12,Society,drop,a common word
+solaredge technologies,SEDG,0001419612,,2019-08-08,SolarEdge Technologies,keep,the SEC name
+solaredge technologies,SEDG,0001419612,,,Solaredge Technologies,keep,the SEC name
+solstice advanced materials,SOLS,0002064953,,2025-08-21,Solstice Advanced Materials,keep,the SEC name
+solstice advanced materials,SOLS,0002064953,,,Solstice Advanced Materials,keep,the SEC name
+solventum,SOLV,0001964738,,,Solventum,keep,the SEC name
+southern,SO,0000092122,,2026-12-10,Southern,drop,"a place word (Southern California, Southern Baptist)"
+southern,SO,0000092122,,,Southern,drop,"a place word (Southern California, Southern Baptist)"
+southern co,SO,0000092122,,,Southern,keep,the SEC's full name; the short form 'southern' is dropped
+southern company,SO,0000092122,,,,keep,added by hand: the full name; 'southern' is dropped
+southern gas,GAS,0001004155,,,Southern CO GAS,keep,the SEC name
+southern national,TFC,0000092230,,1997-05-14,Southern National,keep,the SEC name
+southwest airlines,LUV,0000092380,,,Southwest Airlines,keep,the SEC name
+southwestern bell,T,0000732717,,1995-04-26,Southwestern Bell,keep,the SEC name
+southwestern energy,SWN,0000007332,,,Southwestern Energy,keep,the SEC name
+spectra energy,SE,0001373835,,,Spectra Energy,keep,the SEC name
+spectrum management,TWC,0001377013,,,Spectrum Management,keep,the SEC name
+square,XYZ,0001512673,,2021-12-08,Square,drop,a common word
+st jude medical,STJ,0000203077,,2017-01-03,ST Jude Medical,keep,the SEC name
+st jude medical,STJ,0000203077,,,ST Jude Medical,keep,the SEC name
+st paul companies,TRV,0000086312,,2004-03-31,ST Paul Companies,keep,the SEC name
+st paul fire and marine insurance,TRV,0000086312,,1999-02-19,ST Paul Fire & Marine Insurance,keep,the SEC name
+st paul travelers companies,TRV,0000086312,,2007-02-23,ST Paul Travelers Companies,keep,the SEC name
+stanley black and decker,SWK,0000093556,,,Stanley Black & Decker,keep,the SEC name
+stanley works,SWK,0000093556,,2010-03-12,Stanley Works,keep,the SEC name
+staples,SPLS,0000791519,,,Staples,drop,a common word
+staples inc,SPLS,0000791519,,,Staples,keep,the SEC's full name; the short form 'staples' is dropped
+starbucks,SBUX,0000829224,,,Starbucks,keep,the SEC name
+starwood hotel and resorts worldwide,HOT,0000316206,,2011-12-11,Starwood Hotel & Resorts Worldwide,keep,the SEC name
+starwood hotel and resorts worldwide,HOT,0000316206,,2016-09-22,Starwood Hotel & Resorts Worldwide,keep,the SEC name
+starwood hotels and resorts worldwide,HOT,0000316206,,,Starwood Hotels & Resorts Worldwide,keep,the SEC name
+starwood lodging,HOT,0000316206,,1998-01-25,Starwood Lodging,keep,the SEC name
+state street,STT,0000093751,,2026-12-18,State Street,keep,the SEC name
+state street,STT,0000093751,,2026-11-30,State Street,keep,the SEC name
+state street,STT,0000093751,,,State Street,keep,the SEC name
+state street boston,STT,0000093751,,1997-03-03,State Street Boston,keep,the SEC name
+steel dynamics,STLD,0001022671,,2026-12-18,Steel Dynamics,keep,the SEC name
+steel dynamics,STLD,0001022671,,,Steel Dynamics,keep,the SEC name
+stericycle,SRCL,0000861878,,,Stericycle,keep,the SEC name
+steris,STE,0001757898,,2019-03-28,Steris,keep,the SEC name
+steris,STE,0001757898,,,Steris,keep,the SEC name
+stryker,SYK,0000310764,,,Stryker,keep,the SEC name
+suntrust banks,STI,0000750556,,,Suntrust Banks,keep,the SEC name
+super micro computer,SMCI,0001375365,,,Super Micro Computer,keep,the SEC name
+svb financial,SIVB,0000719739,,,SVB Financial,keep,the SEC name
+symantec,GEN,0000849399,,2019-10-24,Symantec,keep,the SEC name
+synchrony financial,SYF,0001601712,,2026-12-08,Synchrony Financial,keep,the SEC name
+synchrony financial,SYF,0001601712,,,Synchrony Financial,keep,the SEC name
+synopsys,SNPS,0000883241,,,Synopsys,keep,the SEC name
+sysco,SYY,0000096021,,,Sysco,keep,the SEC name
+t mobile us,TMUS,0001283699,,,T-Mobile US,keep,the SEC name
+take two interactive software,TTWO,0000946581,,,Take TWO Interactive Software,keep,the SEC name
+tango,APO,0001858681,,2021-11-05,Tango,drop,a common word
+tapestry,TPR,0001116132,,,Tapestry,drop,a common word
+tapestry inc,TPR,0001116132,,,Tapestry,keep,the SEC's full name; the short form 'tapestry' is dropped
+targa resources,TRGP,0001389170,,2026-11-30,Targa Resources,keep,the SEC name
+targa resources,TRGP,0001389170,,,Targa Resources,keep,the SEC name
+targa resources investments,TRGP,0001389170,,2010-11-12,Targa Resources Investments,keep,the SEC name
+target,TGT,0000027419,,,Target,drop,"a common noun (sales targets, targeted strikes)"
+target corp,TGT,0000027419,,,Target,keep,the SEC's full name; the short form 'target' is dropped
+target corporation,TGT,0000027419,,,,keep,added by hand: the full name; 'target' is dropped
+taser international,AXON,0001069183,,2017-03-23,Taser International,keep,the SEC name
+td,TDG,0001260221,,2005-12-20,TD,drop,an acronym of fewer than three letters
+te connectivity,TEL,0001385157,,2024-09-23,TE Connectivity,keep,the SEC name
+te connectivity,TEL,0001385157,,,TE Connectivity,keep,the SEC name
+techne,TECH,0000842023,,2014-10-28,Techne,keep,the SEC name
+technipfmc,FTI,0001681459,,2016-12-21,TechnipFMC,keep,the SEC name
+technipfmc,FTI,0001681459,,,TechnipFMC,keep,the SEC name
+teco energy,TE,0000350563,,,Teco Energy,keep,the SEC name
+tegna,TGNA,0000039899,,,Tegna,keep,the SEC name
+teledyne flir,FLIR,0000354908,,,Teledyne Flir,keep,the SEC name
+teledyne technologies,TDY,0001094285,,,Teledyne Technologies,keep,the SEC name
+teleflex,TFX,0000096943,,,Teleflex,keep,the SEC name
+tenet healthcare,THC,0000070318,,,Tenet Healthcare,keep,the SEC name
+teradata,TDC,0000816761,,2026-12-02,Teradata,keep,the SEC name
+teradata,TDC,0000816761,,,Teradata,keep,the SEC name
+teradyne,TER,0000097210,,2006-10-11,Teradyne,keep,the SEC name
+teradyne,TER,0000097210,,,Teradyne,keep,the SEC name
+tesla,TSLA,0001318605,,,Tesla,keep,the SEC name
+tesla motors,TSLA,0001318605,,2017-01-27,Tesla Motors,keep,the SEC name
+tesoro,ANDV,0000050104,,2017-07-31,Tesoro,keep,the SEC name
+tesoro petroleum,ANDV,0000050104,,2004-11-04,Tesoro Petroleum,keep,the SEC name
+texas instruments,TXN,0000097476,,,Texas Instruments,keep,the SEC name
+texas pacific land,TPL,0001811074,,,Texas Pacific Land,keep,the SEC name
+textron,TXT,0000217346,,,Textron,keep,the SEC name
+thermo electron,TMO,0000097745,,2006-11-03,Thermo Electron,keep,the SEC name
+thermo fisher scientific,TMO,0000097745,,,Thermo Fisher Scientific,keep,the SEC name
+tiffany,TIF,0000098246,,,Tiffany,keep,the SEC name
+time warner,TWX,0001105705,,2007-11-08,Time Warner,keep,the SEC name
+time warner,TWX,0001105705,,2018-06-10,Time Warner,keep,the SEC name
+time warner,TWX,0001105705,,2018-06-17,Time Warner,keep,the SEC name
+time warner cable,TWC,0001377013,,2016-05-31,Time Warner Cable,keep,the SEC name
+tjx companies,TJX,0000109198,,2026-12-10,TJX Companies,keep,the SEC name
+tjx companies,TJX,0000109198,,,TJX Companies,keep,the SEC name
+tko,TKO,0001973266,,,TKO,keep,"the SEC name, an acronym"
+torchmark,GL,0000320335,,2019-08-02,Torchmark,keep,the SEC name
+total renal care,DVA,0000927066,,2000-01-28,Total Renal Care,keep,the SEC name
+total system services,TSS,0000721683,,,Total System Services,keep,the SEC name
+tractor supply,TSCO,0000916365,,,Tractor Supply,keep,the SEC name
+trade desk,TTD,0001671933,,,Trade Desk,keep,the SEC name
+trane technologies,TT,0001466258,,,Trane Technologies,keep,the SEC name
+transdigm,TDG,0001260221,,,TransDigm,keep,the SEC name
+transocean,RIG,0001451505,,,Transocean,keep,the SEC name
+travel and leisure,WYN,0001361658,,2026-12-18,Travel & Leisure,drop,"also Travel + Leisure the magazine (lead, 2026-12-20: drop for now)"
+travel and leisure,WYN,0001361658,,,Travel & Leisure,drop,"also Travel + Leisure the magazine (lead, 2026-12-20: drop for now)"
+travel and leisure co,WYN,0001361658,,,Travel & Leisure,keep,the SEC's full name; the short form 'travel and leisure' is dropped
+travelers,C,0000831001,,1995-01-30,Travelers,drop,"a common word, and the Travelers Companies' own phrase is 'travelers'"
+travelers,C,0000831001,,1998-09-10,Travelers,drop,"a common word, and the Travelers Companies' own phrase is 'travelers'"
+travelers companies,TRV,0000086312,,,Travelers Companies,keep,the SEC name
+tricon global restaurants,YUM,0001041061,,2002-05-03,Tricon Global Restaurants,keep,the SEC name
+trimble,TRMB,0000864749,,,Trimble,keep,the SEC name
+trimble navigation,TRMB,0000864749,,2016-09-06,Trimble Navigation,keep,the SEC name
+tripadvisor,TRIP,0001526520,,,TripAdvisor,keep,the SEC name
+truist financial,TFC,0000092230,,,Truist Financial,keep,the SEC name
+ttf,VNT,0001786842,,2019-11-15,TTF,keep,"the SEC name, an acronym"
+twdc enterprises 18,DIS,0001001039,,,Twdc Enterprises 18,keep,the SEC name
+twdc holdco 613,DIS,0001744489,,2018-06-28,Twdc Holdco 613,keep,the SEC name
+twdc holdco 613,DIS,0001744489,,2018-06-27,Twdc Holdco 613,keep,the SEC name
+twenty first century fox,FOXA_2019,0001308161,,,Twenty-First Century FOX,keep,the SEC name
+twenty first century fox,FOX_2019,0001308161,,,Twenty-First Century FOX,keep,the SEC name
+twilio,TWLO,0001447669,,,Twilio,keep,the SEC name
+twitter,TWTR,0001418091,,2010-01-07,Twitter,keep,the SEC name
+twitter,TWTR,0001418091,,,Twitter,keep,the SEC name
+tyco electronics,TEL,0001385157,,2011-03-10,Tyco Electronics,keep,the SEC name
+tyco international,JCI,0000833444,,2016-09-07,Tyco International,keep,the SEC name
+tyler,TYL,0000860731,,1999-03-31,Tyler,drop,a name
+tyler technologies,TYL,0000860731,,,Tyler Technologies,keep,the SEC name
+tyson foods,TSN,0000100493,,2019-02-07,Tyson Foods,keep,the SEC name
+tyson foods,TSN,0000100493,,,Tyson Foods,keep,the SEC name
+ual,UAL,0000100517,,2010-09-30,UAL,keep,"the SEC name, an acronym"
+uber technologies,UBER,0001543151,,,Uber Technologies,keep,the SEC name
+udr,UDR,0000074208,,,UDR,keep,"the SEC name, an acronym"
+ulta beauty,ULTA,0001403568,,,Ulta Beauty,keep,the SEC name
+ulta salon cosmetics and fragrance,ULTA,0001403568,,2016-12-01,Ulta Salon Cosmetics & Fragrance,keep,the SEC name
+under armour,UA,0001336917,,,Under Armour,keep,the SEC name
+under armour,UAA,0001336917,,,Under Armour,keep,the SEC name
+under armour,UA_2016,0001336917,,,Under Armour,keep,the SEC name
+union pacific,UNP,0000100885,,,Union Pacific,keep,the SEC name
+united airlines,UAL,0000100517,,,United Airlines,keep,the SEC name
+united continental,UAL,0000100517,,2019-06-27,United Continental,keep,the SEC name
+united dominion realty,UDR,0000074208,,2007-03-14,United Dominion Realty,keep,the SEC name
+united healthcare,UNH,0000731766,,2000-02-14,United Healthcare,keep,the SEC name
+united parcel service,UPS,0001090727,,,United Parcel Service,keep,the SEC name
+united rentals,URI,0001067701,,2019-07-01,United Rentals,keep,the SEC name
+united rentals,URI,0001067701,,,United Rentals,keep,the SEC name
+united technologies,RTX,0000101829,,2020-04-06,United Technologies,keep,the SEC name
+unitedhealth,UNH,0000731766,,,Unitedhealth,keep,the SEC name
+universal health services,UHS,0000352915,,,Universal Health Services,keep,the SEC name
+unum,UNM,0000005513,,,Unum,keep,the SEC name
+unumprovident,UNM,0000005513,,2007-04-10,Unumprovident,keep,the SEC name
+upjohn,VTRS,0001792044,,2020-11-10,Upjohn,keep,the SEC name
+urban outfitters,URBN,0000912615,,,Urban Outfitters,keep,the SEC name
+us bancorp de,USB,0000036104,,,US Bancorp \DE\,keep,the SEC name
+usa interactive,MTCH,0000891103,,2003-06-20,USA Interactive,keep,the SEC name
+usa networks,MTCH,0000891103,,2002-05-06,USA Networks,keep,the SEC name
+usa waste services,WM,0000823768,,1998-07-10,USA Waste Services,keep,the SEC name
+usx,MRO,0000101778,,2002-01-08,USX,keep,"the SEC name, an acronym"
+v f,VFC,0000103379,,2001-01-10,V F,keep,the SEC name
+v f,VFC,0000103379,,,V F,keep,the SEC name
+valaris,ESV,0000314808,,2021-04-30,Valaris,keep,the SEC name
+valaris,ESV,0000314808,,,Valaris,keep,the SEC name
+valero energy,VLO,0001035002,,,Valero Energy,keep,the SEC name
+valero refining and marketing,VLO,0001035002,,1997-07-21,Valero Refining & Marketing,keep,the SEC name
+varian associates,VAR,0000203527,,1999-04-18,Varian Associates,keep,the SEC name
+varian medical systems,VAR,0000203527,,,Varian Medical Systems,keep,the SEC name
+veeva systems,VEEV,0001393052,,,Veeva Systems,keep,the SEC name
+venator,FL,0000850209,,2001-10-18,Venator,keep,the SEC name
+vencor,VTR,0000740260,,1998-02-10,Vencor,keep,the SEC name
+ventas,VTR,0000740260,,2019-06-25,Ventas,keep,the SEC name
+ventas,VTR,0000740260,,,Ventas,keep,the SEC name
+veralto,VLTO,0001967680,,,Veralto,keep,the SEC name
+verisign,VRSN,0001014473,,,Verisign,keep,the SEC name
+verisk analytics,VRSK,0001442145,,,Verisk Analytics,keep,the SEC name
+verizon,VZ,0000732712,,,,keep,added by hand: the short form
+verizon communications,VZ,0000732712,,,Verizon Communications,keep,the SEC name
+vertex pharmaceuticals ma,VRTX,0000875320,,,Vertex Pharmaceuticals INC / MA,keep,the SEC name
+verticals ondemand,VEEV,0001393052,,2007-03-07,Verticals Ondemand,keep,the SEC name
+vertiv,VRT,0001674101,,,Vertiv,keep,the SEC name
+vh,CDW,0001402057,,2007-06-08,VH,drop,an acronym of fewer than three letters
+viacom,PARA,0000813828,,2006-01-04,Viacom,drop,"CBS Corp's name until 2006; from 2006 to 2019 Viacom is VIAB, after it ViacomCBS"
+viacom,VIAB,0001339947,,,Viacom,keep,the SEC name
+viacomcbs,PARA,0000813828,,2022-02-14,ViacomCBS,keep,the SEC name
+viatris,VTRS,0001792044,,,Viatris,keep,the SEC name
+vici properties,VICI,0001705696,,,Vici Properties,keep,the SEC name
+virginia holdco,VMC,0001396009,,2007-11-16,Virginia Holdco,keep,the SEC name
+visa,V,0001403161,,2026-12-04,Visa,drop,a common noun (travel visas); a false match in the 2026-12-18 samples
+visa,V,0001403161,,,Visa,drop,a common noun (travel visas); a false match in the 2026-12-18 samples
+visa inc,V,0001403161,,,Visa,keep,the SEC's full name; the short form 'visa' is dropped
+vistra,VST,0001692819,,,Vistra,keep,the SEC name
+vistra energy,VST,0001692819,,2018-01-28,Vistra Energy,keep,the SEC name
+vistra energy,VST,0001692819,,2020-06-28,Vistra Energy,keep,the SEC name
+vivmark residential,VMRK,0000906107,,,Vivmark Residential,keep,the SEC name
+vontier,VNT,0001786842,,,Vontier,keep,the SEC name
+vornado realty,VNO,0000899689,,,Vornado Realty,keep,the SEC name
+vulcan materials,VMC,0001396009,,,Vulcan Materials,keep,the SEC name
+vylor,VYLR,0002128626,,,Vylor,keep,the SEC name
+w w grainger,GWW,0000277135,,,W.W. Grainger,keep,the SEC name
+wabtec,WAB,0000943452,,2000-01-14,Wabtec,keep,the SEC name
+wai,OKE,0001039684,,1997-11-28,WAI,keep,"the SEC name, an acronym"
+wal mart stores,WMT,0000104169,,2018-01-30,WAL Mart Stores,keep,the SEC name
+walgreens boots alliance,WBA,0001618921,,,Walgreens Boots Alliance,keep,the SEC name
+walmart,WMT,0000104169,,2026-12-18,Walmart,keep,the SEC name
+walmart,WMT,0000104169,,,Walmart,keep,the SEC name
+walt disney,DIS,0001001039,,2019-03-17,Walt Disney CO/,keep,the SEC name
+walt disney,DIS,0001744489,,,Walt Disney,keep,the SEC name
+warner bros discovery,DISCA,0001437107,,,Warner Bros. Discovery,keep,the SEC name
+warner bros discovery,DISCK,0001437107,,,Warner Bros. Discovery,keep,the SEC name
+warner bros discovery,WBD,0001437107,,,Warner Bros. Discovery,keep,the SEC name
+warner media,TWX,0001105705,,,Warner Media,keep,the SEC name
+waste management,WM,0000823768,,,Waste Management,keep,the SEC name
+waters,WAT,0001000697,,,Waters,drop,a common word and surname
+waters corp de,WAT,0001000697,,,Waters,keep,the SEC's full name; the short form 'waters' is dropped
+waters corporation,WAT,0001000697,,,,keep,added by hand: the full name; 'waters' is dropped
+waters de,WAT,0001000697,,,Waters,keep,the SEC's full name; the short form 'waters' is dropped
+wec energy,WEC,0000783325,,,WEC Energy,keep,the SEC name
+wellcare,WCG,0001279363,,2004-07-07,Wellcare,keep,the SEC name
+wellcare health plans,WCG,0001279363,,,Wellcare Health Plans,keep,the SEC name
+wellpoint,ELV,0001156039,,2009-12-21,Wellpoint,keep,the SEC name
+wellpoint,ELV,0001156039,,2014-11-12,Wellpoint,keep,the SEC name
+wells fargo,WFC,0000072971,,2012-04-10,Wells Fargo,keep,the SEC name
+wells fargo,WFC,0000072971,,,Wells Fargo,keep,the SEC name
+welltower,WELL,0000766704,,,Welltower,keep,the SEC name
+west,WST,0000105770,,1999-02-11,West,drop,a place word
+west pharmaceutical services,WST,0000105770,,,West Pharmaceutical Services,keep,the SEC name
+western digital,WDC,0000106040,,,Western Digital,keep,the SEC name
+western union,WU,0001365135,,,Western Union,keep,the SEC name
+westinghouse air brake,WAB,0000943452,,1999-11-19,Westinghouse AIR Brake,keep,the SEC name
+westinghouse air brake technologies,WAB,0000943452,,,Westinghouse AIR Brake Technologies,keep,the SEC name
+westrock,SW,0001636023,,2018-11-01,WestRock,keep,the SEC name
+westrock,SW,0001732845,,,WestRock,keep,the SEC name
+weyerhaeuser,WY,0000106535,,,Weyerhaeuser,keep,the SEC name
+whirlpool,WHR,0000106640,,,Whirlpool,keep,the SEC name
+whiskey holdco,SW,0001732845,,2018-08-01,Whiskey Holdco,keep,the SEC name
+whole foods market,WFM,0000865436,,,Whole Foods Market,keep,the SEC name
+williams companies,WMB,0000107263,,2019-06-14,Williams Companies,keep,the SEC name
+williams companies,WMB,0000107263,,,Williams Companies,keep,the SEC name
+williams sonoma,WSM,0000719955,,,Williams Sonoma,keep,the SEC name
+willis,WLTW,0001140536,,2010-01-04,Willis,drop,a surname; Willis Towers Watson matches by its full name
+willis,WLTW,0001140536,,2016-01-05,Willis,drop,a surname; Willis Towers Watson matches by its full name
+willis,WTW,0001140536,,2010-01-04,Willis,drop,a surname; Willis Towers Watson matches by its full name
+willis,WTW,0001140536,,2016-01-05,Willis,drop,a surname; Willis Towers Watson matches by its full name
+willis towers watson,WLTW,0001140536,,,Willis Towers Watson,keep,the SEC name
+willis towers watson,WTW,0001140536,,,Willis Towers Watson,keep,the SEC name
+wisconsin energy,WEC,0000783325,,2015-06-28,Wisconsin Energy,keep,the SEC name
+woolworth,FL,0000850209,,1998-04-06,Woolworth,keep,the SEC name
+workday,WDAY,0001327811,,2007-09-05,Workday,keep,the SEC name
+workday,WDAY,0001327811,,,Workday,keep,the SEC name
+wpl,LNT,0000352541,,1998-02-23,WPL,keep,"the SEC name, an acronym"
+wr grace,SEE,0001012100,,1998-03-29,WR Grace,drop,Sealed Air's name in 1996-98; W. R. Grace was a separate listed company to 2021
+wrkco,SW,0001636023,,,WRKCo,keep,the SEC name
+wyndham destinations,WYN,0001361658,,2021-02-16,Wyndham Destinations,keep,the SEC name
+wyndham worldwide,WYN,0001361658,,2018-05-23,Wyndham Worldwide,keep,the SEC name
+wynn resorts,WYNN,0001174922,,,Wynn Resorts,keep,the SEC name
+xcel energy,XEL,0000072903,,,Xcel Energy,keep,the SEC name
+xerox,XRX,0000108772,,,Xerox,keep,the SEC name
+xilinx,XLNX,0000743988,,1994-12-08,Xilinx,keep,the SEC name
+xilinx,XLNX,0000743988,,,Xilinx,keep,the SEC name
+xl,XL,0000875159,,2016-07-12,XL,drop,an acronym of fewer than three letters
+xl,XL,0000875159,,,XL,drop,an acronym of fewer than three letters
+xl,XL_2016,0000875159,,2016-07-12,XL,drop,an acronym of fewer than three letters
+xl,XL_2016,0000875159,,,XL,drop,an acronym of fewer than three letters
+xl capital,XL,0000875159,,2010-06-30,XL Capital,keep,the SEC name
+xl capital,XL_2016,0000875159,,2010-06-30,XL Capital,keep,the SEC name
+xl group ltd,XL,0000875159,,,XL,keep,the SEC's full name; the short form 'xl' is dropped
+xl group ltd,XL_2016,0000875159,,,XL,keep,the SEC's full name; the short form 'xl' is dropped
+xylem,XYL,0001524472,,,Xylem,keep,the SEC name
+yahoo,YHOO,0001011006,,2017-06-15,Yahoo,keep,the SEC name
+yum brands,YUM,0001041061,,,YUM Brands,keep,the SEC name
+zamalight,LIN,0001707925,,2017-07-12,Zamalight,keep,the SEC name
+zebra technologies,ZBRA,0000877212,,2009-05-05,Zebra Technologies,keep,the SEC name
+zebra technologies,ZBRA,0000877212,,2026-12-01,Zebra Technologies,keep,the SEC name
+zebra technologies,ZBRA,0000877212,,,Zebra Technologies,keep,the SEC name
+zimmer,ZBH,0001136869,,2015-06-08,Zimmer,keep,the SEC name
+zimmer biomet,ZBH,0001136869,,,Zimmer Biomet,keep,the SEC name
+zions bancorporation,ZION,0000109380,,2018-09-17,Zions Bancorporation,keep,the SEC name
+zions bancorporation national association,ZION,0000109380,,,Zions Bancorporation National Association,keep,the SEC name
+zoetis,ZTS,0001555280,,,Zoetis,keep,the SEC name

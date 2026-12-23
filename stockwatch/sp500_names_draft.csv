@@ -1,0 +1,1453 @@
+company,cik,sec_name,from,to,phrase,flag,note
+A,0001090872,AGILENT TECHNOLOGIES INC,1999-11-12,2019-09-16,Agilent Technologies,,former name
+A,0001090872,"AGILENT TECHNOLOGIES, INC.",2019-09-16,,Agilent Technologies,,current name
+AAL,0000006201,AMR CORP,1994-05-15,2013-12-08,AMR,acronym,former name
+AAL,0000006201,American Airlines Group Inc.,2013-12-08,,American Airlines,,current name
+AAP,0001158449,ADVANCE AUTO PARTS INC,,,Advance Auto Parts,,current name
+AAPL,0000320193,APPLE COMPUTER INC,1994-01-26,2007-01-04,Apple Computer,,former name
+AAPL,0000320193,APPLE COMPUTER INC/ FA,1997-07-28,1997-07-28,Apple Computer INC/ FA,,former name
+AAPL,0000320193,APPLE INC,2007-01-10,2019-08-05,Apple,common_word,former name
+AAPL,0000320193,Apple Inc.,2019-08-05,,Apple,common_word,current name
+AA_2016,0000004281,ALUMINUM CO OF AMERICA,1994-02-08,1999-01-04,Aluminum CO OF America,,former name
+AA_2016,0000004281,ALCOA INC,1999-02-10,2014-10-03,Alcoa,,former name
+AA_2016,0000004281,ALCOA INC.,2014-10-09,2016-10-27,Alcoa,,former name
+AA_2016,0000004281,Arconic Inc.,2016-11-01,2020-03-26,Arconic,,former name
+AA_2016,0000004281,Howmet Aerospace Inc.,2020-03-26,,Howmet Aerospace,,current name
+ABBV,0001551152,AbbVie Inc.,,,AbbVie,,current name
+ABMD,0000815094,ABIOMED INC,,,Abiomed,,current name
+ABNB,0001559720,"Airbnb, Inc.",2012-10-24,2026-12-17,Airbnb,,former name
+ABNB,0001559720,"Airbnb, Inc.",2026-12-17,,Airbnb,,current name
+ABT,0000001800,ABBOTT LABORATORIES,,,Abbott Laboratories,,current name
+ACGL,0000947484,RISK CAPITAL HOLDINGS INC,1996-11-07,2000-03-16,Risk Capital,,former name
+ACGL,0000947484,ARCH CAPITAL GROUP LTD,2000-05-15,2005-03-10,Arch Capital,,former name
+ACGL,0000947484,ARCH CAPITAL GROUP LTD.,2005-03-10,,Arch Capital,,current name
+ACN,0001467373,Accenture plc,2009-09-01,2026-12-17,Accenture,,former name
+ACN,0001467373,Accenture plc,2026-12-17,,Accenture,,current name
+ADBE,0000796343,ADOBE SYSTEMS INC,1994-09-09,2018-10-03,Adobe Systems,,former name
+ADBE,0000796343,ADOBE INC.,2018-10-03,,Adobe,,current name
+ADI,0000006281,ANALOG DEVICES INC,,,Analog Devices,,current name
+ADM,0000007084,ARCHER DANIELS MIDLAND CO,1994-08-31,2019-05-07,Archer Daniels Midland,,former name
+ADM,0000007084,Archer-Daniels-Midland Co,2019-06-05,2026-12-11,Archer-Daniels-Midland,,former name
+ADM,0000007084,Archer-Daniels-Midland Co,2026-12-11,,Archer-Daniels-Midland,,current name
+ADP,0000008670,AUTOMATIC DATA PROCESSING INC,,,Automatic Data Processing,,current name
+ADS,0001101215,ALLIANCE DATA SYSTEMS CORP,2000-06-09,2022-03-23,Alliance Data Systems,,former name
+ADS,0001101215,"BREAD FINANCIAL HOLDINGS, INC.",2022-03-23,,Bread Financial,,current name
+ADSK,0000769397,AUTODESK INC,1994-09-14,2019-09-25,Autodesk,,former name
+ADSK,0000769397,"Autodesk, Inc.",2019-09-25,,Autodesk,,current name
+ADT,0001546640,ADT Corp,,,ADT,acronym,current name
+AEE,0001002910,AMEREN CORP,,,Ameren,,current name
+AEP,0000004904,AMERICAN ELECTRIC POWER COMPANY INC,1994-05-16,2002-01-10,American Electric Power,,former name
+AEP,0000004904,AMERICAN ELECTRIC POWER CO INC,2002-01-10,,American Electric Power,,current name
+AES,0000874761,AES CORPORATION,1996-10-09,2005-01-11,AES,acronym,former name
+AES,0000874761,AES CORP,2005-01-11,,AES,acronym,current name
+AET,0001122304,AETNA U S HEALTHCARE INC,2000-08-31,2000-11-30,Aetna U S Healthcare,,former name
+AET,0001122304,AETNA INC /PA/,2000-11-30,,Aetna,,current name
+AFL,0000004977,AFLAC INC,,,Aflac,,current name
+AGN,0001578845,Actavis Ltd,2013-06-17,2013-07-30,Actavis,,former name
+AGN,0001578845,Actavis plc,2013-09-29,2015-06-14,Actavis,,former name
+AGN,0001578845,Allergan plc,2015-06-14,,Allergan,,current name
+AIG,0000005272,AMERICAN INTERNATIONAL GROUP INC,1994-08-12,2021-02-10,American International,,former name
+AIG,0000005272,"AMERICAN INTERNATIONAL GROUP, INC.",2021-02-10,,American International,,current name
+AIV,0000922864,APARTMENT INVESTMENT & MANAGEMENT CO,,,Apartment Investment & Management,,current name
+AIZ,0001267238,ASSURANT INC,2003-10-24,2019-08-22,Assurant,,former name
+AIZ,0001267238,"ASSURANT, INC.",2019-08-22,,Assurant,,current name
+AJG,0000354190,GALLAGHER ARTHUR J & CO,1994-01-25,2019-08-14,Gallagher Arthur J,,former name
+AJG,0000354190,Arthur J. Gallagher & Co.,2019-08-14,,Arthur J. Gallagher,,current name
+AKAM,0001086222,AKAMAI TECHNOLOGIES INC,,,Akamai Technologies,,current name
+ALB,0000915913,ALBEMARLE CORP,,,Albemarle,,current name
+ALGN,0001097149,ALIGN TECHNOLOGY INC,,,Align Technology,,current name
+ALK,0000766421,ALASKA AIR GROUP INC,1994-02-15,2012-05-18,Alaska AIR,,former name
+ALK,0000766421,"ALASKA AIR GROUP, INC.",2012-05-18,,Alaska AIR,,current name
+ALL,0000899051,ALLSTATE CORP,,,Allstate,,current name
+ALLE,0001579241,Allegion plc,,,Allegion,,current name
+ALXN,0000899866,ALEXION PHARMACEUTICALS INC,1996-10-28,2018-06-28,Alexion Pharmaceuticals,,former name
+ALXN,0000899866,"ALEXION PHARMACEUTICALS, INC.",2018-06-28,,Alexion Pharmaceuticals,,current name
+AMAT,0000006951,APPLIED MATERIALS INC /DE,,,Applied Materials,,current name
+AMCR,0001748790,ARCTIC JERSEY Ltd,2018-08-06,2018-10-12,Arctic Jersey,,former name
+AMCR,0001748790,Amcor plc,2018-10-12,,Amcor,,current name
+AMD,0000002488,ADVANCED MICRO DEVICES INC,,,Advanced Micro Devices,,current name
+AME,0001037868,AMETEK INC/,,,Ametek INC/,,current name
+AMG,0001004434,AFFILIATED MANAGERS GROUP INC,1997-10-20,2013-09-20,Affiliated Managers,,former name
+AMG,0001004434,"AFFILIATED MANAGERS GROUP, INC.",2013-09-20,,Affiliated Managers,,current name
+AMGN,0000318154,AMGEN INC,,,Amgen,,current name
+AMP,0000820027,IDS FINANCIAL CORP/MN/,1994-02-14,1995-02-06,IDS Financial,,former name
+AMP,0000820027,AMERICAN EXPRESS FINANCIAL ADVISORS,1995-10-25,2003-03-10,American Express Financial Advisors,,former name
+AMP,0000820027,AMERICAN EXPRESS FINANCIAL CORP,2003-05-14,2005-07-26,American Express Financial,,former name
+AMP,0000820027,AMERIPRISE FINANCIAL INC,2005-07-26,,Ameriprise Financial,,current name
+AMT,0001053507,AMERICAN TOWER SYSTEMS CORP,1998-02-13,1998-05-08,American Tower Systems,,former name
+AMT,0001053507,AMERICAN TOWER CORP /MA/,1998-05-08,,American Tower,,current name
+AMTM,0002011286,Amazon Holdco Inc.,2024-03-07,2024-09-18,Amazon Holdco,,former name
+AMTM,0002011286,"Amentum Holdings, Inc.",2024-09-18,,Amentum,,current name
+AMZN,0001018724,AMAZON COM INC,,,Amazon COM,,current name
+AN,0000350698,REPUBLIC INDUSTRIES INC,1995-12-22,1999-02-16,Republic Industries,,former name
+AN,0000350698,AUTONATION INC /FL,1999-06-04,2009-08-06,Autonation,,former name
+AN,0000350698,"AUTONATION, INC.",2009-08-06,,Autonation,,current name
+ANDV,0000050104,TESORO PETROLEUM CORP /NEW/,1994-11-27,2004-11-04,Tesoro Petroleum,,former name
+ANDV,0000050104,TESORO CORP /NEW/,2004-11-08,2017-07-31,Tesoro,,former name
+ANDV,0000050104,ANDEAVOR,2017-08-07,2018-10-10,Andeavor,,former name
+ANDV,0000050104,ANDEAVOR LLC,2018-10-10,,Andeavor,,current name
+ANET,0001596532,"Arista Networks, Inc.",,,Arista Networks,,current name
+ANSS,0001013462,ANSYS INC,,,Ansys,,current name
+AON,0000315293,AON CORP,1995-11-14,2012-04-02,AON,acronym,former name
+AON,0000315293,Aon plc,2012-04-02,,Aon,,current name
+AOS,0000091142,SMITH A O CORP,,,Smith A O,,current name
+APA,0000006769,APACHE CORP,,,Apache,,current name
+APA,0001841666,APA Corp,,,APA,acronym,current name
+APC,0000773910,ANADARKO PETROLEUM CORP,,,Anadarko Petroleum,,current name
+APD,0000002969,AIR PRODUCTS & CHEMICALS INC /DE/,1994-03-15,2022-04-07,AIR Products & Chemicals,,former name
+APD,0000002969,"Air Products & Chemicals, Inc.",2022-04-07,,Air Products & Chemicals,,current name
+APH,0000820313,AMPHENOL CORP /DE/,,,Amphenol,,current name
+APO,0001858681,"Tango Holdings, Inc.",2021-05-07,2021-11-05,Tango,common_word,former name
+APO,0001858681,"Apollo Global Management, Inc.",2021-11-05,,Apollo Global Management,,current name
+APP,0001751008,Applovin Corp,2021-11-08,2026-11-24,Applovin,,former name
+APP,0001751008,AppLovin Corp,2026-11-24,,AppLovin,,current name
+APTV,0001521332,Delphi Automotive PLC,2011-05-25,2017-11-29,Delphi Automotive,,former name
+APTV,0001521332,Aptiv PLC,2017-11-29,,Aptiv,,current name
+ARE,0001035443,ALEXANDRIA REAL ESTATE EQUITIES INC,1997-05-22,2019-08-09,Alexandria Real Estate Equities,,former name
+ARE,0001035443,"ALEXANDRIA REAL ESTATE EQUITIES, INC.",2019-08-12,2026-12-17,Alexandria Real Estate Equities,,former name
+ARE,0001035443,"ALEXANDRIA REAL ESTATE EQUITIES, INC.",2026-12-17,,Alexandria Real Estate Equities,,current name
+ARES,0001176948,ARES MANAGEMENT LP,2002-07-01,2018-11-26,Ares Management,,former name
+ARES,0001176948,Ares Management Corp,2018-11-26,,Ares Management,,current name
+ARG,0000804212,AIRGAS INC,,,Airgas,,current name
+ARNC_2020,0000004281,ALUMINUM CO OF AMERICA,1994-02-08,1999-01-04,Aluminum CO OF America,,former name
+ARNC_2020,0000004281,ALCOA INC,1999-02-10,2014-10-03,Alcoa,,former name
+ARNC_2020,0000004281,ALCOA INC.,2014-10-09,2016-10-27,Alcoa,,former name
+ARNC_2020,0000004281,Arconic Inc.,2016-11-01,2020-03-26,Arconic,,former name
+ARNC_2020,0000004281,Howmet Aerospace Inc.,2020-03-26,,Howmet Aerospace,,current name
+ATO,0000731802,ATMOS ENERGY CORP,,,Atmos Energy,,current name
+ATVI,0000718877,ACTIVISION INC /NY,1995-08-14,2008-07-06,Activision,,former name
+ATVI,0000718877,"Activision Blizzard, Inc.",2008-07-06,,Activision Blizzard,,current name
+AVB,0000915912,BAY APARTMENT COMMUNITIES INC,1995-02-12,1998-06-01,BAY Apartment Communities,,former name
+AVB,0000915912,AVALON BAY COMMUNITIES INC,1998-08-02,1998-10-05,Avalon BAY Communities,,former name
+AVB,0000915912,AVALONBAY COMMUNITIES INC,1998-10-05,,Avalonbay Communities,,current name
+AVGO,0001441634,Avago Technologies LTD,,,Avago Technologies,,current name
+AVGO,0001649338,Pavonia Ltd,2015-07-28,2015-10-19,Pavonia,,former name
+AVGO,0001649338,Broadcom Ltd,2016-01-21,2018-04-03,Broadcom,,former name
+AVGO,0001730168,Broadcom Ltd,2018-02-06,2018-03-09,Broadcom,,former name
+AVGO,0001730168,Broadcom Inc.,2018-03-09,,Broadcom,,current name
+AVGO,0001649338,Broadcom Pte. Ltd.,2018-04-03,,Broadcom Pte.,,current name
+AVY,0000008818,AVERY DENNISON CORPORATION,1994-05-19,2011-03-17,Avery Dennison,,former name
+AVY,0000008818,Avery Dennison Corp,2011-03-17,,Avery Dennison,,current name
+AWK,0001410636,"American Water Works Company, Inc.",,,American Water Works,,current name
+AXON,0001069183,TASER INTERNATIONAL INC,2001-05-07,2017-03-23,Taser International,,former name
+AXON,0001069183,"AXON ENTERPRISE, INC.",2017-03-23,,Axon Enterprise,,current name
+AXP,0000004962,AMERICAN EXPRESS CO,,,American Express,,current name
+AYI,0001144215,L&C SPINCO INC,2001-07-13,2001-10-29,L&C Spinco,,former name
+AYI,0001144215,ACUITY BRANDS INC,2001-11-30,2025-04-17,Acuity Brands,,former name
+AYI,0001144215,ACUITY INC. (DE),2025-04-17,,Acuity INC. (DE),,current name
+AZO,0000866787,AUTOZONE INC,1996-06-10,2026-12-18,Autozone,,former name
+AZO,0000866787,AUTOZONE INC,2026-12-18,,Autozone,,current name
+BA,0000012927,BOEING CO,,,Boeing,,current name
+BAC,0000070858,NATIONSBANK CORP,1994-05-13,1998-09-28,Nationsbank,,former name
+BAC,0000070858,BANKAMERICA CORP/DE/,1998-10-30,1999-04-23,Bankamerica,,former name
+BAC,0000070858,BANK OF AMERICA CORP /DE/,1999-04-23,,Bank OF America,,current name
+BALL,0000009389,BALL Corp,,,Ball,common_word,current name
+BAX,0000010456,BAXTER INTERNATIONAL INC,,,Baxter International,,current name
+BBBY,0000886158,BED BATH & BEYOND INC,1995-03-07,2023-09-19,BED Bath & Beyond,,former name
+BBBY,0000886158,"20230930-DK-Butterfly-1, Inc.",2023-09-19,,20230930-DK-Butterfly-1,,current name
+BBWI,0000701985,LIMITED INC,1994-06-13,2002-06-12,,,former name
+BBWI,0000701985,LIMITED BRANDS INC,2002-06-17,2013-03-22,Limited Brands,,former name
+BBWI,0000701985,"L Brands, Inc.",2013-04-02,2021-07-30,L Brands,,former name
+BBWI,0000701985,"Bath & Body Works, Inc.",2021-07-30,,Bath & Body Works,,current name
+BBY,0000764478,BEST BUY CO INC,,,Best BUY,,current name
+BCR,0000009892,BARD C R INC /NJ/,,,Bard C R,,current name
+BDX,0000010795,BECTON DICKINSON & CO,,,Becton Dickinson,,current name
+BE,0001664703,Bloom Energy Corp,,,Bloom Energy,,current name
+BEN,0000038777,FRANKLIN RESOURCES INC,1994-11-10,2026-08-14,Franklin Resources,,former name
+BEN,0000038777,FRANKLIN TEMPLETON INC,2026-08-14,,Franklin Templeton,,current name
+BF.B,0000014693,BROWN FORMAN CORP,,,Brown Forman,,current name
+BG,0001996862,Bunge Global SA,,,Bunge Global,,current name
+BG,0001144519,BUNGE LTD,2005-02-28,2020-04-08,Bunge,,former name
+BG,0001144519,Bunge LTD,2005-02-28,2020-04-08,Bunge,,former name
+BG,0001144519,BUNGELTD,2020-04-08,,Bungeltd,,current name
+BHF,0001685040,"Brighthouse Financial, Inc.",,,Brighthouse Financial,,current name
+BHI_2017,0000808362,BAKER HUGHES INC,1994-02-14,2017-06-30,Baker Hughes,,former name
+BHI_2017,0000808362,BAKER HUGHES a GE Co LLC,2017-04-28,2020-04-13,Baker Hughes a GE,,former name
+BHI_2017,0000808362,Baker Hughes Holdings LLC,2020-04-13,,Baker Hughes,,current name
+BIIB,0000875045,IDEC PHARMACEUTICALS CORP / CA,1996-07-10,1997-02-14,Idec Pharmaceuticals Corp / CA,,former name
+BIIB,0000875045,IDEC PHARMACEUTICALS CORP / DE,1997-10-01,2003-11-12,Idec Pharmaceuticals Corp / DE,,former name
+BIIB,0000875045,BIOGEN IDEC INC,2003-11-12,2007-04-25,Biogen Idec,,former name
+BIIB,0000875045,BIOGEN IDEC INC.,2007-01-17,2015-03-20,Biogen Idec,,former name
+BIIB,0000875045,BIOGEN INC.,2015-03-20,,Biogen,,current name
+BIO,0000012208,BIO RAD LABORATORIES INC,1994-05-12,2018-06-18,BIO RAD Laboratories,,former name
+BIO,0000012208,"BIO-RAD LABORATORIES, INC.",2018-06-18,,Bio-Rad Laboratories,,current name
+BKNG,0001075531,PRICELINE COM INC,1998-12-23,2014-03-19,Priceline COM,,former name
+BKNG,0001075531,Priceline Group Inc.,2014-04-01,2018-02-16,Priceline,,former name
+BKNG,0001075531,Booking Holdings Inc.,2018-02-16,,Booking,common_word,current name
+BKR,0001701605,"Bear Newco, Inc.",2017-03-29,2017-05-30,Bear Newco,,former name
+BKR,0001701605,Baker Hughes a GE Co,2017-04-26,2019-10-10,Baker Hughes a GE,,former name
+BKR,0001701605,Baker Hughes Co,2019-10-10,,Baker Hughes,,current name
+BLDR,0001316835,"Builders FirstSource, Inc.",,,Builders FirstSource,,current name
+BLK,0001364742,"New BlackRock, Inc.",2006-06-08,2006-09-28,New BlackRock,,former name
+BLK,0001364742,BlackRock Inc.,2006-09-04,2024-09-25,BlackRock,,former name
+BLK,0001364742,"BlackRock, Inc.",2006-10-02,2006-10-04,BlackRock,,former name
+BLK,0002012383,"BlackRock Funding, Inc. /DE",2024-02-20,2024-10-01,BlackRock Funding,,former name
+BLK,0001364742,"BlackRock Finance, Inc.",2024-09-25,,BlackRock Finance,,current name
+BLK,0002012383,"BlackRock, Inc.",2024-10-01,2026-12-09,BlackRock,,former name
+BLK,0002012383,"BlackRock, Inc.",2026-12-09,,BlackRock,,current name
+BMY,0000014272,BRISTOL MYERS SQUIBB CO,,,Bristol Myers Squibb,,current name
+BNY,0001390777,Bank of New York Mellon Corp,,,Bank of New York Mellon,,current name
+BR,0001383312,BSG LLC,2006-12-19,2006-12-19,BSG,acronym,former name
+BR,0001383312,"BROADRIDGE FINANCIAL SOLUTIONS, LLC",2007-02-09,2007-03-21,Broadridge Financial Solutions,,former name
+BR,0001383312,"BROADRIDGE FINANCIAL SOLUTIONS, INC.",2007-02-25,2026-12-09,Broadridge Financial Solutions,,former name
+BR,0001383312,"BROADRIDGE FINANCIAL SOLUTIONS, INC.",2026-12-09,,Broadridge Financial Solutions,,current name
+BRCM,0001054374,BROADCOM CORP,,,Broadcom,,current name
+BRK.B,0001067983,NBH INC,1998-08-10,1999-01-05,NBH,acronym,former name
+BRK.B,0001067983,BERKSHIRE HATHAWAY INC,1999-01-05,,Berkshire Hathaway,,current name
+BRO,0000079282,POE & BROWN INC,1994-02-14,1999-03-15,POE & Brown,,former name
+BRO,0000079282,BROWN & BROWN INC,1999-08-09,2017-11-03,Brown & Brown,,former name
+BRO,0000079282,"BROWN & BROWN, INC",2017-11-13,2017-11-13,Brown & Brown,,former name
+BRO,0000079282,"BROWN & BROWN, INC.",2017-11-13,,Brown & Brown,,current name
+BSX,0000885725,BOSTON SCIENTIFIC CORP,,,Boston Scientific,,current name
+BWA,0000908255,BORG WARNER AUTOMOTIVE INC,1995-02-15,2000-02-15,Borg Warner Automotive,,former name
+BWA,0000908255,BORGWARNER INC,2000-02-15,,Borgwarner,,current name
+BX,0001393818,Blackstone Group L.P.,2007-03-22,2019-06-28,Blackstone Group L.P.,,former name
+BX,0001393818,Blackstone Group Inc,2019-07-01,2021-08-05,Blackstone,,former name
+BX,0001393818,Blackstone Inc,2021-08-06,2022-04-07,Blackstone,,former name
+BX,0001393818,Blackstone Inc.,2022-04-07,,Blackstone,,current name
+BXLT,0001620546,Baxalta Inc,,,Baxalta,,current name
+BXP,0001037540,BOSTON PROPERTIES INC,1997-12-16,2024-06-20,Boston Properties,,former name
+BXP,0001037540,"BXP, Inc.",2024-06-20,,BXP,acronym,current name
+C,0000831001,CITIGROUP INC,1994-02-01,2026-12-18,Citigroup,,former name
+C,0000831001,TRAVELERS INC,1994-02-10,1995-01-30,Travelers,common_word,former name
+C,0000831001,TRAVELERS GROUP INC,1995-11-13,1998-09-10,Travelers,common_word,former name
+C,0000831001,CITIGROUP INC,2026-12-18,,Citigroup,,current name
+CA,0000356028,COMPUTER ASSOCIATES INTERNATIONAL INC,1994-06-21,2006-01-31,Computer Associates International,,former name
+CA,0000356028,"CA, INC.",2006-01-31,,CA,acronym,current name
+CAG,0000023217,CONAGRA INC /DE/,1994-04-22,2000-06-30,Conagra,,former name
+CAG,0000023217,CONAGRA FOODS INC /DE/,2000-10-11,2016-10-21,Conagra Foods,,former name
+CAG,0000023217,CONAGRA BRANDS INC.,2016-10-21,,Conagra Brands,,current name
+CAH,0000721371,CARDINAL DISTRIBUTION INC,1994-02-16,1994-02-17,Cardinal Distribution,,former name
+CAH,0000721371,CARDINAL HEALTH INC,1994-08-19,2026-12-03,Cardinal Health,,former name
+CAH,0000721371,CARDINAL HEALTH INC,2026-12-03,,Cardinal Health,,current name
+CAM,0000941548,COOPER CAMERON CORP,1995-08-09,2006-05-16,Cooper Cameron,,former name
+CAM,0000941548,CAMERON INTERNATIONAL CORP,2006-05-16,,Cameron International,,current name
+CARR,0001783180,CARRIER GLOBAL Corp,,,Carrier Global,,current name
+CASY,0000726958,CASEYS GENERAL STORES INC,,,Caseys General Stores,,current name
+CAT,0000018230,CATERPILLAR INC,,,Caterpillar,,current name
+CB,0000896159,ACE Ltd,2009-12-17,2016-01-15,ACE,common_word,former name
+CB,0000896159,ACE LTD,2009-12-17,2016-01-15,ACE,common_word,former name
+CB,0000896159,Chubb Ltd,2016-01-15,,Chubb,,current name
+CBOE,0001374310,"CBOE Holdings, Inc.",2007-01-25,2017-10-13,Cboe,,former name
+CBOE,0001374310,"Cboe Global Markets, Inc.",2017-10-13,,Cboe Global Markets,,current name
+CBRE,0001138118,CBRE HOLDING INC,2001-07-16,2003-12-05,Cbre,,former name
+CBRE,0001138118,CB RICHARD ELLIS SERVICES INC,2004-02-17,2004-02-17,CB Richard Ellis Services,,former name
+CBRE,0001138118,CB RICHARD ELLIS GROUP INC,2004-02-18,2011-09-09,CB Richard Ellis,,former name
+CBRE,0001138118,"CBRE GROUP, INC.",2011-09-09,,Cbre,,current name
+CCE,0001491675,International CCE Inc.,2010-05-24,2010-09-30,International CCE,,former name
+CCE,0001491675,"COCA-COLA ENTERPRISES, INC.",2010-06-21,2016-05-25,Coca-Cola Enterprises,,former name
+CCE,0001491675,"COCA-COLA EUROPEAN PARTNERS US, LLC",2016-05-25,,Coca-Cola European Partners US,,current name
+CCI,0001051470,CROWN CASTLE INTERNATIONAL CORP,1998-01-07,2022-07-24,Crown Castle International,,former name
+CCI,0001051470,CROWN CASTLE INC.,2022-07-24,,Crown Castle,,current name
+CCL,0000815097,CARNIVAL CRUISE LINES INC,1994-01-21,1994-01-21,Carnival Cruise Lines,,former name
+CCL,0000815097,CARNIVAL CORP,1995-03-21,2026-04-29,Carnival,common_word,former name
+CCL,0000815097,Carnival Corp Ltd.,2026-04-29,,Carnival,common_word,current name
+CDNS,0000813672,CADENCE DESIGN SYSTEMS INC,,,Cadence Design Systems,,current name
+CDW,0001402057,"VH Holdings, Inc.",2007-06-08,2007-06-08,VH,acronym,former name
+CDW,0001402057,CDW Corp,2007-06-08,,CDW,acronym,current name
+CE,0001306830,Celanese Corp,,,Celanese,,current name
+CEG,0001868275,"Constellation Newholdco, Inc.",2021-07-26,2021-11-12,Constellation Newholdco,,former name
+CEG,0001868275,Constellation Energy Corp,2021-11-12,,Constellation Energy,,current name
+CELG,0000816284,CELGENE CORP /DE/,,,Celgene,,current name
+CERN,0000804753,CERNER CORP /MO/,1994-02-13,2019-07-16,Cerner,,former name
+CERN,0000804753,CERNER Corp,2019-07-16,,Cerner,,current name
+CF,0001324404,"CF Industries Holdings, Inc.",,,CF Industries,,current name
+CFG,0000759944,CITIZENS FINANCIAL GROUP INC/DE,1999-07-01,2000-02-08,Citizens Financial,,former name
+CFG,0000759944,CITIZENS FINANCIAL GROUP INC/RI,2000-02-08,,Citizens Financial,,current name
+CHD,0000313927,CHURCH & DWIGHT CO INC /DE/,,,Church & Dwight,,current name
+CHK,0000895126,CHESAPEAKE ENERGY CORP,1995-12-11,2024-09-26,Chesapeake Energy,,former name
+CHK,0000895126,EXPAND ENERGY Corp,2024-09-26,,Expand Energy,,current name
+CHRW,0001043277,C H ROBINSON WORLDWIDE INC,1997-10-09,2019-07-02,C H Robinson Worldwide,,former name
+CHRW,0001043277,"C. H. ROBINSON WORLDWIDE, INC.",2019-07-02,,C. H. Robinson Worldwide,,current name
+CHTR,0001091667,CHARTER COMMUNICATIONS INC /MO/,1999-12-02,2009-12-15,Charter Communications,,former name
+CHTR,0001091667,"CHARTER COMMUNICATIONS, INC. /MO/",2009-12-15,,Charter Communications,,current name
+CI,0000701221,CIGNA CORP,1994-12-22,2018-12-18,Cigna,,former name
+CI,0001739940,"Halfmoon Parent, Inc.",2018-05-16,2018-12-20,Halfmoon Parent,,former name
+CI,0000701221,Cigna Holding Co,2018-12-18,,Cigna,,current name
+CI,0001739940,Cigna Corp,2018-12-26,2023-02-09,Cigna,,former name
+CI,0001739940,Cigna Group,2023-02-09,,Cigna,,current name
+CIEN,0000936395,CIENA CORP,,,Ciena,,current name
+CINF,0000020286,CINCINNATI FINANCIAL CORP,,,Cincinnati Financial,,current name
+CL,0000021665,COLGATE PALMOLIVE CO,1994-05-18,2026-12-04,Colgate Palmolive,,former name
+CL,0000021665,COLGATE PALMOLIVE CO,2026-12-04,,Colgate Palmolive,,current name
+CLX,0000021076,CLOROX CO /DE/,1994-03-28,2026-12-17,Clorox,,former name
+CLX,0000021076,CLOROX CO /DE/,2026-12-17,,Clorox,,current name
+CMA,0000028412,COMERICA INC /NEW/,1994-02-09,2025-08-24,Comerica,,former name
+CMA,0000028412,COMERICA INC,2025-08-24,,Comerica,,current name
+CMCSA,0001166691,AT&T COMCAST CORP,2002-04-10,2002-11-18,AT&T Comcast,,former name
+CMCSA,0001166691,COMCAST CORP,2002-11-18,,Comcast,,current name
+CME,0001156375,CHICAGO MERCANTILE EXCHANGE HOLDINGS INC,2001-08-07,2007-07-13,Chicago Mercantile Exchange,,former name
+CME,0001156375,CME GROUP INC.,2007-07-13,,CME,acronym,current name
+CMG,0001058090,CHIPOTLE MEXICAN GRILL INC,,,Chipotle Mexican Grill,,current name
+CMI,0000026172,CUMMINS ENGINE CO INC,1994-03-10,2001-08-29,Cummins Engine,,former name
+CMI,0000026172,CUMMINS INC,2001-08-29,,Cummins,,current name
+CMS,0000811156,CMS ENERGY CORP,,,CMS Energy,,current name
+CNC,0001071739,CENTENE CORP,,,Centene,,current name
+CNP,0001130310,RELIANT ENERGY REGCO INC,2001-09-17,2001-09-17,Reliant Energy Regco,,former name
+CNP,0001130310,CENTERPOINT ENERGY INC,2001-12-18,2026-12-02,Centerpoint Energy,,former name
+CNP,0001130310,CENTERPOINT ENERGY INC,2026-12-02,,Centerpoint Energy,,current name
+CNX,0001070412,CONSOL ENERGY INC,2005-01-27,2017-11-17,Consol Energy,,former name
+CNX,0001070412,CONSOL Energy Inc,2005-01-27,2017-11-17,Consol Energy,,former name
+CNX,0001070412,CNX Resources Corp,2017-11-17,,CNX Resources,,current name
+COF,0000927628,CAPITAL ONE FINANCIAL CORP,,,Capital ONE Financial,,current name
+COHR,0000820318,II-VI INC,1995-10-04,2022-09-01,Ii-Vi,,former name
+COHR,0000820318,COHERENT CORP.,2022-09-01,,Coherent,common_word,current name
+COIN,0001679788,"Coinbase Global, Inc.",,,Coinbase Global,,current name
+COL,0001137411,NEW ROCKWELL COLLINS INC,2001-06-14,2001-06-14,NEW Rockwell Collins,,former name
+COL,0001137411,ROCKWELL COLLINS INC,2001-06-14,,Rockwell Collins,,current name
+COO,0000711404,COOPER COMPANIES INC,1994-08-01,2019-06-26,Cooper Companies,,former name
+COO,0000711404,"COOPER COMPANIES, INC.",2019-06-26,,Cooper Companies,,current name
+COP,0001163165,CORVETTEPORSCHE CORP,2001-12-07,2001-12-07,Corvetteporsche,,former name
+COP,0001163165,CONOCOPHILLIPS,2001-12-07,,Conocophillips,,current name
+COR,0001140859,AMERISOURCE BERGEN CORP,2001-06-05,2001-10-09,Amerisource Bergen,,former name
+COR,0001140859,AMERISOURCEBERGEN CORP,2001-10-19,2023-08-15,Amerisourcebergen,,former name
+COR,0001140859,"Cencora, Inc.",2023-08-15,,Cencora,,current name
+COST,0000909832,PRICE/COSTCO INC,1994-01-05,1997-01-06,PRICE/COSTCO,,former name
+COST,0000909832,COSTCO COMPANIES INC,1997-12-18,1999-06-29,Costco Companies,,former name
+COST,0000909832,COSTCO WHOLESALE CORP /NEW,1999-06-29,,Costco Wholesale,,current name
+COTY,0001024305,COTY INC /,2007-03-23,2013-06-13,Coty INC /,,former name
+COTY,0001024305,COTY INC.,2013-06-13,,Coty,,current name
+CPAY,0001175454,FLEETCOR TECHNOLOGIES INC,2002-06-03,2024-03-14,Fleetcor Technologies,,former name
+CPAY,0001175454,"CORPAY, INC.",2024-03-14,,Corpay,,current name
+CPB,0000016732,CAMPBELL SOUP CO,1994-12-14,2024-11-12,Campbell Soup,,former name
+CPB,0000016732,CAMPBELL'S Co,2024-11-12,,CAMPBELL'S,,current name
+CPGX,0001629995,"Columbia Pipeline Group, Inc.",,,Columbia Pipeline,,current name
+CPRI,0001530721,Michael Kors Holdings Ltd,2011-12-02,2018-12-21,Michael Kors,,former name
+CPRI,0001530721,Capri Holdings Ltd,2018-12-21,,Capri,,current name
+CPRT,0000900075,COPART INC,,,Copart,,current name
+CPT,0000906345,CAMDEN PROPERTY TRUST,,,Camden Property,,current name
+CRH,0000849395,CRH PUBLIC LTD CO,,,CRH Public,,current name
+CRL,0001100682,CHARLES RIVER LABORATORIES HOLDINGS INC,1999-12-08,2000-01-28,Charles River Laboratories,,former name
+CRL,0001100682,CHARLES RIVER LABORATORIES INTERNATIONAL INC,2000-06-23,2019-05-30,Charles River Laboratories International,,former name
+CRL,0001100682,"CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",2019-05-30,,Charles River Laboratories International,,current name
+CRM,0001108524,SALESFORCE COM INC,2003-12-18,2019-08-05,Salesforce COM,,former name
+CRM,0001108524,"SALESFORCE.COM, INC.",2019-06-14,2022-03-31,SALESFORCE.COM,,former name
+CRM,0001108524,"Salesforce, Inc.",2022-03-31,,Salesforce,,current name
+CRWD,0001535527,"CrowdStrike Holdings, Inc.",,,CrowdStrike,,current name
+CSCO,0000858877,CISCO SYSTEMS INC,1995-02-13,2011-11-22,Cisco Systems,,former name
+CSCO,0000858877,"CISCO SYSTEMS, INC.",2011-10-18,2026-12-17,Cisco Systems,,former name
+CSCO,0000858877,"CISCO SYSTEMS, INC.",2026-12-17,,Cisco Systems,,current name
+CSGP,0001057352,REALTY INFORMATION GROUP INC,1998-07-17,1999-05-05,Realty Information,,former name
+CSGP,0001057352,COSTAR GROUP INC,1999-12-10,2019-06-25,Costar,,former name
+CSGP,0001057352,"COSTAR GROUP, INC.",2019-07-23,2026-11-16,Costar,,former name
+CSGP,0001057352,"COSTAR GROUP, INC.",2026-11-16,,Costar,,current name
+CSRA,0001646383,Computer Sciences Government Services Inc.,2015-07-09,2015-11-05,Computer Sciences Government Services,,former name
+CSRA,0001646383,CSRA Inc.,2015-11-05,,Csra,,current name
+CSX,0000277948,CSX CORP,,,CSX,acronym,current name
+CTAS,0000723254,CINTAS CORP,,,Cintas,,current name
+CTLT,0001596783,PTS Holdings Corp.,2014-01-23,2014-01-23,PTS,acronym,former name
+CTLT,0001596783,"Catalent, Inc.",2014-01-23,,Catalent,,current name
+CTRA,0000858470,CABOT OIL & GAS CORP,1994-05-11,2021-09-28,Cabot OIL & GAS,,former name
+CTRA,0000858470,Coterra Energy Inc.,2021-09-28,,Coterra Energy,,current name
+CTSH,0001058290,COGNIZANT TECHNOLOGY SOLUTIONS CORP,,,Cognizant Technology Solutions,,current name
+CTVA,0001755672,"Corteva, Inc.",,,Corteva,,current name
+CTXS,0000877890,CITRIX SYSTEMS INC,,,Citrix Systems,,current name
+CVC,0001053112,CSC PARENT CORP,1998-03-03,1998-03-03,CSC Parent,,former name
+CVC,0001053112,CABLEVISIONS SYSTEM CORP /NY,1998-03-11,1998-03-15,Cablevisions System,,former name
+CVC,0001053112,CABLEVISION SYSTEMS CORP /NY,1998-03-15,,Cablevision Systems,,current name
+CVNA,0001690820,CARVANA CO.,,,Carvana,,current name
+CVS,0000064803,MELVILLE CORP,1994-03-31,1997-01-10,Melville,,former name
+CVS,0000064803,CVS CORP,1997-02-07,2007-03-22,CVS,acronym,former name
+CVS,0000064803,CVS CAREMARK CORP,2006-12-27,2014-09-03,CVS Caremark,,former name
+CVS,0000064803,CVS/CAREMARK CORP,2007-03-23,2007-05-08,CVS/CAREMARK,,former name
+CVS,0000064803,CVS HEALTH Corp,2014-09-03,,CVS Health,,current name
+CVX,0000093410,CHEVRONTEXACO CORP,2001-11-01,2005-05-04,Chevrontexaco,,former name
+CVX,0000093410,CHEVRON CORP,2005-05-04,,Chevron,common_word,current name
+CXO,0001358071,CONCO RESOURCES INC,2006-03-13,2006-03-13,Conco Resources,,former name
+CXO,0001358071,CONCHO RESOURCES INC,2006-03-13,,Concho Resources,,current name
+CZR,0001590895,Eclair Holdings Co,2013-11-04,2014-09-19,Eclair,common_word,former name
+CZR,0001590895,"Eldorado Resorts, Inc.",2014-09-19,2020-07-17,Eldorado Resorts,,former name
+CZR,0001590895,"Caesars Entertainment, Inc.",2020-07-17,,Caesars Entertainment,,current name
+D,0000715957,DOMINION RESOURCES INC /VA/,1995-02-21,2017-05-15,Dominion Resources,,former name
+D,0000715957,DOMINION ENERGY INC /VA/,2017-05-15,2019-10-03,Dominion Energy,,former name
+D,0000715957,"DOMINION ENERGY, INC",2019-10-03,,Dominion Energy,,current name
+DAL,0000027904,DELTA AIR LINES INC /DE/,1994-02-14,2019-08-08,Delta AIR Lines,,former name
+DAL,0000027904,"DELTA AIR LINES, INC.",2019-08-08,,Delta AIR Lines,,current name
+DASH,0001792789,DoorDash Inc,2020-02-13,2021-02-24,DoorDash,,former name
+DASH,0001792789,"DoorDash, Inc.",2021-02-25,2026-12-18,DoorDash,,former name
+DASH,0001792789,"DoorDash, Inc.",2026-12-18,,DoorDash,,current name
+DAY,0001725057,Ceridian HCM Holding Inc.,2018-01-11,2024-01-25,Ceridian HCM,,former name
+DAY,0001725057,"Dayforce, Inc.",2024-01-25,,Dayforce,,current name
+DD,0001666700,DowDuPont Inc.,2016-03-01,2019-05-31,DowDuPont,,former name
+DD,0001666700,"DuPont de Nemours, Inc.",2019-05-31,,DuPont de Nemours,,current name
+DDOG,0001561550,"Datadog, Inc.",,,Datadog,,current name
+DD_2017,0000030554,DUPONT E I DE NEMOURS & CO,1994-01-06,2022-11-04,Dupont E I DE Nemours,,former name
+DD_2017,0000030554,"EIDP, Inc.",2022-11-04,,Eidp,,current name
+DE,0000315189,DEERE & CO,,,Deere,,current name
+DECK,0000910521,DECKERS OUTDOOR CORP,,,Deckers Outdoor,,current name
+DELL,0001571996,Denali Holding Inc.,2013-07-24,2016-07-21,Denali,,former name
+DELL,0001571996,Dell Technologies Inc,2016-01-14,2020-01-29,Dell Technologies,,former name
+DELL,0001571996,Dell Technologies Inc.,2020-01-29,,Dell Technologies,,current name
+DFS,0001393612,Discover Financial Services,,,Discover Financial Services,,current name
+DG,0000029534,DOLLAR GENERAL CORP,,,Dollar General,,current name
+DGX,0001022079,CORNING CLINICAL LABORATORIES INC,1996-12-13,1997-03-19,Corning Clinical Laboratories,,former name
+DGX,0001022079,QUEST DIAGNOSTICS INC,1997-03-19,,Quest Diagnostics,,current name
+DHI,0000882184,HORTON D R INC /DE/,,,Horton D R,,current name
+DHR,0000313616,DANAHER CORP /DE/,,,Danaher,,current name
+DIS,0001001039,DC HOLDCO INC,1995-09-19,1996-01-17,DC Holdco,,former name
+DIS,0001001039,WALT DISNEY CO/,1996-10-14,2019-03-17,Walt Disney CO/,,former name
+DIS,0001744489,TWDC Holdco 613 Corp,2018-06-25,2018-06-28,Twdc Holdco 613,,former name
+DIS,0001744489,TWDC Holdco 613 Corp.,2018-06-27,2018-06-27,Twdc Holdco 613,,former name
+DIS,0001744489,Walt Disney Co,2018-06-28,,Walt Disney,,current name
+DIS,0001001039,TWDC Enterprises 18 Corp.,2019-03-17,,Twdc Enterprises 18,,current name
+DISCA,0001437107,"Discovery Communications, Inc.",2008-06-10,2018-03-04,Discovery Communications,,former name
+DISCA,0001437107,"Discovery, Inc.",2018-03-05,2022-04-07,Discovery,common_word,former name
+DISCA,0001437107,"Warner Bros. Discovery, Inc.",2022-04-07,,Warner Bros. Discovery,,current name
+DISCK,0001437107,"Discovery Communications, Inc.",2008-06-10,2018-03-04,Discovery Communications,,former name
+DISCK,0001437107,"Discovery, Inc.",2018-03-05,2022-04-07,Discovery,common_word,former name
+DISCK,0001437107,"Warner Bros. Discovery, Inc.",2022-04-07,,Warner Bros. Discovery,,current name
+DISH,0001001082,ECHOSTAR COMMUNICATIONS CORP,1996-08-12,2008-01-13,Echostar Communications,,former name
+DISH,0001001082,DISH Network CORP,2008-01-13,,Dish Network,,current name
+DLPH_2017,0001521332,Delphi Automotive PLC,2011-05-25,2017-11-29,Delphi Automotive,,former name
+DLPH_2017,0001521332,Aptiv PLC,2017-11-29,,Aptiv,,current name
+DLR,0001297996,"Digital Realty Trust, Inc.",2019-06-10,2026-10-30,Digital Realty,,former name
+DLR,0001297996,"DIGITAL REALTY TRUST, INC.",2026-10-30,,Digital Realty,,current name
+DLTR,0000935703,DOLLAR TREE STORES INC,1996-12-09,2008-03-28,Dollar Tree Stores,,former name
+DLTR,0000935703,DOLLAR TREE INC,2008-02-01,2019-07-12,Dollar Tree,,former name
+DLTR,0000935703,"DOLLAR TREE, INC.",2019-07-12,,Dollar Tree,,current name
+DNB,0001115222,DUN & BRADSTREET CORP/NW,2000-09-13,,DUN & Bradstreet,,current name
+DO,0000949039,DIAMOND OFFSHORE DRILLING INC,1996-05-22,2017-01-29,Diamond Offshore Drilling,,former name
+DO,0000949039,"DIAMOND OFFSHORE DRILLING, INC.",2017-01-29,,Diamond Offshore Drilling,,current name
+DOC,0000765880,HEALTH CARE PROPERTY INVESTORS INC,1994-03-28,2007-09-10,Health Care Property Investors,,former name
+DOC,0000765880,"HCP, INC.",2007-09-20,2019-10-01,HCP,acronym,former name
+DOC,0000765880,"HEALTHPEAK PROPERTIES, INC.",2019-10-01,,Healthpeak Properties,,current name
+DOV,0000029905,DOVER Corp,,,Dover,common_word,current name
+DOW,0001751788,Dow Holdings Inc.,2018-09-07,2019-02-12,Dow,,former name
+DOW,0001751788,Dow Inc.,2019-05-20,2026-12-01,Dow,,former name
+DOW,0001751788,DOW INC.,2026-12-01,,DOW,acronym,current name
+DOW_2017,0000029915,DOW CHEMICAL CO /DE/,,,DOW Chemical,,current name
+DPZ,0001286681,DOMINOS PIZZA INC,,,Dominos Pizza,,current name
+DRE,0000783280,DUKE REALTY INVESTMENTS INC,1994-08-25,1999-05-03,Duke Realty Investments,,former name
+DRE,0000783280,DUKE WEEKS REALTY CORP,1999-11-11,2001-04-17,Duke Weeks Realty,,former name
+DRE,0000783280,DUKE REALTY CORP,2001-04-17,,Duke Realty,,current name
+DRI,0000940944,DARDEN RESTAURANTS INC,,,Darden Restaurants,,current name
+DTE,0000936340,DTE ENERGY CO,1995-02-01,,DTE Energy,,current name
+DUK,0001326160,Deer Holding Corp.,2005-05-09,2005-06-22,Deer,common_word,former name
+DUK,0001326160,Duke Energy Holding Corp.,2005-07-01,2006-04-03,Duke Energy,,former name
+DUK,0001326160,Duke Energy CORP,2006-04-03,,Duke Energy,,current name
+DVA,0000927066,TOTAL RENAL CARE HOLDINGS INC,1996-08-14,2000-01-28,Total Renal Care,,former name
+DVA,0000927066,DAVITA INC,2000-11-17,2012-11-02,Davita,,former name
+DVA,0000927066,DAVITA HEALTHCARE PARTNERS INC.,2012-08-02,2016-08-12,Davita Healthcare Partners,,former name
+DVA,0000927066,DAVITA INC.,2016-08-12,,Davita,,current name
+DVN,0001090012,DEVON ENERGY CORP,1999-11-12,2000-05-31,Devon Energy,,former name
+DVN,0001090012,DEVON ENERGY CORP/DE,2000-05-31,,Devon Energy,,current name
+DXC,0001688568,"Everett SpinCo, Inc.",2016-11-02,2017-03-31,Everett SpinCo,,former name
+DXC,0001688568,DXC Technology Co,2017-03-31,,DXC Technology,,current name
+DXCM,0001093557,DEXCOM INC,,,Dexcom,,current name
+EA,0000712515,ELECTRONIC ARTS INC,1994-09-07,2007-09-04,Electronic Arts,,former name
+EA,0000712515,ELECTRONIC ARTS INC.,2007-09-04,,Electronic Arts,,current name
+EBAY,0001065088,EBAY INC,,,Ebay,,current name
+ECHO,0001415404,EchoStar Holding CORP,2007-11-06,2008-01-11,EchoStar,,former name
+ECHO,0001415404,EchoStar CORP,2008-01-11,,EchoStar,,current name
+ECL,0000031462,ECOLAB INC,1994-02-09,2015-09-09,Ecolab,,former name
+ECL,0000031462,ECOLAB INC.,2015-09-09,,Ecolab,,current name
+ED,0001047862,CONSOLIDATED EDISON INC,,,Consolidated Edison,,current name
+EFX,0000033185,EQUIFAX INC,1994-02-14,2026-11-18,Equifax,,former name
+EFX,0000033185,EQUIFAX INC,2026-11-18,,Equifax,,current name
+EG,0001095073,EVEREST REINSURANCE GROUP LTD,1999-12-22,2000-03-08,Everest Reinsurance,,former name
+EG,0001095073,EVEREST RE GROUP LTD,2000-04-10,2023-07-06,Everest RE,,former name
+EG,0001095073,"EVEREST GROUP, LTD.",2023-07-06,,Everest,,current name
+EIX,0000827052,SCECORP,1994-02-14,1996-01-12,Scecorp,,former name
+EIX,0000827052,EDISON INTERNATIONAL,1996-01-12,,Edison International,,current name
+EL,0001001250,ESTEE LAUDER COMPANIES INC,,,Estee Lauder Companies,,current name
+ELV,0001156039,ANTHEM INC,2001-12-17,2004-11-30,Anthem,common_word,former name
+ELV,0001156039,WELLPOINT INC,2004-11-30,2009-12-21,Wellpoint,,former name
+ELV,0001156039,"WELLPOINT, INC",2010-01-06,2014-11-12,Wellpoint,,former name
+ELV,0001156039,"Anthem, Inc.",2014-12-02,2022-06-24,Anthem,common_word,former name
+ELV,0001156039,"Elevance Health, Inc.",2022-06-24,,Elevance Health,,current name
+EMC,0000790070,EMC CORP,,,EMC,acronym,current name
+EME,0000105634,JWP INC/DE/,1994-01-07,1994-11-21,JWP,acronym,former name
+EME,0000105634,EMCOR GROUP INC,1994-12-22,2019-07-31,Emcor,,former name
+EME,0000105634,"EMCOR Group, Inc.",2019-07-31,,Emcor,,current name
+EMN,0000915389,EASTMAN CHEMICAL CO,,,Eastman Chemical,,current name
+EMR,0000032604,EMERSON ELECTRIC CO,,,Emerson Electric,,current name
+ENDP,0001593034,Endo International Ltd,2013-12-10,2014-01-26,Endo International,,former name
+ENDP,0001593034,Endo International plc,2014-01-26,,Endo International,,current name
+ENPH,0001463101,"Enphase Energy, Inc.",,,Enphase Energy,,current name
+EOG,0000821189,ENRON OIL & GAS CO,1994-02-08,1999-08-10,Enron OIL & GAS,,former name
+EOG,0000821189,EOG RESOURCES INC,1999-08-10,,EOG Resources,,current name
+EPAM,0001352010,EPAM SYSTEMS INC,2006-01-31,2007-12-12,Epam Systems,,former name
+EPAM,0001352010,"EPAM Systems, Inc.",2007-12-12,,Epam Systems,,current name
+EQIX,0001101239,EQUINIX INC,,,Equinix,,current name
+EQT,0000033213,EQUITABLE RESOURCES INC /PA/,1994-05-18,2009-02-04,Equitable Resources,,former name
+EQT,0000033213,EQT Corp,2009-02-04,,EQT,acronym,current name
+ERIE,0000922621,ERIE INDEMNITY CO,,,Erie Indemnity,,current name
+ES,0000072741,NORTHEAST UTILITIES,1994-07-28,2015-04-29,Northeast Utilities,,former name
+ES,0000072741,NORTHEAST UTILITIES SYSTEM,1996-11-27,2004-11-30,Northeast Utilities System,,former name
+ES,0000072741,EVERSOURCE ENERGY,2015-04-29,,Eversource Energy,,current name
+ESRX,0001532063,"Aristotle Holding, Inc.",2011-10-05,2011-11-17,Aristotle,,former name
+ESRX,0001532063,Express Scripts Holding Co.,2011-11-17,,Express Scripts,,current name
+ESS,0000920522,ESSEX PROPERTY TRUST INC,1996-08-14,2018-12-10,Essex Property,,former name
+ESS,0000920522,ESSEX PORTFOLIO LP,2018-12-11,2018-12-11,Essex Portfolio,,former name
+ESS,0000920522,"ESSEX PROPERTY TRUST, INC.",2018-12-11,,Essex Property,,current name
+ESV,0000314808,ENERGY SERVICE COMPANY INC,1993-12-31,1995-03-28,Energy Service,,former name
+ESV,0000314808,ENSCO INTERNATIONAL INC,1995-12-04,2009-12-23,Ensco International,,former name
+ESV,0000314808,Ensco International plc,2009-12-23,2010-03-31,Ensco International,,former name
+ESV,0000314808,Ensco plc,2010-03-18,2019-03-29,Ensco,,former name
+ESV,0000314808,Ensco Rowan plc,2019-04-11,2019-08-01,Ensco Rowan,,former name
+ESV,0000314808,Valaris plc,2019-08-05,2021-04-30,Valaris,,former name
+ESV,0000314808,Valaris Ltd,2021-04-30,,Valaris,,current name
+ETFC,0001015780,E TRADE GROUP INC,1996-06-06,2003-09-30,E Trade,,former name
+ETFC,0001015780,E TRADE FINANCIAL CORP,2003-09-30,,E Trade Financial,,current name
+ETN,0001551182,Eaton Corp Ltd,2012-06-22,2012-11-16,Eaton,,former name
+ETN,0001551182,Eaton Corp plc,2012-11-16,,Eaton,,current name
+ETR,0000065984,ENTERGY CORP /DE/,1994-02-09,,Entergy,,current name
+ETSY,0001370637,ETSY INC,,,Etsy,,current name
+EVHC,0001678531,New Amethyst Corp.,2016-08-03,2016-11-28,New Amethyst,,former name
+EVHC,0001678531,Envision Healthcare Corp,2016-11-28,,Envision Healthcare,,current name
+EVRG,0001711269,"Monarch Energy Holding, Inc.",2017-07-10,2017-11-16,Monarch Energy,,former name
+EVRG,0001711269,"Evergy, Inc.",2017-11-16,,Evergy,,current name
+EW,0001099800,CVG CONTROLLED INC,1999-12-08,2000-01-21,CVG Controlled,,former name
+EW,0001099800,Edwards Lifesciences Corp,2000-01-21,,Edwards Lifesciences,,current name
+EXC,0001109357,EXELON CORP,,,Exelon,,current name
+EXE,0000895126,CHESAPEAKE ENERGY CORP,1995-12-11,2024-09-26,Chesapeake Energy,,former name
+EXE,0000895126,EXPAND ENERGY Corp,2024-09-26,,Expand Energy,,current name
+EXPD,0000746515,EXPEDITORS INTERNATIONAL OF WASHINGTON INC,,,Expeditors International OF Washington,,current name
+EXPE,0001324424,"Expedia, Inc.",2005-04-25,2018-03-20,Expedia,,former name
+EXPE,0001324424,"Expedia Group, Inc.",2018-03-20,,Expedia,,current name
+EXR,0001289490,Extra Space Storage Inc.,,,Extra Space Storage,,current name
+F,0000037996,FORD MOTOR CO,,,Ford Motor,,current name
+FANG,0001539838,"Diamondback Energy, Inc.",2012-02-14,2026-12-14,Diamondback Energy,,former name
+FANG,0001539838,"Diamondback Energy, Inc.",2026-12-14,,Diamondback Energy,,current name
+FAST,0000815556,FASTENAL COMPANY,1995-03-19,2002-03-03,Fastenal,,former name
+FAST,0000815556,FASTENAL CO,2002-03-03,,Fastenal,,current name
+FBHS,0001519751,Fortune Brands Home & Security LLC,2011-05-06,2011-08-22,Fortune Brands Home & Security,,former name
+FBHS,0001519751,"Fortune Brands Home & Security, Inc.",2011-06-02,2022-12-14,Fortune Brands Home & Security,,former name
+FBHS,0001519751,"Fortune Brands Innovations, Inc.",2022-12-14,,Fortune Brands Innovations,,current name
+FCX,0000831259,FREEPORT MCMORAN COPPER & GOLD INC,1994-01-12,2014-07-02,Freeport Mcmoran Copper & Gold,,former name
+FCX,0000831259,FREEPORT-MCMORAN INC,2014-07-02,,Freeport-Mcmoran,,current name
+FDS,0001013237,FACTSET RESEARCH SYSTEMS INC,,,Factset Research Systems,,current name
+FDX,0001048911,FDX CORP,1997-11-04,2000-02-10,FDX,acronym,former name
+FDX,0001048911,FEDEX CORP,2000-02-10,,Fedex,,current name
+FDXF,0002082247,"FedEx Freight Holding Company, Inc.",,,FedEx Freight,,current name
+FE,0001031296,FIRSTENERGY CORP,,,Firstenergy,,current name
+FERG,0002011641,Ferguson Enterprises Inc. /DE/,,,Ferguson Enterprises,,current name
+FFIV,0001048695,F5 NETWORKS INC,1999-06-03,2019-05-31,F5 Networks,,former name
+FFIV,0001048695,"F5 NETWORKS, INC.",2019-07-03,2021-11-12,F5 Networks,,former name
+FFIV,0001048695,"F5, INC.",2021-11-12,,F5,,current name
+FICO,0000814547,FAIR ISAAC & COMPANY INC,1995-06-28,2003-04-01,Fair Isaac,,former name
+FICO,0000814547,FAIR ISAAC CORP,2003-04-01,,Fair Isaac,,current name
+FIS,0001136893,EQUIFAX PS INC,2001-04-03,2001-05-18,Equifax PS,,former name
+FIS,0001136893,CERTEGY INC,2001-07-20,2006-02-01,Certegy,,former name
+FIS,0001136893,"Fidelity National Information Services, Inc.",2006-02-01,,Fidelity National Information Services,,current name
+FISV,0000798354,FISERV INC,,,Fiserv,,current name
+FITB,0000035527,FIFTH THIRD BANCORP,,,Fifth Third Bancorp,,current name
+FIX,0001035983,COMFORT SYSTEMS USA INC,1997-06-02,2026-12-18,Comfort Systems USA,,former name
+FIX,0001035983,COMFORT SYSTEMS USA INC,2026-12-18,,Comfort Systems USA,,current name
+FL,0000850209,WOOLWORTH CORPORATION,1995-02-07,1998-04-06,Woolworth,,former name
+FL,0000850209,VENATOR GROUP INC,1998-07-06,2001-10-18,Venator,,former name
+FL,0000850209,FOOT LOCKER INC,2001-11-01,2016-04-03,Foot Locker,,former name
+FL,0000850209,"FOOT LOCKER, INC.",2016-04-03,,Foot Locker,,current name
+FLEX,0000866374,FLEXTRONICS INTERNATIONAL LTD,1996-12-13,2006-05-31,Flextronics International,,former name
+FLEX,0000866374,FLEXTRONICS INTERNATIONAL LTD.,2006-07-05,2016-09-06,Flextronics International,,former name
+FLEX,0000866374,FLEX LTD.,2016-09-06,,Flex,common_word,current name
+FLIR,0000354908,FLIR SYSTEMS INC,1996-08-13,2021-05-13,Flir Systems,,former name
+FLIR,0000354908,"Teledyne FLIR, LLC",2021-05-13,,Teledyne Flir,,current name
+FLR,0001124198,FLUOR CORP,,,Fluor,,current name
+FLS,0000030625,DURIRON CO INC,1994-05-12,1997-03-13,Duriron,,former name
+FLS,0000030625,FLOWSERVE CORP,1997-05-14,,Flowserve,,current name
+FMC,0000037785,FMC CORP,,,FMC,acronym,current name
+FOSL,0000883569,FOSSIL INCORPORATED,1994-02-14,1994-02-14,Fossil,common_word,former name
+FOSL,0000883569,FOSSIL INC,1995-02-09,2013-05-24,Fossil,common_word,former name
+FOSL,0000883569,"Fossil Group, Inc.",2013-05-24,,Fossil,common_word,current name
+FOX,0001754301,"NEW FOX, INC.",2018-10-09,2018-10-09,NEW FOX,,former name
+FOX,0001754301,Fox Corp,2018-10-09,,Fox,common_word,current name
+FOXA,0001754301,"NEW FOX, INC.",2018-10-09,2018-10-09,NEW FOX,,former name
+FOXA,0001754301,Fox Corp,2018-10-09,,Fox,common_word,current name
+FOXA_2019,0001308161,NEWS CORP,2004-11-11,2013-06-23,News,common_word,former name
+FOXA_2019,0001308161,"TWENTY-FIRST CENTURY FOX, INC.",2013-06-23,,Twenty-First Century FOX,,current name
+FOX_2019,0001308161,NEWS CORP,2004-11-11,2013-06-23,News,common_word,former name
+FOX_2019,0001308161,"TWENTY-FIRST CENTURY FOX, INC.",2013-06-23,,Twenty-First Century FOX,,current name
+FRC,,,,,,no_sec,"a bank: First Republic Bank filed its reports with the FDIC, not the SEC; no SEC filer"
+FRT,0000034903,FEDERAL REALTY INVESTMENT TRUST,,,Federal Realty Investment,,current name
+FSLR,0001274494,FIRST SOLAR HOLDINGS LLC,2003-12-23,2003-12-23,First Solar,,former name
+FSLR,0001274494,"FIRST SOLAR, INC.",2003-12-23,,First Solar,,current name
+FTI,0001681459,TechnipFMC Ltd,2016-08-10,2016-12-21,TechnipFMC,,former name
+FTI,0001681459,TechnipFMC plc,2016-12-21,,TechnipFMC,,current name
+FTI_2017,0001135152,FMC TECHNOLOGIES INC,,,FMC Technologies,,current name
+FTNT,0001262039,FORTINET INC,2003-08-29,2019-05-08,Fortinet,,former name
+FTNT,0001262039,"Fortinet, Inc.",2019-05-08,,Fortinet,,current name
+FTR,0000020520,CITIZENS UTILITIES CO,1994-03-30,2000-03-21,Citizens Utilities,,former name
+FTR,0000020520,CITIZENS COMMUNICATIONS CO,2000-08-09,2008-07-20,Citizens Communications,,former name
+FTR,0000020520,FRONTIER COMMUNICATIONS CORP,2008-05-07,2021-05-02,Frontier Communications,,former name
+FTR,0000020520,"Frontier Communications Parent, Inc.",2021-05-02,,Frontier Communications Parent,,current name
+FTV,0001659166,Fortive Corp,,,Fortive,,current name
+GAS,0001004155,AGL RESOURCES INC,1996-04-22,2016-07-11,AGL Resources,,former name
+GAS,0001004155,SOUTHERN CO GAS,2016-07-11,,Southern CO GAS,,current name
+GD,0000040533,GENERAL DYNAMICS CORP,,,General Dynamics,,current name
+GDDY,0001609711,GoDaddy Inc.,,,GoDaddy,,current name
+GE,0000040545,GENERAL ELECTRIC Co,2024-04-08,2026-12-03,General Electric,,former name
+GE,0000040545,GENERAL ELECTRIC CO,2026-12-03,,General Electric,,current name
+GEHC,0001932393,GE Healthcare Holding LLC,2022-07-29,2022-12-14,GE Healthcare,,former name
+GEHC,0001932393,GE HealthCare Technologies Inc.,2022-12-14,,GE HealthCare Technologies,,current name
+GEN,0000849399,SYMANTEC CORP,1995-05-09,2019-10-24,Symantec,,former name
+GEN,0000849399,NortonLifeLock Inc.,2019-11-04,2022-10-12,NortonLifeLock,,former name
+GEN,0000849399,Gen Digital Inc.,2022-10-12,,Gen Digital,,current name
+GEV,0001996810,GE Vernova LLC,2023-10-27,2024-03-13,GE Vernova,,former name
+GEV,0001996810,GE Vernova Inc.,2024-03-13,,GE Vernova,,current name
+GGP,0001496048,"New GGP, Inc.",2010-07-14,2010-11-08,New GGP,,former name
+GGP,0001496048,"General Growth Properties, Inc.",2010-08-19,2017-01-23,General Growth Properties,,former name
+GGP,0001496048,GGP Inc.,2017-01-29,2018-08-14,GGP,acronym,former name
+GGP,0001496048,Brookfield Property REIT Inc.,2018-08-14,,Brookfield Property Reit,,current name
+GILD,0000882095,GILEAD SCIENCES INC,1994-02-14,2022-02-17,Gilead Sciences,,former name
+GILD,0000882095,"GILEAD SCIENCES, INC.",2022-02-17,,Gilead Sciences,,current name
+GIS,0000040704,GENERAL MILLS INC,,,General Mills,,current name
+GL,0000320335,TORCHMARK CORP,1994-02-22,2019-08-02,Torchmark,,former name
+GL,0000320335,GLOBE LIFE INC.,2019-08-02,,Globe Life,,current name
+GLW,0000024741,CORNING INC /NY,,,Corning,,current name
+GM,0001467858,General Motors Co,,,General Motors,,current name
+GMCR,0000909954,GREEN MOUNTAIN COFFEE INC,1996-05-27,2003-02-13,Green Mountain Coffee,,former name
+GMCR,0000909954,GREEN MOUNTAIN COFFEE ROASTERS INC,2003-03-03,2014-03-05,Green Mountain Coffee Roasters,,former name
+GMCR,0000909954,"KEURIG GREEN MOUNTAIN, INC.",2014-03-05,,Keurig Green Mountain,,current name
+GME,0001326380,GSC Holdings Corp.,2005-05-23,2005-10-11,GSC,acronym,former name
+GME,0001326380,GameStop Corp.,2005-10-11,,GameStop,,current name
+GNRC,0001474735,GENERAC HOLDINGS INC.,,,Generac,,current name
+GOOG,0001652044,Alphabet Inc.,,,Alphabet,,current name
+GOOGL,0001652044,Alphabet Inc.,,,Alphabet,,current name
+GPC,0000040987,GENUINE PARTS CO,,,Genuine Parts,,current name
+GPN,0001123360,GLOBAL PAYMENTS INC,,,Global Payments,,current name
+GPS,0000039911,GAP INC,,,GAP,common_word,current name
+GRMN,0001121788,GARMIN LTD,,,Garmin,,current name
+GS,0000886982,GOLDMAN SACHS GROUP INC/,2001-02-07,2008-03-04,Goldman Sachs Group INC/,,former name
+GS,0000886982,GOLDMAN SACHS GROUP INC,2008-03-04,,Goldman Sachs,,current name
+GT,0000042582,GOODYEAR TIRE & RUBBER CO /OH/,,,Goodyear Tire & Rubber,,current name
+GWW,0000277135,GRAINGER W W INC,1994-03-24,2019-10-15,Grainger W W,,former name
+GWW,0000277135,"W.W. GRAINGER, INC.",2019-10-15,,W.W. Grainger,,current name
+HAL,0000045012,HALLIBURTON CO,,,Halliburton,,current name
+HAR,0000800459,HARMAN INTERNATIONAL INDUSTRIES INC /DE/,,,Harman International Industries,,current name
+HAS,0000046080,HASBRO INC,1994-11-09,2019-07-02,Hasbro,,former name
+HAS,0000046080,"HASBRO, INC.",2019-07-02,,Hasbro,,current name
+HBAN,0000049196,HUNTINGTON BANCSHARES INC/MD,1994-02-14,2021-03-12,Huntington Bancshares,,former name
+HBAN,0000049196,HUNTINGTON BANCSHARES INC /MD/,2021-03-26,2026-12-15,Huntington Bancshares,,former name
+HBAN,0000049196,HUNTINGTON BANCSHARES INC /MD/,2026-12-15,,Huntington Bancshares,,current name
+HBI,0001359841,Hanesbrands Inc.,2006-05-23,2026-02-11,Hanesbrands,,former name
+HBI,0001359841,Hanesbrands Inc.,2026-02-11,,Hanesbrands,,current name
+HCA,0000860730,COLUMBIA HEALTHCARE CORP,1994-02-14,1994-03-01,Columbia Healthcare,,former name
+HCA,0000860730,COLUMBIA HCA HEALTHCARE CORP/,1994-05-16,2000-02-16,Columbia HCA Healthcare CORP/,,former name
+HCA,0000860730,HCA-THE HEALTHCARE CO,2000-09-18,2001-02-14,Hca-The Healthcare,,former name
+HCA,0000860730,HCA INC/TN,2001-08-07,2010-11-24,HCA,acronym,former name
+HCA,0000860730,"HCA Holdings, Inc.",2010-06-03,2017-05-05,HCA,acronym,former name
+HCA,0000860730,"HCA Healthcare, Inc.",2017-05-05,,HCA Healthcare,,current name
+HD,0000354950,HOME DEPOT INC,1994-06-06,2019-07-01,Home Depot,,former name
+HD,0000354950,"HOME DEPOT, INC.",2019-07-01,,Home Depot,,current name
+HES,0000004447,AMERADA HESS CORP,1994-05-11,2006-05-01,Amerada Hess,,former name
+HES,0000004447,HESS CORP,2006-05-01,,Hess,,current name
+HFC,0000048039,HOLLY CORP,1994-12-13,2011-06-28,Holly,common_word,former name
+HFC,0000048039,HollyFrontier Corp,2011-06-28,,HollyFrontier,,current name
+HIG,0000874766,ITT HARTFORD GROUP INC /DE,1996-10-29,1998-02-13,ITT Hartford,,former name
+HIG,0000874766,HARTFORD FINANCIAL SERVICES GROUP INC/DE,1997-11-14,2019-05-23,Hartford Financial Services,,former name
+HIG,0000874766,"HARTFORD FINANCIAL SERVICES GROUP, INC.",2019-06-07,2025-01-30,Hartford Financial Services,,former name
+HIG,0000874766,"HARTFORD INSURANCE GROUP, INC.",2025-02-06,2026-12-17,Hartford Insurance,,former name
+HIG,0000874766,"HARTFORD INSURANCE GROUP, INC.",2026-12-17,,Hartford Insurance,,current name
+HII,0001501585,"New Ships, Inc.",2010-10-15,2010-11-24,New Ships,,former name
+HII,0001501585,"HUNTINGTON INGALLS INDUSTRIES, INC.",2010-12-09,2026-12-15,Huntington Ingalls Industries,,former name
+HII,0001501585,"HUNTINGTON INGALLS INDUSTRIES, INC.",2026-12-15,,Huntington Ingalls Industries,,current name
+HLT,0001585689,Hilton Worldwide Holdings Inc.,,,Hilton Worldwide,,current name
+HOG,0000793952,HARLEY DAVIDSON INC,1994-06-27,2019-06-14,Harley Davidson,,former name
+HOG,0000793952,"HARLEY-DAVIDSON, INC.",2019-06-14,,Harley-Davidson,,current name
+HOLX,0000859737,HOLOGIC INC,1995-05-07,2026-04-29,Hologic,,former name
+HOLX,0000859737,HOLOGIC INC,2026-04-29,,Hologic,,current name
+HON,0000773840,ALLIED SIGNAL INC,1994-06-23,1994-08-15,Allied Signal,,former name
+HON,0000773840,ALLIEDSIGNAL INC,1994-11-07,1999-11-12,Alliedsignal,,former name
+HON,0000773840,HONEYWELL INTERNATIONAL INC,1999-11-12,,Honeywell International,,current name
+HONA,0002089271,Honeywell Aerospace LLC,2025-09-30,2026-01-27,Honeywell Aerospace,,former name
+HONA,0002089271,Honeywell Aerospace Inc.,2026-01-27,,Honeywell Aerospace,,current name
+HOOD,0001783879,"Robinhood Markets, Inc.",,,Robinhood Markets,,current name
+HOT,0000316206,HOTEL INVESTORS CORP,1994-11-03,1995-02-12,Hotel Investors,,former name
+HOT,0000316206,STARWOOD LODGING CORP,1995-05-07,1998-01-25,Starwood Lodging,,former name
+HOT,0000316206,STARWOOD HOTEL & RESORTS WORLDWIDE INC,1998-04-09,2011-12-11,Starwood Hotel & Resorts Worldwide,,former name
+HOT,0000316206,"STARWOOD HOTEL & RESORTS WORLDWIDE, INC",2012-01-03,2016-09-22,Starwood Hotel & Resorts Worldwide,,former name
+HOT,0000316206,"STARWOOD HOTELS & RESORTS WORLDWIDE, LLC",2016-09-22,,Starwood Hotels & Resorts Worldwide,,current name
+HP,0000046765,HELMERICH & PAYNE INC,1994-01-26,2015-08-07,Helmerich & Payne,,former name
+HP,0000046765,"Helmerich & Payne, Inc.",2015-08-07,,Helmerich & Payne,,current name
+HPE,0001645590,Hewlett Packard Enterprise Co,,,Hewlett Packard Enterprise,,current name
+HPQ,0000047217,HEWLETT PACKARD CO,1994-01-26,2015-10-23,Hewlett Packard,,former name
+HPQ,0000047217,HP INC,2015-10-23,,HP,acronym,current name
+HRB,0000012659,H&R BLOCK INC,,,H&R Block,,current name
+HRL,0000048465,HORMEL GEO A & CO,1994-06-14,1995-03-14,Hormel GEO A,,former name
+HRL,0000048465,HORMEL FOODS CORP /DE/,1995-03-14,,Hormel Foods,,current name
+HSIC,0001000228,SCHEIN HENRY INC,1996-05-13,2006-06-19,Schein Henry,,former name
+HSIC,0001000228,HENRY SCHEIN INC,2006-06-19,,Henry Schein,,current name
+HST,0001070750,HMC MERGER CORP,1998-10-02,1998-11-10,HMC Merger,,former name
+HST,0001070750,HOST MARRIOTT CORP/,1998-12-31,2006-04-14,Host Marriott CORP/,,former name
+HST,0001070750,"HOST HOTELS & RESORTS, INC.",2006-04-14,,Host Hotels & Resorts,,current name
+HSY,0000047111,HERSHEY FOODS CORP,1994-07-29,2005-04-20,Hershey Foods,,former name
+HSY,0000047111,HERSHEY CO,2005-04-20,,Hershey,,current name
+HUBB,0000048898,HUBBELL INC,,,Hubbell,,current name
+HUM,0000049071,HUMANA INC,,,Humana,,current name
+HWM,0000004281,ALUMINUM CO OF AMERICA,1994-02-08,1999-01-04,Aluminum CO OF America,,former name
+HWM,0000004281,ALCOA INC,1999-02-10,2014-10-03,Alcoa,,former name
+HWM,0000004281,ALCOA INC.,2014-10-09,2016-10-27,Alcoa,,former name
+HWM,0000004281,Arconic Inc.,2016-11-01,2020-03-26,Arconic,,former name
+HWM,0000004281,Howmet Aerospace Inc.,2020-03-26,,Howmet Aerospace,,current name
+IBKR,0001381197,"Interactive Brokers Group, Inc.",,,Interactive Brokers,,current name
+IBM,0000051143,INTERNATIONAL BUSINESS MACHINES CORP,,,International Business Machines,,current name
+ICE,0001571949,"IntercontinentalExchange Group, Inc.",2013-03-20,2014-05-29,IntercontinentalExchange,,former name
+ICE,0001571949,"Intercontinental Exchange, Inc.",2014-05-29,,Intercontinental Exchange,,current name
+IDXX,0000874716,IDEXX LABORATORIES INC /DE,,,Idexx Laboratories,,current name
+IEX,0000832101,IDEX CORP /DE/,,,Idex,,current name
+IFF,0000051253,INTERNATIONAL FLAVORS & FRAGRANCES INC,,,International Flavors & Fragrances,,current name
+ILMN,0001110803,ILLUMINA INC,2000-04-14,2019-08-19,Illumina,,former name
+ILMN,0001110803,"ILLUMINA, INC.",2019-08-19,,Illumina,,current name
+INCY,0000879169,INCYTE PHARMACEUTICALS INC,1994-06-07,2000-04-18,Incyte Pharmaceuticals,,former name
+INCY,0000879169,INCYTE GENOMICS INC,2000-08-03,2003-02-25,Incyte Genomics,,former name
+INCY,0000879169,INCYTE INC,2003-03-28,2003-03-28,Incyte,,former name
+INCY,0000879169,INCYTE CORP,2003-03-28,,Incyte,,current name
+INFO,0001598014,Markit Ltd.,2014-01-26,2016-07-10,Markit,,former name
+INFO,0001598014,IHS Markit Ltd.,2016-07-10,,IHS Markit,,current name
+INTC,0000050863,INTEL CORP,,,Intel,,current name
+INTU,0000896878,INTUIT INC,1996-10-17,2023-03-08,Intuit,,former name
+INTU,0000896878,INTUIT INC.,2023-03-08,,Intuit,,current name
+INVH,0001687229,Invitation Homes Inc.,,,Invitation Homes,,current name
+IP,0000051434,INTERNATIONAL PAPER CO /NEW/,,,International Paper,,current name
+IPG,0000051644,INTERPUBLIC GROUP OF COMPANIES INC,1994-02-08,2004-05-19,Interpublic Group OF Companies,,former name
+IPG,0000051644,"INTERPUBLIC GROUP OF COMPANIES, INC.",2004-05-19,,Interpublic Group OF Companies,,current name
+IPGP,0001111928,IPG PHOTONICS CORP,,,IPG Photonics,,current name
+IQV,0001478242,Quintiles Transnational Holdings Inc.,2009-12-18,2016-09-22,Quintiles Transnational,,former name
+IQV,0001478242,"Quintiles IMS Holdings, Inc.",2016-10-03,2017-11-03,Quintiles IMS,,former name
+IQV,0001478242,IQVIA HOLDINGS INC.,2017-11-03,,Iqvia,,current name
+IR,0001699150,"GARDNER DENVER HOLDINGS, INC.",2017-02-28,2020-02-26,Gardner Denver,,former name
+IR,0001699150,Ingersoll Rand Inc.,2020-02-26,,Ingersoll Rand,,current name
+IRM,0001020569,PIERCE LEAHY CORP,1996-11-13,1999-02-16,Pierce Leahy,,former name
+IRM,0001020569,IRON MOUNTAIN INC/PA,2000-02-14,2005-06-09,Iron Mountain,,former name
+IRM,0001020569,IRON MOUNTAIN INC,2005-06-09,,Iron Mountain,,current name
+ISRG,0001035267,INTUITIVE SURGICAL INC,,,Intuitive Surgical,,current name
+IT,0000749251,GARTNER GROUP INC,1996-06-11,2001-02-08,Gartner,,former name
+IT,0000749251,GARTNER INC,2001-02-08,,Gartner,,current name
+ITW,0000049826,ILLINOIS TOOL WORKS INC,,,Illinois Tool Works,,current name
+IVZ,0000914208,INVESCO PLC /LONDON,1994-01-07,1994-01-07,Invesco PLC /LONDON,,former name
+IVZ,0000914208,AMVESCAP /LONDON/,1999-10-28,1999-12-17,Amvescap /LONDON/,,former name
+IVZ,0000914208,AMVESCAP PLC/LONDON/,1999-12-23,2007-05-24,Amvescap PLC/LONDON/,,former name
+IVZ,0000914208,INVESCO PLC/LONDON/,2007-05-31,2007-12-04,Invesco PLC/LONDON/,,former name
+IVZ,0000914208,Invesco Ltd,2008-05-09,2008-05-16,Invesco,,former name
+IVZ,0000914208,Invesco Asset Management Deutschland GMBH,2021-11-08,2021-11-08,Invesco Asset Management Deutschland Gmbh,,former name
+IVZ,0000914208,Invesco Ltd.,2021-11-08,,Invesco,,current name
+J,0000052988,JACOBS ENGINEERING GROUP INC /DE/,1994-05-12,2022-08-19,Jacobs Engineering,,former name
+J,0000052988,JACOBS SOLUTIONS INC.,2022-08-19,,Jacobs Solutions,,current name
+JBHT,0000728535,HUNT J B TRANSPORT SERVICES INC,,,Hunt J B Transport Services,,current name
+JBL,0000898293,JABIL CIRCUIT INC,1996-07-15,2017-06-05,Jabil Circuit,,former name
+JBL,0000898293,JABIL INC,2017-06-05,,Jabil,,current name
+JCI,0000053669,JOHNSON CONTROLS INC,,2016-09-06,Johnson Controls,,former name
+JCI,0000833444,TYCO INTERNATIONAL plc,2016-09-07,2016-09-07,Tyco International,,former name
+JCI,0000833444,Johnson Controls International plc,2016-09-07,,Johnson Controls International,,current name
+JEF,0000096223,LEUCADIA NATIONAL CORP,1994-06-01,2018-05-15,Leucadia National,,former name
+JEF,0000096223,Jefferies Financial Group Inc.,2018-05-23,2026-12-18,Jefferies Financial,,former name
+JEF,0000096223,Jefferies Financial Group Inc.,2026-12-18,,Jefferies Financial,,current name
+JKHY,0000779152,HENRY JACK & ASSOCIATES INC,1995-11-14,2023-03-16,Henry Jack & Associates,,former name
+JKHY,0000779152,JACK HENRY & ASSOCIATES INC,2023-03-16,,Jack Henry & Associates,,current name
+JNJ,0000200406,JOHNSON & JOHNSON ET AL,1995-10-06,1996-01-23,Johnson & Johnson ET AL,,former name
+JNJ,0000200406,JOHNSON & JOHNSON,1996-01-23,,Johnson & Johnson,,current name
+JNPR,0001043604,JUNIPER NETWORKS INC,1999-06-03,2025-07-13,Juniper Networks,,former name
+JNPR,0001043604,JUNIPER NETWORKS INC,2025-07-13,,Juniper Networks,,current name
+JPM,0000019617,CHEMICAL BANKING CORP,1994-02-02,1996-03-28,Chemical Banking,,former name
+JPM,0000019617,CHASE MANHATTAN CORP /DE/,1996-10-17,2000-11-21,Chase Manhattan,,former name
+JPM,0000019617,J P MORGAN CHASE & CO,2001-02-08,2011-10-06,J P Morgan Chase,,former name
+JPM,0000019617,JPMORGAN CHASE & CO,2009-02-02,2026-12-18,Jpmorgan Chase,,former name
+JPM,0000019617,JPMORGAN CHASE & CO,2026-12-18,,Jpmorgan Chase,,current name
+JWN,0000072333,NORDSTROM INC,,,Nordstrom,,current name
+K,0000055067,KELLOGG CO,1994-04-28,2023-09-27,Kellogg,,former name
+K,0000055067,KELLANOVA,2023-09-27,,Kellanova,,current name
+KDP,0001418135,CSAB Inc.,2007-11-13,2007-11-13,Csab,,former name
+KDP,0001418135,"Dr Pepper Snapple Group, Inc.",2007-12-17,2018-07-02,Dr Pepper Snapple,,former name
+KDP,0001418135,Keurig Dr Pepper Inc.,2018-07-02,,Keurig Dr Pepper,,current name
+KEY,0000091576,SOCIETY CORP,1994-02-15,1994-04-12,Society,common_word,former name
+KEY,0000091576,KEYCORP/NEW,1994-08-17,1995-02-14,Keycorp,,former name
+KEY,0000091576,KEYCORP /NEW/,1995-02-14,,Keycorp,,current name
+KEYS,0001601046,"Keysight Technologies, Inc.",,,Keysight Technologies,,current name
+KHC,0001637459,H.J. Heinz Holding Corp,2015-03-25,2015-07-01,H.J. Heinz,,former name
+KHC,0001637459,Kraft Heinz Co,2015-07-01,,Kraft Heinz,,current name
+KIM,0000879101,KIMCO REALTY CORP,,,Kimco Realty,,current name
+KKR,0001404912,KKR & Co. L.P.,2007-07-03,2018-06-29,KKR & Co. L.P.,,former name
+KKR,0001404912,KKR & Co. Inc.,2018-06-29,,KKR,acronym,current name
+KLAC,0000319201,KLA INSTRUMENTS CORP,1994-01-26,1997-02-11,KLA Instruments,,former name
+KLAC,0000319201,KLA TENCOR CORP,1997-09-10,2019-07-03,KLA Tencor,,former name
+KLAC,0000319201,KLA CORP,2019-07-03,,KLA,acronym,current name
+KMB,0000055785,KIMBERLY CLARK CORP,,,Kimberly Clark,,current name
+KMI,0001506307,Kinder Morgan Holdco LLC,2010-11-23,2011-02-11,Kinder Morgan Holdco,,former name
+KMI,0001506307,"KINDER MORGAN, INC.",2011-02-11,,Kinder Morgan,,current name
+KMX,0001170010,CARMAX INC,,,Carmax,,current name
+KO,0000021344,COCA COLA CO,,,Coca Cola,,current name
+KR,0000056873,KROGER CO,,,Kroger,,current name
+KSS,0000885639,KOHLS CORPORATION,1995-04-04,2010-12-09,Kohls,,former name
+KSS,0000885639,KOHLS Corp,2010-12-09,,Kohls,,current name
+KSU,0000054480,KANSAS CITY SOUTHERN INDUSTRIES INC,1994-11-13,2002-05-01,Kansas City Southern Industries,,former name
+KSU,0000054480,KANSAS CITY SOUTHERN,2002-05-01,,Kansas City Southern,,current name
+KVUE,0001944048,"JNTL, Inc.",2022-08-30,2022-08-30,Jntl,,former name
+KVUE,0001944048,Kenvue Inc.,2022-08-30,,Kenvue,,current name
+L,0000060086,LOEWS CORP,,,Loews,,current name
+LB_2021,0000701985,LIMITED INC,1994-06-13,2002-06-12,,,former name
+LB_2021,0000701985,LIMITED BRANDS INC,2002-06-17,2013-03-22,Limited Brands,,former name
+LB_2021,0000701985,"L Brands, Inc.",2013-04-02,2021-07-30,L Brands,,former name
+LB_2021,0000701985,"Bath & Body Works, Inc.",2021-07-30,,Bath & Body Works,,current name
+LDOS,0001336920,"SAIC, Inc.",2005-09-01,2013-09-27,Saic,,former name
+LDOS,0001336920,"Leidos Holdings, Inc.",2013-09-27,,Leidos,,current name
+LEG,0000058492,LEGGETT & PLATT INC,,,Leggett & Platt,,current name
+LEN,0000920760,PACIFIC GREYSTONE CORP /DE/,1996-06-27,1997-09-26,Pacific Greystone,,former name
+LEN,0000920760,LENNAR CORP /NEW/,1997-09-26,,Lennar,,current name
+LH,0000920148,NATIONAL HEALTH LABORATORIES HOLDINGS INC,1994-07-08,1995-02-13,National Health Laboratories,,former name
+LH,0000920148,LABORATORY CORP OF AMERICA HOLDINGS,1995-09-26,2024-05-16,Laboratory Corp OF America,,former name
+LH,0000920148,LABCORP HOLDINGS INC.,2024-05-16,,Labcorp,,current name
+LHX,0000202058,HARRIS CORP /DE/,1994-09-09,2019-06-25,Harris,,former name
+LHX,0000202058,"L3HARRIS TECHNOLOGIES, INC. /DE/",2019-06-25,,L3HARRIS Technologies,,current name
+LII,0001069202,LENNOX INTERNATIONAL INC,,,Lennox International,,current name
+LIN,0001707925,ZAMALIGHT PLC,2017-06-01,2017-07-12,Zamalight,,former name
+LIN,0001707925,LINDE PLC,2017-07-12,,Linde,,current name
+LITE,0001633978,Lumentum Holdings Inc.,,,Lumentum,,current name
+LKQ,0001065696,LKQ CORP,2003-07-28,2026-12-17,LKQ,acronym,former name
+LKQ,0001065696,LKQ CORP,2026-12-17,,LKQ,acronym,current name
+LLL,0001039101,L 3 COMMUNICATIONS CORP,1997-09-11,2016-12-06,L 3 Communications,,former name
+LLL,0001039101,"L3 TECHNOLOGIES, INC.",2016-12-06,,L3 Technologies,,current name
+LLTC,0000791907,LINEAR TECHNOLOGY CORP /CA/,,,Linear Technology,,current name
+LLY,0000059478,LILLY ELI & CO ET AL,1994-07-26,1994-10-13,Lilly ELI & CO ET AL,,former name
+LLY,0000059478,LILLY ELI & CO,1994-10-25,2019-10-24,Lilly ELI,,former name
+LLY,0000059478,ELI LILLY & Co,2019-10-24,,ELI Lilly,,current name
+LM,0000704051,LEGG MASON INC,1994-02-13,2011-05-31,Legg Mason,,former name
+LM,0000704051,"LEGG MASON, INC.",2011-05-31,,Legg Mason,,current name
+LMT,0000936468,LOCKHEED MARTIN CORP,1995-03-09,2026-12-08,Lockheed Martin,,former name
+LMT,0000936468,LOCKHEED MARTIN CORP,2026-12-08,,Lockheed Martin,,current name
+LNC,0000059558,LINCOLN NATIONAL CORP ET AL,1994-08-01,1994-08-16,Lincoln National Corp ET AL,,former name
+LNC,0000059558,LINCOLN NATIONAL CORP,1994-08-16,,Lincoln National,,current name
+LNT,0000352541,WPL HOLDINGS INC,1994-11-14,1998-02-23,WPL,acronym,former name
+LNT,0000352541,INTERSTATE ENERGY CORP,1998-05-27,1999-05-13,Interstate Energy,,former name
+LNT,0000352541,ALLIANT ENERGY CORP,1999-12-15,2026-12-18,Alliant Energy,,former name
+LNT,0000352541,ALLIANT ENERGY CORP,2026-12-18,,Alliant Energy,,current name
+LOW,0000060667,LOWES COMPANIES INC,,,Lowes Companies,,current name
+LRCX,0000707549,LAM RESEARCH CORP,,,LAM Research,,current name
+LULU,0001397187,Lululemon Corp.,2007-04-30,2007-06-19,Lululemon,,former name
+LULU,0001397187,lululemon athletica inc.,2007-06-19,,lululemon athletica,,current name
+LUMN,0000018926,CENTURY TELEPHONE ENTERPRISES INC,1994-01-28,1999-05-14,Century Telephone Enterprises,,former name
+LUMN,0000018926,CENTURYTEL INC,1999-07-09,2010-11-08,Centurytel,,former name
+LUMN,0000018926,"CENTURYLINK, INC",2010-11-09,2021-01-20,Centurylink,,former name
+LUMN,0000018926,"Lumen Technologies, Inc.",2021-01-20,,Lumen Technologies,,current name
+LUV,0000092380,SOUTHWEST AIRLINES CO,,,Southwest Airlines,,current name
+LVLT,0000794323,KIEWIT PETER SONS INC,1994-04-24,1998-03-30,Kiewit Peter Sons,,former name
+LVLT,0000794323,LEVEL 3 COMMUNICATIONS INC,1998-05-04,2017-11-02,Level 3 Communications,,former name
+LVLT,0000794323,"Level 3 Parent, LLC",2017-11-02,,Level 3 Parent,,current name
+LVS,0001300514,LAS VEGAS SANDS CORP,,,LAS Vegas Sands,,current name
+LW,0001679273,"Lamb Weston Holdings, Inc.",,,Lamb Weston,,current name
+LYB,0001489393,LyondellBasell Industries N.V.,,,LyondellBasell Industries N.V.,,current name
+LYV,0001335258,"CCE Spinco, Inc.",2005-08-10,2006-01-10,CCE Spinco,,former name
+LYV,0001335258,"Live Nation, Inc.",2005-09-09,2010-01-26,Live Nation,,former name
+LYV,0001335258,"Live Nation Entertainment, Inc.",2010-01-26,,Live Nation Entertainment,,current name
+M,0000794367,FEDERATED DEPARTMENT STORES INC /DE/,1995-05-31,2007-05-31,Federated Department Stores,,former name
+M,0000794367,"Macy's, Inc.",2007-05-31,,Macy's,,current name
+MA,0001141391,Mastercard Inc,,,Mastercard,,current name
+MAA,0000912595,MID AMERICA APARTMENT COMMUNITIES INC,1995-02-03,2018-05-03,MID America Apartment Communities,,former name
+MAA,0000912595,MID AMERICA APARTMENT COMMUNITIES INC.,2018-05-03,,MID America Apartment Communities,,current name
+MAC,0000912242,MACERICH CO,,,Macerich,,current name
+MAR,0001048286,NEW MARRIOTT MI INC,1998-03-16,1998-03-20,NEW Marriott MI,,former name
+MAR,0001048286,MARRIOTT INTERNATIONAL INC /MD/,1998-04-09,2026-12-18,Marriott International,,former name
+MAR,0001048286,MARRIOTT INTERNATIONAL INC /MD/,2026-12-18,,Marriott International,,current name
+MAS,0000062996,MASCO CORP /DE/,,,Masco,,current name
+MAT,0000063276,MATTEL INC /DE/,,,Mattel,,current name
+MCD,0000063908,MCDONALDS CORP,,,Mcdonalds,,current name
+MCHP,0000827054,MICROCHIP TECHNOLOGY INC,,,Microchip Technology,,current name
+MCK,0000927653,MCKESSON HBOC INC,1999-09-10,2001-08-13,Mckesson Hboc,,former name
+MCK,0000927653,MCKESSON CORP,2001-08-13,,Mckesson,,current name
+MCO,0001059556,NEW DUN & BRADSTREET CORP,1998-04-16,1998-06-26,NEW DUN & Bradstreet,,former name
+MCO,0001059556,DUN & BRADSTREET CORP /DE/,1998-09-29,2000-02-04,DUN & Bradstreet,,former name
+MCO,0001059556,MOODYS CORP /DE/,2000-02-04,,Moodys,,current name
+MDLZ,0001103982,KRAFT FOODS INC,2000-01-24,2012-09-28,Kraft Foods,,former name
+MDLZ,0001103982,"Mondelez International, Inc.",2012-09-28,,Mondelez International,,current name
+MDT,0001613103,Medtronic Holdings Ltd,2014-07-14,2014-11-21,Medtronic,,former name
+MDT,0001613103,Medtronic Ltd,2015-01-15,2015-01-15,Medtronic,,former name
+MDT,0001613103,Medtronic plc,2015-01-15,,Medtronic,,current name
+MET,0001099219,METLIFE INC,,,Metlife,,current name
+META,0001326801,Facebook Inc,2005-05-06,2021-10-27,Facebook,,former name
+META,0001326801,"Meta Platforms, Inc.",2021-10-27,,Meta Platforms,,current name
+MGM,0000789570,MGM GRAND INC,1994-03-11,2000-05-19,MGM Grand,,former name
+MGM,0000789570,MGM MIRAGE,2000-10-16,2010-05-19,MGM Mirage,,former name
+MGM,0000789570,MGM Resorts International,2010-05-19,,MGM Resorts International,,current name
+MHK,0000851968,MOHAWK INDUSTRIES INC.,1995-02-08,1995-02-08,Mohawk Industries,,former name
+MHK,0000851968,MOHAWK INDUSTRIES INC,1995-02-08,,Mohawk Industries,,current name
+MJN,0001452575,Mead Johnson Nutrition Co,,,Mead Johnson Nutrition,,current name
+MKC,0000063754,MCCORMICK & CO INC,1994-04-08,2026-12-17,Mccormick,,former name
+MKC,0000063754,MCCORMICK & CO INC,2026-12-17,,Mccormick,,current name
+MKTX,0001278021,MARKETAXESS HOLDING INC,2004-02-11,2004-04-01,Marketaxess,,former name
+MKTX,0001278021,MARKETAXESS HOLDINGS INC,2004-05-07,2026-12-18,Marketaxess,,former name
+MKTX,0001278021,MARKETAXESS HOLDINGS INC,2026-12-18,,Marketaxess,,current name
+MLM,0000916076,MARTIN MARIETTA MATERIALS INC,,,Martin Marietta Materials,,current name
+MMM,0000066740,MINNESOTA MINING & MANUFACTURING CO,1993-08-13,2002-02-06,Minnesota Mining & Manufacturing,,former name
+MMM,0000066740,3M CO,2002-02-06,,3M,,current name
+MNK,0001567892,Mallinckrodt plc,2013-02-01,2025-11-10,Mallinckrodt,,former name
+MNK,0001567892,Keenova Therapeutics plc,2025-11-10,,Keenova Therapeutics,,current name
+MNST,0000865752,HANSEN NATURAL CORP,1996-11-13,2011-12-21,Hansen Natural,,former name
+MNST,0000865752,Monster Beverage Corp,2011-12-21,,Monster Beverage,,current name
+MO,0000764180,PHILIP MORRIS COMPANIES INC,1994-04-13,2003-01-02,Philip Morris Companies,,former name
+MO,0000764180,ALTRIA GROUP INC,2003-01-29,2006-02-07,Altria,,former name
+MO,0000764180,"ALTRIA GROUP, INC.",2006-02-07,,Altria,,current name
+MOH,0001179929,MOLINA HEALTHCARE INC,2002-12-30,2019-07-03,Molina Healthcare,,former name
+MOH,0001179929,"MOLINA HEALTHCARE, INC.",2019-07-03,,Molina Healthcare,,current name
+MON,0001110783,MONSANTO CO /NEW/,,,Monsanto,,current name
+MOS,0001285785,GLOBAL NUTRITION SOLUTIONS INC,2004-04-08,2004-06-18,Global Nutrition Solutions,,former name
+MOS,0001285785,MOSAIC CO,2004-06-18,,Mosaic,common_word,current name
+MPC,0001510295,Marathon Petroleum Corp,,,Marathon Petroleum,,current name
+MPWR,0001280452,MONOLITHIC POWER SYSTEMS INC,2004-07-13,2026-07-15,Monolithic Power Systems,,former name
+MPWR,0001280452,"MONOLITHIC POWER SYSTEMS, INC.",2026-07-15,,Monolithic Power Systems,,current name
+MRK,0000310158,SCHERING PLOUGH CORP,1994-12-29,2009-10-29,Schering Plough,,former name
+MRK,0000310158,Merck & Co. Inc.,2009-11-04,2014-12-09,Merck,,former name
+MRK,0000310158,"Merck & Co., Inc.",2014-12-09,,Merck,,current name
+MRNA,0001682852,"Moderna Therapeutics, Inc.",2016-08-24,2016-08-24,Moderna Therapeutics,,former name
+MRNA,0001682852,"Moderna, Inc.",2016-08-24,,Moderna,,current name
+MRO,0000101778,USX CORP,1994-08-28,2002-01-08,USX,acronym,former name
+MRO,0000101778,MARATHON OIL CORP,2002-01-08,,Marathon OIL,,current name
+MRSH,0000062709,MARSH & MCLENNAN COMPANIES INC,1994-05-13,2005-01-31,Marsh & Mclennan Companies,,former name
+MRSH,0000062709,"MARSH & MCLENNAN COMPANIES, INC.",2005-01-31,,Marsh & Mclennan Companies,,current name
+MRVL,0001835632,"Marvell Technology, Inc.",,,Marvell Technology,,current name
+MS,0000895421,MORGAN STANLEY DEAN WITTER & CO,1993-11-08,2002-07-12,Morgan Stanley Dean Witter,,former name
+MS,0000895421,DEAN WITTER DISCOVER & CO,1996-08-14,1997-05-08,Dean Witter Discover,,former name
+MS,0000895421,MORGAN STANLEY DEAN WITTER DISCOVER & CO,1997-06-19,1998-03-18,Morgan Stanley Dean Witter Discover,,former name
+MS,0000895421,MORGAN STANLEY,1999-11-23,2026-12-18,Morgan Stanley,,former name
+MS,0000895421,MORGAN STANLEY,1999-11-23,2026-12-18,Morgan Stanley,,former name
+MS,0000895421,MORGAN STANLEY,2026-12-18,,Morgan Stanley,,current name
+MSCI,0001408198,MSCI Inc.,,,Msci,,current name
+MSFT,0000789019,MICROSOFT CORP,,,Microsoft,,current name
+MSI,0000068505,MOTOROLA INC,1994-08-10,2011-01-03,Motorola,,former name
+MSI,0000068505,"Motorola Solutions, Inc.",2011-01-03,,Motorola Solutions,,current name
+MTB,0000036270,FIRST EMPIRE STATE CORP,1994-03-10,1998-05-18,First Empire State,,former name
+MTB,0000036270,M&T BANK CORP,1998-05-18,,M&T Bank,,current name
+MTCH,0000891103,SILVER KING COMMUNICATIONS INC,1995-12-08,1996-12-24,Silver King Communications,,former name
+MTCH,0000891103,HSN INC,1997-07-28,1998-02-04,HSN,acronym,former name
+MTCH,0000891103,USA NETWORKS INC,1998-09-25,2002-05-06,USA Networks,,former name
+MTCH,0000891103,USA INTERACTIVE,2002-05-10,2003-06-20,USA Interactive,,former name
+MTCH,0000891103,INTERACTIVECORP,2003-05-09,2004-07-12,Interactivecorp,,former name
+MTCH,0000891103,IAC/INTERACTIVECORP,2004-07-14,2020-07-01,IAC/INTERACTIVECORP,,former name
+MTCH,0000891103,"Match Group, Inc.",2020-07-01,,Match,common_word,current name
+MTD,0001037646,MT INVESTORS INC,1997-10-21,1997-11-10,MT Investors,,former name
+MTD,0001037646,METTLER TOLEDO INTERNATIONAL INC,1997-11-17,1997-11-17,Mettler Toledo International,,former name
+MTD,0001037646,MT INVESTORS INC/,1997-12-16,1998-02-13,MT Investors INC/,,former name
+MTD,0001037646,METTLER TOLEDO INTERNATIONAL INC/,1998-02-13,,Mettler Toledo International INC/,,current name
+MU,0000723125,MICRON TECHNOLOGY INC,,,Micron Technology,,current name
+MUR,0000717423,MURPHY OIL CORP /DE,1994-02-14,2019-07-12,Murphy OIL,,former name
+MUR,0000717423,MURPHY OIL CORP,2019-07-12,,Murphy OIL,,current name
+MXIM,0000743316,MAXIM INTEGRATED PRODUCTS INC,,,Maxim Integrated Products,,current name
+MYL,0001623613,New Moon B.V.,2014-11-04,2014-12-23,New Moon B.V.,,former name
+MYL,0001623613,Mylan N.V.,2015-02-26,2020-11-05,Mylan N.V.,,former name
+MYL,0001623613,Mylan II B.V.,2020-11-05,,Mylan II B.V.,,current name
+NAVI,0001593538,New Corp,2013-12-06,2014-02-28,New,common_word,former name
+NAVI,0001593538,NAVIENT CORP,2014-01-03,2026-10-21,Navient,,former name
+NAVI,0001593538,Navient LLC,2026-10-21,,Navient,,current name
+NBL,0000072207,NOBLE AFFILIATES INC,1994-05-11,2002-03-28,Noble Affiliates,,former name
+NBL,0000072207,NOBLE ENERGY INC,2002-03-28,,Noble Energy,,current name
+NCLH,0001513761,Norwegian Cruise Line Holdings Ltd.,,,Norwegian Cruise Line,,current name
+NDAQ,0001120193,NASDAQ STOCK MARKET INC,2001-05-14,2008-02-27,Nasdaq Stock Market,,former name
+NDAQ,0001120193,"NASDAQ OMX GROUP, INC.",2007-11-06,2015-08-10,Nasdaq OMX,,former name
+NDAQ,0001120193,"NASDAQ, INC.",2015-08-10,,Nasdaq,,current name
+NDSN,0000072331,NORDSON CORP,,,Nordson,,current name
+NEE,0000753308,FPL GROUP INC,1994-02-28,2010-05-21,FPL,acronym,former name
+NEE,0000753308,NEXTERA ENERGY INC,2010-05-21,,Nextera Energy,,current name
+NEM,0001164727,NEWMONT MINING CORP /DE/,2002-03-12,2019-04-16,Newmont Mining,,former name
+NEM,0001164727,NEWMONT GOLDCORP CORP /DE/,2019-04-22,2020-01-03,Newmont Goldcorp,,former name
+NEM,0001164727,NEWMONT Corp /DE/,2020-01-03,,Newmont,,current name
+NFLX,0001065280,NETFLIX COM INC,2000-04-18,2002-03-06,Netflix COM,,former name
+NFLX,0001065280,NETFLIX INC,2002-03-06,,Netflix,,current name
+NFX,0000912750,NEWFIELD EXPLORATION CO /DE/,,,Newfield Exploration,,current name
+NI,0001111711,NEW NISOURCE INC,2000-06-02,2000-11-02,NEW Nisource,,former name
+NI,0001111711,NISOURCE INC/DE,2000-11-03,2019-06-26,Nisource,,former name
+NI,0001111711,NISOURCE INC.,2019-06-26,,Nisource,,current name
+NKE,0000320187,NIKE INC,1995-01-20,2019-08-05,Nike,,former name
+NKE,0000320187,"NIKE, Inc.",2019-08-05,,Nike,,current name
+NKTR,0000906709,INHALE THERAPEUTIC SYSTEMS,1996-07-11,1998-05-14,Inhale Therapeutic Systems,,former name
+NKTR,0000906709,INHALE THERAPEUTIC SYSTEMS INC,1998-10-15,2003-01-10,Inhale Therapeutic Systems,,former name
+NKTR,0000906709,NEKTAR THERAPEUTICS,2003-01-10,,Nektar Therapeutics,,current name
+NLSN,0001492633,Nielsen Holdings B.V.,2010-06-02,2011-01-20,Nielsen Holdings B.V.,,former name
+NLSN,0001492633,Nielsen Holdings N.V.,2010-06-29,2014-05-04,Nielsen Holdings N.V.,,former name
+NLSN,0001492633,Nielsen N.V.,2014-03-27,2015-08-27,Nielsen N.V.,,former name
+NLSN,0001492633,Nielsen Holdings plc,2015-08-27,,Nielsen,,current name
+NOC,0001133421,NNG INC,2001-02-01,2001-04-02,NNG,acronym,former name
+NOC,0001133421,NORTHROP GRUMMAN CORP /DE/,2001-04-02,,Northrop Grumman,,current name
+NOV,0001021860,NATIONAL OILWELL INC,1996-10-04,2005-03-08,National Oilwell,,former name
+NOV,0001021860,NATIONAL OILWELL VARCO INC,2005-03-11,2020-12-22,National Oilwell Varco,,former name
+NOV,0001021860,NOV Inc.,2020-12-22,,NOV,acronym,current name
+NOW,0001373715,SERVICE-NOW.COM,2006-08-22,2012-05-01,SERVICE-NOW.COM,,former name
+NOW,0001373715,"ServiceNow, Inc.",2012-05-01,,ServiceNow,,current name
+NRG,0001013871,NRG ENERGY INC,1996-05-10,2004-11-09,NRG Energy,,former name
+NRG,0001013871,"NRG ENERGY, INC.",2004-12-02,2026-12-04,NRG Energy,,former name
+NRG,0001013871,"NRG ENERGY, INC.",2026-12-04,,NRG Energy,,current name
+NSC,0000702165,NORFOLK SOUTHERN CORP,,,Norfolk Southern,,current name
+NTAP,0001002047,NETWORK APPLIANCE INC,1996-10-29,2008-05-12,Network Appliance,,former name
+NTAP,0001002047,"NetApp, Inc.",2008-05-12,,NetApp,,current name
+NTRS,0000073124,NORTHERN TRUST CORP,,,Northern,common_word,current name
+NUE,0000073309,NUCOR CORP,,,Nucor,,current name
+NVDA,0001045810,NVIDIA CORP/CA,1998-05-07,2002-06-04,Nvidia,,former name
+NVDA,0001045810,NVIDIA CORP,2002-06-04,,Nvidia,,current name
+NVR,0000906163,NVR INC,,,NVR,acronym,current name
+NWL,0000814453,NEWELL CO,1995-08-10,1999-03-23,Newell,,former name
+NWL,0000814453,NEWELL RUBBERMAID INC,1999-09-29,2016-04-15,Newell Rubbermaid,,former name
+NWL,0000814453,NEWELL BRANDS INC,2016-02-11,2019-10-09,Newell Brands,,former name
+NWL,0000814453,"NEWELL BRANDS, INC.",2019-10-17,2019-10-25,Newell Brands,,former name
+NWL,0000814453,NEWELL BRANDS INC.,2019-10-25,,Newell Brands,,current name
+NWS,0001564708,New Newscorp LLC,2012-12-21,2013-05-24,New Newscorp,,former name
+NWS,0001564708,NEWS Corp,2013-01-16,2026-12-04,News,common_word,former name
+NWS,0001564708,New Newscorp Inc,2013-06-12,2013-06-28,New Newscorp,,former name
+NWS,0001564708,NEWS CORP,2026-12-04,,News,common_word,current name
+NWSA,0001564708,New Newscorp LLC,2012-12-21,2013-05-24,New Newscorp,,former name
+NWSA,0001564708,NEWS Corp,2013-01-16,2026-12-04,News,common_word,former name
+NWSA,0001564708,New Newscorp Inc,2013-06-12,2013-06-28,New Newscorp,,former name
+NWSA,0001564708,NEWS CORP,2026-12-04,,News,common_word,current name
+NXPI,0001413447,KASLION Acquisition B.V.,2007-09-26,2010-04-16,Kaslion Acquisition B.V.,,former name
+NXPI,0001413447,NXP Semiconductors N.V.,2010-04-16,,NXP Semiconductors N.V.,,current name
+O,0000726728,REALTY INCOME CORP,,,Realty Income,,current name
+ODFL,0000878927,OLD DOMINION FREIGHT LINE INC/VA,1996-02-09,2019-08-21,OLD Dominion Freight Line,,former name
+ODFL,0000878927,"OLD DOMINION FREIGHT LINE, INC.",2019-08-21,,OLD Dominion Freight Line,,current name
+OGN,0001821825,Organon & Co.,,,Organon,,current name
+OI,0000812074,OWENS ILLINOIS INC /DE/,1994-01-07,2019-12-19,Owens Illinois,,former name
+OI,0000812074,"O-I Glass, Inc. /DE/",2019-12-19,,O-I Glass,,current name
+OKE,0001039684,WAI INC,1997-11-21,1997-11-28,WAI,acronym,former name
+OKE,0001039684,ONEOK INC /NEW/,1997-11-28,2026-12-11,Oneok,,former name
+OKE,0001039684,ONEOK INC /NEW/,2026-12-11,,Oneok,,current name
+OKTA,0001660134,"Okta, Inc.",,,Okta,,current name
+OMC,0000029989,OMNICOM GROUP INC,1994-05-13,2013-02-19,Omnicom,,former name
+OMC,0000029989,OMNICOM GROUP INC.,2013-02-19,,Omnicom,,current name
+ON,0001097864,SCG HOLDING CORP,1999-11-05,2000-05-23,SCG,acronym,former name
+ON,0001097864,ON SEMICONDUCTOR CORP,2000-05-23,,ON Semiconductor,,current name
+ORCL,0001341439,Ozark Holding Inc.,2005-10-19,2006-02-01,Ozark,,former name
+ORCL,0001341439,ORACLE CORP,2006-02-01,,Oracle,,current name
+ORLY,0000898173,OREILLY AUTOMOTIVE INC,1996-08-13,1998-04-10,Oreilly Automotive,,former name
+ORLY,0000898173,O REILLY AUTOMOTIVE INC,1998-04-10,,O Reilly Automotive,,current name
+OTIS,0001781335,Otis Worldwide Corp,,,Otis Worldwide,,current name
+OXY,0000797468,OCCIDENTAL PETROLEUM CORP /DE/,,,Occidental Petroleum,,current name
+P,0001474432,"Os76, Inc.",2009-11-03,2009-11-06,Os76,,former name
+P,0001474432,"Pure Storage, Inc.",2015-05-15,2026-01-09,Pure Storage,,former name
+P,0001474432,"PURE Storage, Inc.",2015-05-15,2026-01-09,Pure Storage,,former name
+P,0001474432,"Everpure, Inc.",2026-01-09,,Everpure,,current name
+PANW,0001327567,Palo Alto Networks Inc,2005-05-16,2026-12-18,Palo Alto Networks,,former name
+PANW,0001327567,Palo Alto Networks Inc,2026-12-18,,Palo Alto Networks,,current name
+PARA,0000813828,VIACOM INC,1994-01-10,2006-01-04,Viacom,,former name
+PARA,0000813828,CBS CORP,2006-01-08,2019-12-03,CBS,acronym,former name
+PARA,0000813828,ViacomCBS Inc.,2019-12-03,2022-02-14,ViacomCBS,,former name
+PARA,0000813828,Paramount Global,2022-02-14,,Paramount Global,,current name
+PAYC,0001590955,"Paycom Software, Inc.",,,Paycom Software,,current name
+PAYX,0000723531,PAYCHEX INC,,,Paychex,,current name
+PBCT,0001378946,"People's United Financial, Inc.",,,People's United Financial,,current name
+PBI,0000078814,PITNEY BOWES INC /DE/,,,Pitney Bowes,,current name
+PCAR,0000075362,PACCAR INC,,,Paccar,,current name
+PCG,0001004980,PG&E CORP,2012-08-09,2026-11-25,PG&E,,former name
+PCG,0001004980,PG&E Corp,2012-08-09,2026-11-25,PG&E,,former name
+PCG,0001004980,PG&E Corp,2026-11-25,,PG&E,,current name
+PCL,0000849213,PLUM CREEK TIMBER CO L P,1994-08-14,1999-04-11,Plum Creek Timber CO L P,,former name
+PCL,0000849213,PLUM CREEK TIMBER CO INC,1999-04-11,,Plum Creek Timber,,current name
+PCP,0000079958,PRECISION CASTPARTS CORP,,,Precision Castparts,,current name
+PDCO,0000891024,PATTERSON DENTAL CO,1996-12-12,2004-06-30,Patterson Dental,,former name
+PDCO,0000891024,"PATTERSON COMPANIES, INC.",2004-06-30,,Patterson Companies,,current name
+PEG,0000788784,PUBLIC SERVICE ENTERPRISE GROUP INC,,,Public Service Enterprise,,current name
+PENN,0000921738,PENN NATIONAL GAMING INC,1996-06-24,2022-06-15,Penn National Gaming,,former name
+PENN,0000921738,"PENN Entertainment, Inc.",2022-06-15,,Penn Entertainment,,current name
+PEP,0000077476,PEPSICO INC,,,Pepsico,,current name
+PFE,0000078003,PFIZER INC,1994-03-18,2026-12-17,Pfizer,,former name
+PFE,0000078003,PFIZER INC,2026-12-17,,Pfizer,,current name
+PFG,0001126328,PRINCIPAL FINANCIAL GROUP INC,,,Principal Financial,,current name
+PG,0000080424,PROCTER & GAMBLE Co,,,Procter & Gamble,,current name
+PGR,0000080661,PROGRESSIVE CORP/OH/,,,Progressive,common_word,current name
+PH,0000076334,PARKER HANNIFIN CORP,1994-02-11,2024-12-11,Parker Hannifin,,former name
+PH,0000076334,Parker-Hannifin Corp,2024-12-11,,Parker-Hannifin,,current name
+PHM,0000822416,PULTE CORP,1994-02-14,2001-05-02,Pulte,,former name
+PHM,0000822416,PULTE HOMES INC/MI/,2001-12-20,2010-03-23,Pulte Homes,,former name
+PHM,0000822416,PULTEGROUP INC/MI/,2010-03-23,,Pultegroup,,current name
+PKG,0000075677,PACKAGING CORP OF AMERICA,,,Packaging Corp OF America,,current name
+PLD,0001045609,AMB PROPERTY CORP,1997-10-28,2011-06-03,AMB Property,,former name
+PLD,0001045609,"Prologis, Inc.",2011-06-03,,Prologis,,current name
+PLTR,0001321655,Palantir Technologies Inc,2005-03-22,2011-09-07,Palantir Technologies,,former name
+PLTR,0001321655,Palantir Technologies Inc.,2011-09-07,,Palantir Technologies,,current name
+PM,0001413329,Philip Morris International Inc.,,,Philip Morris International,,current name
+PNC,0000713676,PNC BANK CORP,1994-02-14,2000-02-11,PNC Bank,,former name
+PNC,0000713676,PNC FINANCIAL SERVICES GROUP INC,2000-06-27,2011-11-10,PNC Financial Services,,former name
+PNC,0000713676,"PNC FINANCIAL SERVICES GROUP, INC.",2011-11-10,,PNC Financial Services,,current name
+PNR,0000077360,PENTAIR INC,1994-01-05,2012-10-02,Pentair,,former name
+PNR,0000077360,PENTAIR LTD,2012-10-09,2014-06-03,Pentair,,former name
+PNR,0000077360,PENTAIR plc,2014-06-03,,Pentair,,current name
+PNW,0000764622,PINNACLE WEST CAPITAL CORP,,,Pinnacle West Capital,,current name
+PODD,0001145197,INSULET CORP,,,Insulet,,current name
+POM,0001135971,NEW RC INC,2001-07-20,2002-01-09,NEW RC,,former name
+POM,0001135971,PEPCO HOLDINGS INC,2002-03-27,2016-03-24,Pepco,,former name
+POM,0001135971,PEPCO HOLDINGS LLC,2016-03-24,,Pepco,,current name
+POOL,0000945841,SCP POOL CORP,1996-08-26,2006-05-11,SCP Pool,,former name
+POOL,0000945841,POOL CORP,2006-05-11,,Pool,common_word,current name
+PPG,0000079879,PPG INDUSTRIES INC,,,PPG Industries,,current name
+PPL,0000922224,PP&L RESOURCES INC,1995-04-27,2000-02-07,PP&L Resources,,former name
+PPL,0000922224,PPL Corp,2000-02-07,,PPL,acronym,current name
+PRGO,0001585364,PERRIGO Co Ltd,2013-08-28,2013-11-12,Perrigo,,former name
+PRGO,0001585364,PERRIGO Co plc,2013-11-12,,Perrigo,,current name
+PRU,0001137774,PRUDENTIAL FINANCIAL INC,,,Prudential Financial,,current name
+PSA,0001393311,Public Storage,,,Public Storage,,current name
+PSKY,0002041610,"New Pluto Global, Inc.",2024-11-04,2025-08-01,New Pluto Global,,former name
+PSKY,0002041610,Paramount Skydance Corp,2025-08-07,2026-10-06,Paramount Skydance,,former name
+PSKY,0002041610,Skydance Corp,2026-10-06,,Skydance,,current name
+PSX,0001534701,Phillips 66,,,Phillips 66,,current name
+PTC,0000857005,PARAMETRIC TECHNOLOGY CORP,1995-12-07,2013-01-24,Parametric Technology,,former name
+PTC,0000857005,PTC INC.,2013-01-24,,PTC,acronym,current name
+PVH,0000078239,PHILLIPS VAN HEUSEN CORP /DE/,1994-06-17,2011-06-23,Phillips VAN Heusen,,former name
+PVH,0000078239,PVH CORP. /DE/,2011-06-23,,PVH,acronym,current name
+PWR,0001050915,QUANTA SERVICES INC,1997-12-22,2019-05-31,Quanta Services,,former name
+PWR,0001050915,"QUANTA SERVICES, INC.",2019-05-31,,Quanta Services,,current name
+PX,0000884905,PRAXAIR INC,1995-02-13,2022-02-02,Praxair,,former name
+PX,0000884905,LINDE INC,2022-02-02,,Linde,,current name
+PXD,0001038357,PIONEER NATURAL RESOURCES CO,,,Pioneer Natural Resources,,current name
+PYPL,0001633917,"PayPal Holdings, Inc.",,,PayPal,,current name
+Q,0002058873,"Novus SpinCo 1, Inc.",2025-04-23,2025-04-23,Novus SpinCo 1,,former name
+Q,0002058873,"Qnity Electronics, Inc.",2025-04-23,,Qnity Electronics,,current name
+QCOM,0000804328,QUALCOMM INC/DE,,,Qualcomm,,current name
+QRVO,0001604778,"Rocky Holding, Inc.",2014-04-13,2014-10-07,Rocky,common_word,former name
+QRVO,0001604778,"Qorvo, Inc.",2014-10-07,,Qorvo,,current name
+R,0000085961,RYDER SYSTEM INC,,,Ryder System,,current name
+RAI,0001275283,REYNOLDS AMERICAN INC,,,Reynolds American,,current name
+RCL,0000884887,ROYAL CARIBBEAN CRUISES LTD,,,Royal Caribbean Cruises,,current name
+RDDT,0001713445,"Reddit, Inc.",2017-07-31,2026-12-18,Reddit,,former name
+RDDT,0001713445,"Reddit, Inc.",2026-12-18,,Reddit,,current name
+REG,0000910606,REGENCY REALTY CORP,1994-02-11,2001-02-12,Regency Realty,,former name
+REG,0000910606,REGENCY CENTERS CORP,2001-02-12,,Regency Centers,,current name
+REGN,0000872589,REGENERON PHARMACEUTICALS INC,1995-07-26,2019-06-19,Regeneron Pharmaceuticals,,former name
+REGN,0000872589,"REGENERON PHARMACEUTICALS, INC.",2019-06-19,,Regeneron Pharmaceuticals,,current name
+RF,0001281761,NEW REGIONS FINANCIAL CORP,2004-02-27,2004-04-29,NEW Regions Financial,,former name
+RF,0001281761,REGIONS FINANCIAL CORP,2004-04-29,,Regions Financial,,current name
+RHI,0000315213,HALF ROBERT INTERNATIONAL INC /DE/,1994-05-09,2019-05-29,Half Robert International,,former name
+RHI,0000315213,ROBERT HALF INTERNATIONAL INC.,2019-07-23,2023-05-19,Robert Half International,,former name
+RHI,0000315213,ROBERT HALF INC.,2023-05-19,,Robert Half,,current name
+RHT,0001087423,RED HAT INC,,,RED HAT,,current name
+RIG,0001451505,Transocean Ltd.,,,Transocean,,current name
+RJF,0000720005,RAYMOND JAMES FINANCIAL INC,,,Raymond James Financial,,current name
+RKT,0001805284,"Rocket Companies, Inc.",,,Rocket Companies,,current name
+RL,0001037038,POLO RALPH LAUREN CORP,1997-06-12,2011-08-11,Polo Ralph Lauren,,former name
+RL,0001037038,RALPH LAUREN CORP,2011-08-11,,Ralph Lauren,,current name
+RMD,0000943819,RESMED INC,,,Resmed,,current name
+ROK,0001024478,NEW ROCKWELL INTERNATIONAL CORP,1996-11-27,1997-01-03,NEW Rockwell International,,former name
+ROK,0001024478,ROCKWELL INTERNATIONAL CORP,1997-06-30,2002-05-07,Rockwell International,,former name
+ROK,0001024478,ROCKWELL  AUTOMATION INC,2002-06-28,2006-11-07,Rockwell Automation,,former name
+ROK,0001024478,ROCKWELL AUTOMATION INC,2006-11-09,2019-06-19,Rockwell Automation,,former name
+ROK,0001024478,"ROCKWELL AUTOMATION, INC",2019-06-19,,Rockwell Automation,,current name
+ROL,0000084839,ROLLINS INC,,,Rollins,,current name
+ROP,0000882835,ROPER INDUSTRIES INC /DE/,1994-03-09,2008-05-14,Roper Industries,,former name
+ROP,0000882835,ROPER INDUSTRIES INC,2008-06-04,2015-04-24,Roper Industries,,former name
+ROP,0000882835,ROPER TECHNOLOGIES INC,2015-04-27,2026-11-25,Roper Technologies,,former name
+ROP,0000882835,ROPER TECHNOLOGIES INC,2026-11-25,,Roper Technologies,,current name
+ROST,0000745732,ROSS STORES INC,1994-02-13,2019-07-14,Ross Stores,,former name
+ROST,0000745732,"ROSS STORES, INC.",2019-07-14,,Ross Stores,,current name
+RRC,0000315852,LOMAK PETROLEUM INC,1994-03-28,1998-07-16,Lomak Petroleum,,former name
+RRC,0000315852,RANGE RESOURCES CORP,1998-07-16,,Range Resources,,current name
+RSG,0001060391,REPUBLIC SERVICES INC,1998-07-08,2009-01-07,Republic Services,,former name
+RSG,0001060391,"REPUBLIC SERVICES, INC.",2009-01-07,,Republic Services,,current name
+RTN,0001047122,HE HOLDINGS INC,1997-10-07,1997-11-11,HE,acronym,former name
+RTN,0001047122,RAYTHEON CO/,1997-11-11,,Raytheon CO/,,current name
+RTX,0000101829,UNITED TECHNOLOGIES CORP /DE/,1994-01-24,2020-04-06,United Technologies,,former name
+RTX,0000101829,RAYTHEON TECHNOLOGIES CORP,2020-04-07,2023-06-29,Raytheon Technologies,,former name
+RTX,0000101829,RTX Corp,2023-06-29,,RTX,acronym,current name
+RVTY,0000031791,EG&G INC,1994-03-17,1999-07-26,EG&G,,former name
+RVTY,0000031791,PERKINELMER INC,1999-11-05,2023-04-14,Perkinelmer,,former name
+RVTY,0000031791,"REVVITY, INC.",2023-04-14,,Revvity,,current name
+SBAC,0001034054,SBA COMMUNICATIONS CORP,,,SBA Communications,,current name
+SBNY,,,,,,no_sec,"a bank: Signature Bank filed its reports with the FDIC, not the SEC; no SEC filer"
+SBUX,0000829224,STARBUCKS CORP,,,Starbucks,,current name
+SCG,0000754737,SCANA CORP,,,Scana,,current name
+SCHW,0000316709,SCHWAB CHARLES CORP,,,Schwab Charles,,current name
+SE,0001373835,"Gas SpinCo, Inc.",2006-09-06,2006-10-22,Gas SpinCo,,former name
+SE,0001373835,Spectra Energy Corp.,2006-10-22,,Spectra Energy,,current name
+SEDG,0001419612,SolarEdge Technologies Inc,2007-11-21,2019-08-08,SolarEdge Technologies,,former name
+SEDG,0001419612,"SOLAREDGE TECHNOLOGIES, INC.",2019-08-08,,Solaredge Technologies,,current name
+SEE,0001012100,GRACE HOLDINGING INC,1996-08-01,1996-08-01,Grace Holdinging,,former name
+SEE,0001012100,GRACE HOLDING INC,1996-08-08,1996-10-06,Grace,common_word,former name
+SEE,0001012100,WR GRACE & CO/DE,1996-11-18,1998-03-29,WR Grace,,former name
+SEE,0001012100,SEALED AIR CORP/DE,1998-03-29,,Sealed AIR,,current name
+SHW,0000089800,SHERWIN WILLIAMS CO,,,Sherwin Williams,,current name
+SIG,0000832988,SIGNET GROUP PLC,1997-09-11,2008-09-11,Signet,common_word,former name
+SIG,0000832988,SIGNET JEWELERS LTD,2008-09-11,,Signet Jewelers,,current name
+SIVB,0000719739,SILICON VALLEY BANCSHARES,1995-04-12,2005-05-23,Silicon Valley Bancshares,,former name
+SIVB,0000719739,SVB FINANCIAL GROUP,2005-05-23,,SVB Financial,,current name
+SJM,0000091419,SMUCKER J M CO,1994-03-14,2014-10-06,Smucker J M,,former name
+SJM,0000091419,J M SMUCKER Co,2014-10-06,,J M Smucker,,current name
+SLB,0000087347,SCHLUMBERGER LTD /NY/,1996-11-13,2002-08-09,Schlumberger,,former name
+SLB,0000087347,SCHLUMBERGER LTD /NV/,2002-10-02,2016-10-03,Schlumberger,,former name
+SLB,0000087347,SCHLUMBERGER LIMITED/NV,2015-10-19,2025-09-12,Schlumberger,,former name
+SLB,0000087347,SLB LIMITED/NV,2025-09-12,,SLB,acronym,current name
+SLG,0001040971,SL GREEN REALTY CORP,,,SL Green Realty,,current name
+SMCI,0001375365,"Super Micro Computer, Inc.",,,Super Micro Computer,,current name
+SN,0001957132,"SharkNinja Global SPV, Ltd.",2023-03-30,2023-05-16,SharkNinja Global SPV,,former name
+SN,0001957132,"SharkNinja, Inc.",2023-05-16,,SharkNinja,,current name
+SNA,0000091440,SNAP ON TOOLS CORP,1994-03-03,1994-03-03,Snap ON Tools,,former name
+SNA,0000091440,SNAP ON INC,1994-09-23,2008-08-21,Snap ON,,former name
+SNA,0000091440,Snap-on Inc,2008-08-21,,Snap-on,,current name
+SNDK,0002023554,Sandisk Corp,,,Sandisk,,current name
+SNDK_2016,0001000180,SANDISK CORP,,,Sandisk,,current name
+SNI,0001430602,"Scripps Networks Interactive, Inc.",,,Scripps Networks Interactive,,current name
+SNPS,0000883241,SYNOPSYS INC,,,Synopsys,,current name
+SO,0000092122,SOUTHERN CO,1994-01-28,2026-12-10,Southern,common_word,former name
+SO,0000092122,SOUTHERN CO,2026-12-10,,Southern,common_word,current name
+SOLS,0002064953,"Solstice Advanced Materials, LLC",2025-05-01,2025-08-21,Solstice Advanced Materials,,former name
+SOLS,0002064953,Solstice Advanced Materials Inc.,2025-08-21,,Solstice Advanced Materials,,current name
+SOLV,0001964738,3M Health Care Co,2023-02-14,2024-02-09,3M Health Care,,former name
+SOLV,0001964738,Solventum Corp,2024-02-09,,Solventum,,current name
+SPG,0001063761,CORPORATE PROPERTY INVESTORS INC,1998-09-17,1998-09-25,Corporate Property Investors,,former name
+SPG,0001063761,SIMON PROPERTY GROUP INC /DE/,1998-09-28,2025-11-03,Simon Property,,former name
+SPG,0001063761,SIMON PROPERTY GROUP INC.,2025-11-03,,Simon Property,,current name
+SPGI,0000064040,MCGRAW HILL INC,1994-06-29,1995-02-24,Mcgraw Hill,,former name
+SPGI,0000064040,MCGRAW-HILL COMPANIES INC,1995-08-11,2013-04-30,Mcgraw-Hill Companies,,former name
+SPGI,0000064040,MCGRAW HILL FINANCIAL INC,2013-05-03,2016-05-03,Mcgraw Hill Financial,,former name
+SPGI,0000064040,S&P Global Inc.,2016-05-03,,S&P Global,,current name
+SPLS,0000791519,STAPLES INC,,,Staples,common_word,current name
+SRCL,0000861878,STERICYCLE INC,,,Stericycle,,current name
+SRE,0001032208,MINERAL ENERGY CO,1997-03-26,1998-06-05,Mineral Energy,,former name
+SRE,0001032208,SEMPRA ENERGY,1998-08-14,2023-05-15,Sempra Energy,,former name
+SRE,0001032208,SEMPRA,2023-05-15,,Sempra,,current name
+STE,0001757898,STERIS Ltd,2018-11-06,2019-03-28,Steris,,former name
+STE,0001757898,STERIS plc,2019-03-28,,Steris,,current name
+STI,0000750556,SUNTRUST BANKS INC,,,Suntrust Banks,,current name
+STJ,0000203077,ST JUDE MEDICAL INC,1994-01-03,2017-01-03,ST Jude Medical,,former name
+STJ,0000203077,"ST JUDE MEDICAL, LLC",2017-01-03,,ST Jude Medical,,current name
+STLD,0001022671,STEEL DYNAMICS INC,1996-11-20,2026-12-18,Steel Dynamics,,former name
+STLD,0001022671,STEEL DYNAMICS INC,2026-12-18,,Steel Dynamics,,current name
+STT,0000093751,STATE STREET BOSTON CORP,1994-03-14,1997-03-03,State Street Boston,,former name
+STT,0000093751,STATE STREET CORP,2009-02-24,2026-12-18,State Street,,former name
+STT,0000093751,STATE STREET Corp,2009-02-24,2026-11-30,State Street,,former name
+STT,0000093751,STATE STREET CORP,2026-12-18,,State Street,,current name
+STX,0001137789,SEAGATE TECHNOLOGY HOLDINGS,2001-04-20,2002-12-12,Seagate Technology,,former name
+STX,0001137789,Seagate Technology,2008-10-31,2010-07-06,Seagate Technology,,former name
+STX,0001137789,SEAGATE TECHNOLOGY,2008-10-31,2010-07-06,Seagate Technology,,former name
+STX,0001137789,Seagate Technology plc,2010-07-09,2021-05-19,Seagate Technology,,former name
+STX,0001137789,Seagate Technology Holdings plc,2021-05-19,,Seagate Technology,,current name
+STZ,0000016918,CANANDAIGUA WINE CO INC,1994-10-19,1997-01-31,Canandaigua Wine,,former name
+STZ,0000016918,CANANDAIGUA BRANDS INC,1997-12-23,2000-01-14,Canandaigua Brands,,former name
+STZ,0000016918,CONSTELLATION BRANDS INC,2000-10-13,2004-05-05,Constellation Brands,,former name
+STZ,0000016918,"CONSTELLATION BRANDS, INC.",2004-05-05,,Constellation Brands,,current name
+SW,0001636023,"Rome-Milan Holdings, Inc.",2015-03-10,2015-05-18,Rome-Milan,,former name
+SW,0001636023,WestRock Co,2015-04-07,2018-11-01,WestRock,,former name
+SW,0001732845,"Whiskey Holdco, Inc.",2018-03-28,2018-08-01,Whiskey Holdco,,former name
+SW,0001732845,WestRock Co,2018-08-01,,WestRock,,current name
+SW,0001636023,WRKCo Inc.,2018-11-01,,WRKCo,,current name
+SW,0002005951,Smurfit WestRock Ltd,2024-02-14,2024-06-20,Smurfit WestRock,,former name
+SW,0002005951,Smurfit Westrock plc,2024-06-20,,Smurfit Westrock,,current name
+SWK,0000093556,STANLEY WORKS,1994-03-11,2010-03-12,Stanley Works,,former name
+SWK,0000093556,"STANLEY BLACK & DECKER, INC.",2010-03-12,,Stanley Black & Decker,,current name
+SWKS,0000004127,ALPHA INDUSTRIES INC,1995-02-08,2002-06-17,Alpha Industries,,former name
+SWKS,0000004127,SKYWORKS SOLUTIONS INC,2002-06-28,2011-06-17,Skyworks Solutions,,former name
+SWKS,0000004127,"SKYWORKS SOLUTIONS, INC.",2011-06-17,,Skyworks Solutions,,current name
+SWN,0000007332,SOUTHWESTERN ENERGY CO,,,Southwestern Energy,,current name
+SYF,0001601712,Synchrony Financial,2014-03-13,2026-12-08,Synchrony Financial,,former name
+SYF,0001601712,Synchrony Financial,2026-12-08,,Synchrony Financial,,current name
+SYK,0000310764,STRYKER CORP,,,Stryker,,current name
+SYY,0000096021,SYSCO CORP,,,Sysco,,current name
+SYY,0002134688,"New Slider Holdco, Inc.",2026-07-02,2026-07-20,New Slider Holdco,,former name
+SYY,0002134688,Sysco Holdings Corp,2026-07-20,,Sysco,,current name
+T,0000732717,SOUTHWESTERN BELL CORP,1994-06-24,1995-04-26,Southwestern Bell,,former name
+T,0000732717,SBC COMMUNICATIONS INC,1995-05-26,2005-11-18,SBC Communications,,former name
+T,0000732717,AT&T INC.,2005-11-18,,AT&T,,current name
+TAP,0000024545,COORS ADOLPH CO,1994-03-28,2005-02-08,Coors Adolph,,former name
+TAP,0000024545,MOLSON COORS BREWING CO,2005-02-07,2019-11-26,Molson Coors Brewing,,former name
+TAP,0000024545,MOLSON COORS BEVERAGE CO,2019-11-26,,Molson Coors Beverage,,current name
+TDC,0000816761,TERADATA CORP /DE/,2007-05-10,2026-12-02,Teradata,,former name
+TDC,0000816761,TERADATA CORP /DE/,2026-12-02,,Teradata,,current name
+TDG,0001260221,TD HOLDING CORP,2003-08-15,2005-12-20,TD,acronym,former name
+TDG,0001260221,TransDigm Group INC,2005-12-20,,TransDigm,,current name
+TDY,0001094285,TELEDYNE TECHNOLOGIES INC,,,Teledyne Technologies,,current name
+TE,0000350563,TECO ENERGY INC,,,Teco Energy,,current name
+TECH,0000842023,TECHNE CORP /MN/,1995-09-20,2014-10-28,Techne,,former name
+TECH,0000842023,BIO-TECHNE Corp,2014-10-28,,Bio-Techne,,current name
+TEL,0001385157,Tyco Electronics Ltd.,2007-01-18,2011-03-10,Tyco Electronics,,former name
+TEL,0001385157,TE Connectivity Ltd.,2008-02-29,2024-09-23,TE Connectivity,,former name
+TEL,0001385157,TE Connectivity plc,2024-09-23,,TE Connectivity,,current name
+TER,0000097210,TERADYNE INC,1994-05-06,2006-10-11,Teradyne,,former name
+TER,0000097210,"TERADYNE, INC",2006-10-11,,Teradyne,,current name
+TFC,0000092230,SOUTHERN NATIONAL CORP /NC/,1994-05-19,1997-05-14,Southern National,,former name
+TFC,0000092230,BB&T CORP,1997-06-06,2019-12-06,BB&T,,former name
+TFC,0000092230,TRUIST FINANCIAL CORP,2019-12-06,,Truist Financial,,current name
+TFX,0000096943,TELEFLEX INC,,,Teleflex,,current name
+TGNA,0000039899,GANNETT CO INC /DE/,1994-06-28,2015-06-25,Gannett,,former name
+TGNA,0000039899,TEGNA INC,2015-06-25,,Tegna,,current name
+TGT,0000027419,DAYTON HUDSON CORP,1994-12-09,1999-04-12,Dayton Hudson,,former name
+TGT,0000027419,TARGET CORP,1999-04-12,,Target,common_word,current name
+THC,0000070318,NATIONAL MEDICAL ENTERPRISES INC /NV/,1994-08-26,1995-03-27,National Medical Enterprises,,former name
+THC,0000070318,TENET HEALTHCARE CORP,1995-03-27,,Tenet Healthcare,,current name
+TIF,0000098246,TIFFANY & CO,,,Tiffany,,current name
+TJX,0000109198,TJX COMPANIES INC /DE/,1994-04-22,2026-12-10,TJX Companies,,former name
+TJX,0000109198,TJX COMPANIES INC /DE/,2026-12-10,,TJX Companies,,current name
+TKO,0001973266,New Whale Inc.,2023-05-12,2023-09-07,New Whale,,former name
+TKO,0001973266,"TKO Group Holdings, Inc.",2023-09-07,,TKO,acronym,current name
+TMO,0000097745,THERMO ELECTRON CORP,1994-02-18,2006-11-03,Thermo Electron,,former name
+TMO,0000097745,THERMO FISHER SCIENTIFIC INC.,2006-11-03,,Thermo Fisher Scientific,,current name
+TMUS,0001283699,METROPCS COMMUNICATIONS INC,2004-03-23,2013-04-29,Metropcs Communications,,former name
+TMUS,0001283699,"T-Mobile US, Inc.",2013-04-29,,T-Mobile US,,current name
+TPL,0001811074,Texas Pacific Land Corp,,,Texas Pacific Land,,current name
+TPR,0001116132,COACH INC,2000-10-04,2017-10-11,Coach,common_word,former name
+TPR,0001116132,"TAPESTRY, INC.",2017-10-11,,Tapestry,common_word,current name
+TRGP,0001389170,Targa Resources Investments Inc.,2007-02-08,2010-11-12,Targa Resources Investments,,former name
+TRGP,0001389170,Targa Resources Corp.,2010-10-12,2026-11-30,Targa Resources,,former name
+TRGP,0001389170,Targa Resources Corp.,2026-11-30,,Targa Resources,,current name
+TRIP,0001526520,"TripAdvisor, Inc.",,,TripAdvisor,,current name
+TRMB,0000864749,TRIMBLE NAVIGATION LTD /CA/,1996-06-26,2016-09-06,Trimble Navigation,,former name
+TRMB,0000864749,TRIMBLE INC.,2016-09-06,,Trimble,,current name
+TROW,0001113169,PRICE T ROWE GROUP INC,,,Price T Rowe,,current name
+TRV,0000086312,ST PAUL COMPANIES INC /MN/,1994-01-10,2004-03-31,ST Paul Companies,,former name
+TRV,0000086312,ST PAUL FIRE & MARINE INSURANCE CO/MD,1999-02-19,1999-02-19,ST Paul Fire & Marine Insurance,,former name
+TRV,0000086312,ST PAUL TRAVELERS COMPANIES INC,2004-04-01,2007-02-23,ST Paul Travelers Companies,,former name
+TRV,0000086312,"TRAVELERS COMPANIES, INC.",2007-02-23,,Travelers Companies,,current name
+TSCO,0000916365,TRACTOR SUPPLY CO /DE/,,,Tractor Supply,,current name
+TSLA,0001318605,TESLA MOTORS INC,2005-02-17,2017-01-27,Tesla Motors,,former name
+TSLA,0001318605,"Tesla, Inc.",2017-01-27,,Tesla,,current name
+TSN,0000100493,TYSON FOODS INC,1994-04-15,2019-02-07,Tyson Foods,,former name
+TSN,0000100493,"TYSON FOODS, INC.",2019-02-07,,Tyson Foods,,current name
+TSS,0000721683,TOTAL SYSTEM SERVICES INC,,,Total System Services,,current name
+TT,0001466258,Ingersoll-Rand plc,2009-07-01,2020-02-24,Ingersoll-Rand,,former name
+TT,0001466258,Trane Technologies plc,2020-02-24,,Trane Technologies,,current name
+TTD,0001671933,"Trade Desk, Inc.",,,Trade Desk,,current name
+TTWO,0000946581,TAKE TWO INTERACTIVE SOFTWARE INC,,,Take TWO Interactive Software,,current name
+TWC,0001377013,TIME WARNER CABLE INC.,2006-10-17,2016-05-31,Time Warner Cable,,former name
+TWC,0001377013,"SPECTRUM MANAGEMENT HOLDING COMPANY, LLC",2016-05-31,,Spectrum Management,,current name
+TWLO,0001447669,TWILIO INC,,,Twilio,,current name
+TWTR,0001418091,Twitter Inc,2007-11-29,2010-01-07,Twitter,,former name
+TWTR,0001418091,"TWITTER, INC.",2010-01-07,,Twitter,,current name
+TWX,0001105705,AOL TIME WARNER INC,2000-04-24,2003-10-13,AOL Time Warner,,former name
+TWX,0001105705,TIME WARNER INC,2003-09-30,2007-11-08,Time Warner,,former name
+TWX,0001105705,TIME WARNER INC.,2007-12-10,2018-06-10,Time Warner,,former name
+TWX,0001105705,TIME WARNER LLC,2018-06-14,2018-06-17,Time Warner,,former name
+TWX,0001105705,"WARNER MEDIA, LLC",2018-06-17,,Warner Media,,current name
+TXN,0000097476,TEXAS INSTRUMENTS INC,,,Texas Instruments,,current name
+TXT,0000217346,TEXTRON INC,,,Textron,,current name
+TYL,0000860731,TYLER CORP /NEW/,1996-08-14,1999-03-31,Tyler,,former name
+TYL,0000860731,TYLER TECHNOLOGIES INC,1999-03-31,,Tyler Technologies,,current name
+UA,0001336917,"Under Armour, Inc.",,,Under Armour,,current name
+UAA,0001336917,"Under Armour, Inc.",,,Under Armour,,current name
+UAL,0000100517,UAL CORP /DE/,1994-08-08,2010-09-30,UAL,acronym,former name
+UAL,0000100517,"United Continental Holdings, Inc.",2010-07-22,2019-06-27,United Continental,,former name
+UAL,0000100517,"United Airlines Holdings, Inc.",2019-06-27,,United Airlines,,current name
+UA_2016,0001336917,"Under Armour, Inc.",,,Under Armour,,current name
+UBER,0001543151,"Uber Technologies, Inc",,,Uber Technologies,,current name
+UDR,0000074208,UNITED DOMINION REALTY TRUST INC,1994-05-26,2007-03-14,United Dominion Realty,,former name
+UDR,0000074208,"UDR, Inc.",2007-03-14,,UDR,acronym,current name
+UHS,0000352915,UNIVERSAL HEALTH SERVICES INC,,,Universal Health Services,,current name
+ULTA,0001403568,"Ulta Salon, Cosmetics & Fragrance, Inc.",2007-07-06,2016-12-01,Ulta Salon Cosmetics & Fragrance,,former name
+ULTA,0001403568,"Ulta Beauty, Inc.",2016-12-01,,Ulta Beauty,,current name
+UNH,0000731766,UNITED HEALTHCARE CORP,1995-04-04,2000-02-14,United Healthcare,,former name
+UNH,0000731766,UNITEDHEALTH GROUP INC,2000-02-14,,Unitedhealth,,current name
+UNM,0000005513,PROVIDENT LIFE & ACCIDENT INSURANCE CO OF AMERICA,1995-08-30,1996-01-09,Provident Life & Accident Insurance CO OF America,,former name
+UNM,0000005513,PROVIDENT COMPANIES INC /TN/,1996-05-09,1996-12-03,Provident Companies,,former name
+UNM,0000005513,PROVIDENT COMPANIES INC /DE/,1996-12-13,1999-07-01,Provident Companies,,former name
+UNM,0000005513,UNUMPROVIDENT CORP,1999-08-05,2007-04-10,Unumprovident,,former name
+UNM,0000005513,Unum Group,2007-04-10,,Unum,,current name
+UNP,0000100885,UNION PACIFIC CORP,,,Union Pacific,,current name
+UPS,0001090727,UNITED PARCEL SERVICE INC,,,United Parcel Service,,current name
+URBN,0000912615,URBAN OUTFITTERS INC,,,Urban Outfitters,,current name
+URI,0001067701,UNITED RENTALS INC /DE,1998-11-16,2019-07-01,United Rentals,,former name
+URI,0001067701,"UNITED RENTALS, INC.",2019-07-01,,United Rentals,,current name
+USB,0000036104,FIRST BANK SYSTEM INC,1994-08-15,1997-03-28,First Bank System,,former name
+USB,0000036104,US BANCORP \DE\,1997-03-28,,US Bancorp \DE\,,current name
+V,0001403161,Visa Inc.,2008-11-07,2026-12-04,Visa,common_word,former name
+V,0001403161,VISA INC.,2026-12-04,,Visa,common_word,current name
+VAR,0000203527,VARIAN ASSOCIATES INC /DE/,1994-10-19,1999-04-18,Varian Associates,,former name
+VAR,0000203527,VARIAN MEDICAL SYSTEMS INC,1999-04-18,,Varian Medical Systems,,current name
+VEEV,0001393052,VERTICALS ONDEMAND INC,2007-03-07,2007-03-07,Verticals Ondemand,,former name
+VEEV,0001393052,VEEVA SYSTEMS INC,2007-03-07,,Veeva Systems,,current name
+VFC,0000103379,V F CORP /PA/,1994-04-29,2001-01-10,V F,,former name
+VFC,0000103379,V F CORP,2002-02-15,,V F,,current name
+VIAB,0001339947,New Viacom Corp.,2005-10-04,2006-01-05,New Viacom,,former name
+VIAB,0001339947,Viacom Inc.,2006-01-05,,Viacom,,current name
+VICI,0001705696,VICI PROPERTIES INC.,,,Vici Properties,,current name
+VLO,0001035002,VALERO REFINING & MARKETING CO,1997-05-13,1997-07-21,Valero Refining & Marketing,,former name
+VLO,0001035002,VALERO ENERGY CORP/TX,1997-07-21,,Valero Energy,,current name
+VLTO,0001967680,Veralto Corp,,,Veralto,,current name
+VMC,0001396009,"Virginia Holdco, Inc.",2007-04-12,2007-11-16,Virginia Holdco,,former name
+VMC,0001396009,Vulcan Materials CO,2007-11-16,,Vulcan Materials,,current name
+VMRK,0000906107,EQUITY RESIDENTIAL PROPERTIES TRUST,1994-02-10,2002-10-30,Equity Residential Properties,,former name
+VMRK,0000906107,EQUITY RESIDENTIAL,2002-11-13,2026-08-12,Equity Residential,,former name
+VMRK,0000906107,VIVMARK RESIDENTIAL,2026-08-12,,Vivmark Residential,,current name
+VNO,0000899689,VORNADO REALTY TRUST,,,Vornado Realty,,current name
+VNT,0001786842,TTF Holdings Corp.,2019-09-06,2019-11-15,TTF,acronym,former name
+VNT,0001786842,Vontier Corp,2019-11-15,,Vontier,,current name
+VRSK,0001442145,"Verisk Analytics, Inc.",,,Verisk Analytics,,current name
+VRSN,0001014473,VERISIGN INC/CA,,,Verisign,,current name
+VRT,0001674101,GS Acquisition Holdings Corp,2018-04-23,2020-02-06,GS Acquisition,,former name
+VRT,0001674101,Vertiv Holdings Co,2020-02-06,,Vertiv,,current name
+VRTX,0000875320,VERTEX PHARMACEUTICALS INC / MA,,,Vertex Pharmaceuticals INC / MA,,current name
+VST,0001692819,Vistra Energy Corp,2016-05-03,2018-01-28,Vistra Energy,,former name
+VST,0001692819,Vistra Energy Corp.,2017-12-26,2020-06-28,Vistra Energy,,former name
+VST,0001692819,Vistra Corp.,2020-06-28,,Vistra,,current name
+VTR,0000740260,VENCOR INC,1994-12-08,1998-02-10,Vencor,,former name
+VTR,0000740260,VENTAS INC,1998-11-19,2019-06-25,Ventas,,former name
+VTR,0000740260,"Ventas, Inc.",2019-06-25,,Ventas,,current name
+VTRS,0001792044,Upjohn Inc,2019-10-25,2020-11-10,Upjohn,,former name
+VTRS,0001792044,Viatris Inc,2020-11-10,,Viatris,,current name
+VYLR,0002128626,Seed External Spinco Inc.,2026-04-17,2026-04-17,Seed External Spinco,,former name
+VYLR,0002128626,Vylor Inc.,2026-04-17,,Vylor,,current name
+VZ,0000732712,BELL ATLANTIC CORP,1994-06-30,2000-09-13,Bell Atlantic,,former name
+VZ,0000732712,VERIZON COMMUNICATIONS INC,2000-09-13,,Verizon Communications,,current name
+WAB,0000943452,WESTINGHOUSE AIR BRAKE CO /DE/,1996-08-07,1999-11-19,Westinghouse AIR Brake,,former name
+WAB,0000943452,WABTEC CORP,2000-01-14,2000-01-14,Wabtec,,former name
+WAB,0000943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,2000-01-14,,Westinghouse AIR Brake Technologies,,current name
+WAT,0001000697,WATERS CORP /DE/,,,Waters,common_word,current name
+WBA,0001618921,"Walgreens Boots Alliance, Inc.",,,Walgreens Boots Alliance,,current name
+WBD,0001437107,"Discovery Communications, Inc.",2008-06-10,2018-03-04,Discovery Communications,,former name
+WBD,0001437107,"Discovery, Inc.",2018-03-05,2022-04-07,Discovery,common_word,former name
+WBD,0001437107,"Warner Bros. Discovery, Inc.",2022-04-07,,Warner Bros. Discovery,,current name
+WCG,0001279363,WELLCARE GROUP INC,2004-02-12,2004-07-07,Wellcare,,former name
+WCG,0001279363,"WELLCARE HEALTH PLANS, INC.",2004-07-07,,Wellcare Health Plans,,current name
+WDAY,0001327811,North Tahoe Power Tools Inc,2005-05-17,2006-12-18,North Tahoe Power Tools,,former name
+WDAY,0001327811,Workday Inc,2007-01-10,2007-09-05,Workday,,former name
+WDAY,0001327811,"Workday, Inc.",2007-09-05,,Workday,,current name
+WDC,0000106040,WESTERN DIGITAL CORP,,,Western Digital,,current name
+WEC,0000783325,WISCONSIN ENERGY CORP,1995-02-27,2015-06-28,Wisconsin Energy,,former name
+WEC,0000783325,"WEC ENERGY GROUP, INC.",2015-06-28,,WEC Energy,,current name
+WELL,0000766704,HEALTH CARE REIT INC /DE/,1994-04-29,2015-09-25,Health Care Reit,,former name
+WELL,0000766704,WELLTOWER INC.,2015-09-25,,Welltower,,current name
+WFC,0000072971,NORWEST CORP,1994-09-12,1998-10-21,Norwest,,former name
+WFC,0000072971,WELLS FARGO & CO/MN,1998-11-30,2012-04-10,Wells Fargo,,former name
+WFC,0000072971,WELLS FARGO & COMPANY/MN,2012-04-10,,Wells Fargo,,current name
+WFM,0000865436,WHOLE FOODS MARKET INC,,,Whole Foods Market,,current name
+WHR,0000106640,WHIRLPOOL CORP /DE/,,,Whirlpool,,current name
+WLTW,0001140536,WILLIS GROUP HOLDINGS LTD,2001-07-31,2010-01-04,Willis,,former name
+WLTW,0001140536,WILLIS GROUP HOLDINGS PLC,2010-01-19,2016-01-05,Willis,,former name
+WLTW,0001140536,WILLIS TOWERS WATSON PLC,2016-01-05,,Willis Towers Watson,,current name
+WM,0000823768,USA WASTE SERVICES INC,1994-08-05,1998-07-10,USA Waste Services,,former name
+WM,0000823768,WASTE MANAGEMENT INC,1998-07-10,,Waste Management,,current name
+WMB,0000107263,WILLIAMS COMPANIES INC,1994-12-16,2019-06-14,Williams Companies,,former name
+WMB,0000107263,"WILLIAMS COMPANIES, INC.",2019-06-14,,Williams Companies,,current name
+WMT,0000104169,WAL MART STORES INC,1994-02-14,2018-01-30,WAL Mart Stores,,former name
+WMT,0000104169,Walmart Inc.,2018-01-31,2026-12-18,Walmart,,former name
+WMT,0000104169,Walmart Inc.,2026-12-18,,Walmart,,current name
+WRB,0000011544,BERKLEY W R CORP,,,Berkley W R,,current name
+WSM,0000719955,WILLIAMS SONOMA INC,,,Williams Sonoma,,current name
+WST,0000105770,WEST CO INC,1994-04-05,1999-02-11,West,common_word,former name
+WST,0000105770,WEST PHARMACEUTICAL SERVICES INC,1999-02-11,,West Pharmaceutical Services,,current name
+WTW,0001140536,WILLIS GROUP HOLDINGS LTD,2001-07-31,2010-01-04,Willis,,former name
+WTW,0001140536,WILLIS GROUP HOLDINGS PLC,2010-01-19,2016-01-05,Willis,,former name
+WTW,0001140536,WILLIS TOWERS WATSON PLC,2016-01-05,,Willis Towers Watson,,current name
+WU,0001365135,Western Union CO,,,Western Union,,current name
+WY,0000106535,WEYERHAEUSER CO,,,Weyerhaeuser,,current name
+WYN,0001361658,WYNDHAM WORLDWIDE CORP,2006-05-11,2018-05-23,Wyndham Worldwide,,former name
+WYN,0001361658,"Wyndham Destinations, Inc.",2018-05-31,2021-02-16,Wyndham Destinations,,former name
+WYN,0001361658,Travel & Leisure Co.,2021-02-17,2026-12-18,Travel & Leisure,,former name
+WYN,0001361658,Travel & Leisure Co.,2026-12-18,,Travel & Leisure,,current name
+WYNN,0001174922,WYNN RESORTS LTD,,,Wynn Resorts,,current name
+XEC,0001168054,HELMERICH & PAYNE EXPLORATION & PRODUCTION CO,2002-02-25,2002-04-23,Helmerich & Payne Exploration & Production,,former name
+XEC,0001168054,CIMAREX ENERGY CO,2002-04-23,,Cimarex Energy,,current name
+XEL,0000072903,NORTHERN STATES POWER CO /MN/,1994-01-24,2000-02-13,Northern States Power,,former name
+XEL,0000072903,XCEL ENERGY INC,2000-02-13,,Xcel Energy,,current name
+XL,0000875159,EXEL LTD,1996-02-12,1999-02-18,Exel,,former name
+XL,0000875159,XL CAPITAL LTD,1999-05-20,2010-06-30,XL Capital,,former name
+XL,0000875159,XL GROUP PLC,2010-06-30,2016-07-12,XL,acronym,former name
+XL,0000875159,XL GROUP LTD,2016-07-12,,XL,acronym,current name
+XLNX,0000743988,"XILINX, INCORPORATED",1994-12-08,1994-12-08,Xilinx,,former name
+XLNX,0000743988,XILINX INC,1994-12-08,,Xilinx,,current name
+XL_2016,0000875159,EXEL LTD,1996-02-12,1999-02-18,Exel,,former name
+XL_2016,0000875159,XL CAPITAL LTD,1999-05-20,2010-06-30,XL Capital,,former name
+XL_2016,0000875159,XL GROUP PLC,2010-06-30,2016-07-12,XL,acronym,former name
+XL_2016,0000875159,XL GROUP LTD,2016-07-12,,XL,acronym,current name
+XOM,0002115436,ExxonMobil Holdings Corp,,,ExxonMobil,,current name
+XOM,0000034088,EXXON CORP,1994-05-11,1999-11-30,Exxon,,former name
+XOM,0000034088,EXXON MOBIL CORP,1999-11-30,,Exxon Mobil,,current name
+XRAY,0000818479,DENTSPLY INTERNATIONAL INC /DE/,1995-02-13,2016-02-29,Dentsply International,,former name
+XRAY,0000818479,DENTSPLY SIRONA Inc.,2016-02-29,,Dentsply Sirona,,current name
+XRX,0000108772,XEROX CORP,,,Xerox,,current name
+XRX,0001770450,Xerox Holdings Corp,,,Xerox,,current name
+XYL,0001524472,"ITT WCO, Inc.",2011-07-10,2011-07-10,ITT WCO,,former name
+XYL,0001524472,Xylem Inc.,2011-07-10,,Xylem,,current name
+XYZ,0001512673,"Square, Inc.",2011-03-02,2021-12-08,Square,common_word,former name
+XYZ,0001512673,"Block, Inc.",2021-12-08,,Block,common_word,current name
+YHOO,0001011006,YAHOO INC,1996-08-14,2017-06-15,Yahoo,,former name
+YHOO,0001011006,ALTABA INC.,2017-06-15,,Altaba,,current name
+YUM,0001041061,TRICON GLOBAL RESTAURANTS INC,1997-08-20,2002-05-03,Tricon Global Restaurants,,former name
+YUM,0001041061,YUM BRANDS INC,2002-05-03,,YUM Brands,,current name
+ZBH,0001136869,ZIMMER HOLDINGS INC,2001-03-26,2015-06-08,Zimmer,,former name
+ZBH,0001136869,"ZIMMER BIOMET HOLDINGS, INC.",2015-06-08,,Zimmer Biomet,,current name
+ZBRA,0000877212,ZEBRA TECHNOLOGIES CORP/DE,1995-09-08,2009-05-05,Zebra Technologies,,former name
+ZBRA,0000877212,ZEBRA TECHNOLOGIES Corp,2009-11-04,2026-12-01,Zebra Technologies,,former name
+ZBRA,0000877212,ZEBRA TECHNOLOGIES CORP,2026-12-01,,Zebra Technologies,,current name
+ZION,0000109380,ZIONS BANCORPORATION /UT/,1994-03-29,2018-09-17,Zions Bancorporation,,former name
+ZION,0000109380,"ZIONS BANCORPORATION, NATIONAL ASSOCIATION /UT/",2018-09-17,,Zions Bancorporation National Association,,current name
+ZTS,0001555280,Zoetis Inc.,,,Zoetis,,current name

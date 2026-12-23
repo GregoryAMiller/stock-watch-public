@@ -1,0 +1,182 @@
+company,ticker,date,kind,source,confirmed,note
+WLTW,WLTW,2016-01-05,split_or_spin,Alpaca reverse_split 57541139-9559-41cc-ac30-6e5e1618627b,no,"Alpaca: WLTW; reverse split record, blank CUSIPs, fractional ratio; from memory, unverified: Towers Watson merger; the 2.01 8-K is Willis's acquisition of Towers Watson completing, not a spin-off"
+HRL,HRL,2016-02-10,split_or_spin,Alpaca forward_split f4883d06-ee5e-4376-bdda-23f6f34100e2,no,"Alpaca: HRL; forward split record, whole ratio"
+HOT,HOT,2016-05-12,spin_off,SEC 8-K item 2.01 0001104659-16-121436,yes,"distribution on 2016-05-11 read from the 8-K text; date: the first trading day after the distribution day, the filing stating none (sp500_201_reads.csv)"
+SW,WRK,2016-05-16,split_or_spin,Alpaca reverse_split 78f521c7-d5ad-42fe-a534-5c5ac1497d33; SEC 8-K item 2.01 0001571049-16-015408,yes,"Alpaca: WRK; reverse split record, blank CUSIPs, fractional ratio; from memory, unverified: Ingevity (WestRock); 8-K item 2.01 filed 2016-05-19"
+LNT,LNT,2016-05-20,split_or_spin,Alpaca forward_split 6394d53b-b9bc-443f-be33-3e3f0c535088,no,"Alpaca: LNT; forward split record, whole ratio"
+DHR,DHR,2016-07-05,split_or_spin,Alpaca forward_split 75161f73-6156-4142-80e7-b27dbc1cfbc8; SEC 8-K item 2.01 0001193125-16-643649,yes,"Alpaca: DHR; forward split record, fractional ratio; from memory, unverified: Fortive; 8-K item 2.01 filed 2016-07-07"
+BF.B,BF.B,2016-08-19,split_or_spin,Alpaca forward_split d0357e08-0233-4c7a-92ca-41a11d27e5af,no,"Alpaca: BF.B; forward split record, whole ratio"
+CHD,CHD,2016-09-02,split_or_spin,Alpaca forward_split 91d42a6f-ddc9-40e0-8a59-0a3048acae03,no,"Alpaca: CHD; forward split record, whole ratio"
+JCI,JCI,2016-09-06,split_or_spin,Alpaca reverse_split 72ae5eb0-9663-42fe-bd68-50644e3c2a10,no,"Alpaca: JCI; reverse split record, blank CUSIPs, fractional ratio; from memory, unverified: Adient; the 2.01 8-K is the Johnson Controls-Tyco merger completing, not the Adient spin-off (8-K 2016-10-31, no row yet)"
+APD,APD,2016-10-03,split_or_spin,Alpaca forward_split 649427cf-90cc-49ef-856f-38f3c0c01a67; SEC 8-K item 2.01 0001193125-16-731580,yes,"Alpaca: APD; forward split record, fractional ratio; from memory, unverified: Versum Materials; 8-K item 2.01 filed 2016-10-05"
+HON,HON,2016-10-03,split_or_spin,Alpaca forward_split 1599ef15-4471-4837-9a01-fd4fdda831a9,no,"Alpaca: HON; forward split record, fractional ratio; from memory, unverified: AdvanSix"
+AA_2016,AA,2016-10-06,split_or_spin,Alpaca reverse_split 62b524c2-373a-4ba3-b7b0-55bb4b437d87,no,"Alpaca: AA; reverse split record, blank CUSIPs, whole ratio"
+AOS,AOS,2016-10-06,split_or_spin,Alpaca forward_split d559850f-37ff-47e5-97df-4db7a9c58186,no,"Alpaca: AOS; forward split record, whole ratio"
+JCI,JCI,2016-10-31,spin_off,SEC 8-K item 2.01 0001104659-16-153134,yes,"distribution on 2016-10-31 read from the 8-K text; date: the distribution day, the distribution taking effect at 12:01 a.m. before the open (sp500_201_reads.csv)"
+DOC,HCP,2016-11-01,split_or_spin,Alpaca forward_split 3fa6fc16-b76e-4158-83d9-e534db36334b; SEC 8-K item 2.01 0001104659-16-153366 0001104659-16-154708,yes,"Alpaca: HCP; forward split record, fractional ratio; from memory, unverified: Quality Care Properties (HCP); 8-K item 2.01 filed 2016-10-31, 2016-11-03"
+YUM,YUM,2016-11-01,spin_off,SEC 8-K item 2.01 0001041061-16-000097,yes,distribution on 2016-10-31 read from the 8-K text; date: the filing states it (sp500_201_reads.csv)
+ARNC_2020,ARNC,2016-11-01,spin_off,SEC 8-K item 2.01 0001193125-16-760363 0001193125-16-760946,yes,"distribution on 2016-11-01 read from the 8-K text; date: the distribution day, the distribution taking effect at 12:01 a.m. before the open (sp500_201_reads.csv)"
+ICE,ICE,2016-11-04,split_or_spin,Alpaca forward_split 692bbfa5-056a-42ab-9e23-91f87f64fd8d,no,"Alpaca: ICE; forward split record, whole ratio"
+CAG,CAG,2016-11-10,split_or_spin,Alpaca forward_split cbfcf359-8e12-4196-9fcb-5917ade6656f; SEC 8-K item 2.01 0001193125-16-769038,yes,"Alpaca: CAG; forward split record, fractional ratio; from memory, unverified: Lamb Weston; 8-K item 2.01 filed 2016-11-15"
+MNST,MNST,2016-11-10,split_or_spin,Alpaca forward_split d0ab6e7f-8619-4f06-9297-1b825f30f045,no,"Alpaca: MNST; forward split record, whole ratio"
+XRX,XRX,2017-01-03,split_or_spin,Alpaca forward_split b47994a0-28c2-4b39-9bdd-51c374548a00; SEC 8-K item 2.01 0001193125-17-000337,yes,"Alpaca: XRX; forward split record, fractional ratio; from memory, unverified: Conduent; 8-K item 2.01 filed 2017-01-03"
+VAR,VAR,2017-01-30,spin_off,Alpaca spin_off 6c88b0a3-29ca-46c1-b4af-c24a0dc6d37a,yes,Alpaca: VAR spun off VREX
+CTXS,CTXS,2017-02-01,spin_off,SEC 8-K item 2.01 0001193125-17-031807,yes,"distribution on 2017-01-31 read from the 8-K text; date: the first trading day after the distribution day, the filing stating none (sp500_201_reads.csv)"
+BIIB,BIIB,2017-02-02,spin_off,SEC 8-K item 2.01 0000875045-17-000007,yes,distribution on 2017-02-01 read from the 8-K text; date: the filing states it (sp500_201_reads.csv)
+CMCSA,CMCSA,2017-02-21,split_or_spin,Alpaca forward_split 1511f94d-900d-4002-92a4-d8e7a4ffaf5a,no,"Alpaca: CMCSA; forward split record, whole ratio"
+HPE,HPE,2017-04-03,split_or_spin,Alpaca forward_split e77c32ea-0695-48a6-8b95-7190bf7804cc; SEC 8-K item 2.01 0001628280-17-003399,yes,"Alpaca: HPE; forward split record, fractional ratio; from memory, unverified: DXC Technology (Everett); 8-K item 2.01 filed 2017-04-06"
+CPRT,CPRT,2017-04-11,split_or_spin,Alpaca forward_split 73c8ca27-ff4b-431b-a2bf-f7834e33db23,no,"Alpaca: CPRT; forward split record, whole ratio"
+BALL,BLL,2017-05-17,split_or_spin,Alpaca forward_split 51789b59-13fd-4604-bf41-6e6a5f4683ad,no,"Alpaca: BLL; forward split record, whole ratio"
+TGNA,TGNA,2017-06-01,split_or_spin,Alpaca reverse_split 9df6f288-9d48-4fcf-8374-d22c8c37f7ea; SEC 8-K item 2.01 0001193125-17-196074,yes,"Alpaca: TGNA; reverse split record, blank CUSIPs, fractional ratio; from memory, unverified: Cars.com; 8-K item 2.01 filed 2017-06-06"
+XRX,XRX,2017-06-15,split_or_spin,Alpaca reverse_split 43c05feb-b166-4948-8b01-3302c4d7af6c,no,"Alpaca: XRX; reverse split record, blank CUSIPs, whole ratio"
+FTR,FTR,2017-07-10,split_or_spin,Alpaca reverse_split 777606e8-fbf8-467f-ab22-0290e9277f5f,no,"Alpaca: FTR; reverse split record, blank CUSIPs, whole ratio"
+VNO,VNO,2017-07-18,split_or_spin,Alpaca forward_split 62930b67-0de0-495b-97d7-a0b3db291ab0; SEC 8-K item 2.01 0001104659-17-046314,yes,"Alpaca: VNO; forward split record, fractional ratio; from memory, unverified: JBG Smith; 8-K item 2.01 filed 2017-07-21"
+MET,MET,2017-08-07,split_or_spin,Alpaca forward_split 0e48eb8f-1bfa-4874-bf12-d449dff24612; SEC 8-K item 2.01 0001193125-17-252880,yes,"Alpaca: MET; forward split record, fractional ratio; from memory, unverified: Brighthouse Financial; 8-K item 2.01 filed 2017-08-09"
+HPE,HPE,2017-09-01,split_or_spin,Alpaca forward_split 7d7bace9-09d3-4699-93ac-70bc5b2a5d39; SEC 8-K item 2.01 0001567619-17-001826,yes,"Alpaca: HPE; forward split record, fractional ratio; from memory, unverified: Micro Focus (Seattle SpinCo); 8-K item 2.01 filed 2017-09-01"
+HSIC,HSIC,2017-09-15,split_or_spin,Alpaca forward_split 6e429f56-9b2d-4c42-9f3b-ecb158f32b41,no,"Alpaca: HSIC; forward split record, whole ratio"
+ISRG,ISRG,2017-10-06,split_or_spin,Alpaca forward_split fed95bbf-1ec8-44dd-8069-4cd1ad1b704d,no,"Alpaca: ISRG; forward split record, whole ratio"
+CNX,CNX,2017-11-29,split_or_spin,Alpaca reverse_split 9bf7abc0-ff2c-4a88-948b-44a30ab1c3c3; SEC 8-K item 2.01 0001193125-17-359483,yes,"Alpaca: CNX; reverse split record, blank CUSIPs, whole ratio; from memory, unverified: CONSOL Energy (coal); 8-K item 2.01 filed 2017-12-04"
+APTV,APTV,2017-12-05,split_or_spin,"Alpaca reverse_split e5998543-8036-4008-9c2a-e519b3229bfa, filed under DLPH; SEC 8-K item 2.01 0001193125-17-363912",yes,"Delphi Automotive spun off Delphi Technologies and became Aptiv; Alpaca files a split under DLPH, whose company key ends 2017-12-04; 8-K item 2.01 filed 2017-12-07"
+BF.B,BF.B,2018-03-01,split_or_spin,Alpaca forward_split 243db404-2bbd-432f-a645-2f5c1bbe794e,no,"Alpaca: BF.B; forward split record, fractional ratio; from memory, unverified: a 4-for-3 split (stock dividend)"
+AFL,AFL,2018-03-19,split_or_spin,Alpaca forward_split 839df22d-8d54-48a1-85a8-4ce3e5804969,no,"Alpaca: AFL; forward split record, whole ratio"
+FISV,FISV,2018-03-20,split_or_spin,Alpaca forward_split dae11272-26b3-4656-a6a0-61422277f9ab,no,"Alpaca: FISV; forward split record, whole ratio"
+BRO,BRO,2018-03-29,split_or_spin,Alpaca forward_split e133d517-fe97-495e-9a01-66b3452a7feb,no,"Alpaca: BRO; forward split record, whole ratio"
+PNR,PNR,2018-05-01,spin_off,SEC 8-K item 2.01 0000077360-18-000018,yes,distribution on 2018-04-30 read from the 8-K text; date: the filing states it (sp500_201_reads.csv)
+DOV,DOV,2018-05-09,split_or_spin,Alpaca forward_split 45fe505c-c439-4bb8-99a6-6a59ded4de16; SEC 8-K item 2.01 0001193125-18-161162,yes,"Alpaca: DOV; forward split record, fractional ratio; from memory, unverified: Apergy; 8-K item 2.01 filed 2018-05-11"
+DXC,DXC,2018-06-01,split_or_spin,Alpaca forward_split 8a8574af-1ed5-4463-80fc-966688ac46ba; SEC 8-K item 2.01 0001688568-18-000054,yes,"Alpaca: DXC; forward split record, fractional ratio; from memory, unverified: Perspecta; 8-K item 2.01 filed 2018-06-06"
+WYN,WYN,2018-06-01,spin_off,"the lead's and the Opus session's memory, unverified; SEC 8-K item 2.01 0001104659-18-037246 0001104659-18-037818",yes,"Wyndham Worldwide spun off Wyndham Hotels & Resorts; in none of Alpaca's records; 8-K item 2.01 filed 2018-05-31, 2018-06-04"
+ACGL,ACGL,2018-06-21,split_or_spin,Alpaca forward_split 07b4a242-768c-4e52-be87-38674ef3c0b4,no,"Alpaca: ACGL; forward split record, whole ratio"
+HON,HON,2018-10-01,split_or_spin,Alpaca forward_split 4683c183-ff35-4290-8380-4251d5929280,no,"Alpaca: HON; forward split record, fractional ratio; from memory, unverified: Garrett Motion"
+HON,HON,2018-10-29,split_or_spin,Alpaca forward_split fdc216f5-9985-422d-814b-5145ea729ac4,no,"Alpaca: HON; forward split record, fractional ratio; from memory, unverified: Resideo"
+TJX,TJX,2018-11-07,split_or_spin,Alpaca forward_split 46efba13-8786-4892-bc5e-561d31042ce9,no,"Alpaca: TJX; forward split record, whole ratio"
+EQT,EQT,2018-11-13,split_or_spin,Alpaca reverse_split e45388d6-863d-4ab3-93b3-3d40fc813f23; SEC 8-K item 2.01 0001047469-18-007182,yes,"Alpaca: EQT; reverse split record, blank CUSIPs, fractional ratio; from memory, unverified: Equitrans Midstream; 8-K item 2.01 filed 2018-11-13"
+ROL,ROL,2018-12-11,split_or_spin,Alpaca forward_split cb9969a1-108b-4f44-88e7-36645ad2b3b1,no,"Alpaca: ROL; forward split record, fractional ratio; from memory, unverified: a 3-for-2 split"
+CNC,CNC,2019-02-07,split_or_spin,Alpaca forward_split 2cf3a087-a553-4095-a980-02538af1e0a0,no,"Alpaca: CNC; forward split record, whole ratio"
+HSIC,HSIC,2019-02-08,split_or_spin,Alpaca forward_split 77122dcc-cb4b-4d39-94d3-785aba41fe82; SEC 8-K item 2.01 0001193125-19-032454 0001193125-19-042581,yes,"Alpaca: HSIC; forward split record, fractional ratio; from memory, unverified: Covetrus; 8-K item 2.01 filed 2019-02-08, 2019-02-15"
+AIV,AIV,2019-02-21,split_or_spin,Alpaca reverse_split 1d9ff083-8088-4ef7-a97a-30fb49c0e9a2,no,"Alpaca: AIV; reverse split record, blank CUSIPs, fractional ratio; from memory, unverified: a special dividend partly in stock"
+GE,GE,2019-02-25,spin_off,Alpaca spin_off 15a5c363-f85e-467f-81be-1f818982e45e,yes,Alpaca: GE spun off WAB
+FMC,FMC,2019-03-04,split_or_spin,Alpaca forward_split 47913621-6fa5-41f6-9c9e-e7a8d524781d; SEC 8-K item 2.01 0000037785-19-000045,yes,"Alpaca: FMC; forward split record, fractional ratio; from memory, unverified: Livent; 8-K item 2.01 filed 2019-03-07"
+DD,DWDP,2019-04-02,split_or_spin,Alpaca forward_split 646911b1-d521-4e71-8729-04dfde18632b; SEC 8-K item 2.01 0001193125-19-095042,yes,"Alpaca: DWDP; forward split record, fractional ratio; from memory, unverified: Dow Inc; 8-K item 2.01 filed 2019-04-02"
+WRB,WRB,2019-04-03,split_or_spin,Alpaca forward_split 6914a21d-103b-4a9a-a0f0-19e06ed6ec1a,no,"Alpaca: WRB; forward split record, fractional ratio"
+ESV,ESV,2019-04-11,split_or_spin,Alpaca reverse_split 5b8affac-bb94-4dc9-9c54-49b27d653cbb,no,"Alpaca: ESV; reverse split record, blank CUSIPs, whole ratio; the 2.01 8-K is Ensco's acquisition of Rowan completing, not a spin-off"
+FAST,FAST,2019-05-23,split_or_spin,Alpaca forward_split 37c5a1ed-ab37-4dde-8864-376479131fdd,no,"Alpaca: FAST; forward split record, whole ratio"
+VFC,VFC,2019-05-23,split_or_spin,Alpaca forward_split a660b171-cb35-4d6e-b73d-91db229728ad; SEC 8-K item 2.01 0001193125-19-155382 0001193125-19-159645,yes,"Alpaca: VFC; forward split record, fractional ratio; from memory, unverified: Kontoor Brands; 8-K item 2.01 filed 2019-05-23, 2019-05-29"
+DD,DD,2019-06-03,split_or_spin,Alpaca reverse_split b4fcc1fc-5210-458d-9e9e-c08b52cd9b7b; SEC 8-K item 2.01 0001193125-19-163322,yes,"Alpaca: DD; reverse split record, blank CUSIPs, fractional ratio; from memory, unverified: Corteva (DowDuPont), with a 1-for-3 reverse split; 8-K item 2.01 filed 2019-06-03"
+TT,IR,2020-03-02,split_or_spin,Alpaca reverse_split 843a4a07-11ae-4d9f-915d-2d08b817573d; Alpaca forward_split 6815b560-3059-4c19-a269-fd131bd6d460; SEC 8-K item 2.01 0001466258-20-000089,yes,"Alpaca: IR; reverse split record, blank CUSIPs, fractional ratio; Alpaca: TT; forward split record, fractional ratio; from memory, unverified: Ingersoll Rand industrial (to Gardner Denver); 8-K item 2.01 filed 2020-03-05"
+ODFL,ODFL,2020-03-25,split_or_spin,Alpaca forward_split d06faa62-d5ba-4614-b66b-908f38d0e991,no,"Alpaca: ODFL; forward split record, fractional ratio; from memory, unverified: a 3-for-2 split"
+HWM,HWM,2020-04-01,spin_off,SEC 8-K item 2.01 0001104659-20-043824 0001104659-20-044246,yes,"distribution on 2020-04-01 read from the 8-K text; date: the distribution day, the distribution taking effect at 12:01 a.m. before the open (sp500_201_reads.csv)"
+RTX,RTX,2020-04-03,split_or_spin,Alpaca reverse_split 6b79df0e-7762-4253-b1c8-14b4a6a9dccc; SEC 8-K item 2.01 0001140361-20-008397,yes,"Alpaca: UTX; reverse split record, blank CUSIPs, whole ratio; from memory, unverified: Carrier and Otis; 8-K item 2.01 filed 2020-04-08"
+EW,EW,2020-06-01,split_or_spin,Alpaca forward_split 7be8f8e6-96f4-4917-a794-54758e2889ac,no,"Alpaca: EW; forward split record, whole ratio"
+AAPL,AAPL,2020-08-31,split_or_spin,Alpaca forward_split d209b6c2-9231-474c-a80e-1a79dacadbb2,no,"Alpaca: AAPL; forward split record, whole ratio"
+TSLA,TSLA,2020-08-31,split_or_spin,Alpaca forward_split 1dbc7685-9517-4a77-a236-8527d49cefdc,no,"Alpaca: TSLA; forward split record, whole ratio"
+FTV,FTV,2020-10-09,split_or_spin,Alpaca forward_split da2bec50-0c9e-45d7-81f4-6b93feff0a1a; SEC 8-K item 2.01 0001193125-20-268470,yes,"Alpaca: FTV; forward split record, fractional ratio; from memory, unverified: Vontier; 8-K item 2.01 filed 2020-10-13"
+NEE,NEE,2020-10-27,split_or_spin,Alpaca forward_split 51020b76-5a77-4848-9457-a3631f4f91ea,no,"Alpaca: NEE; forward split record, whole ratio"
+PFE,PFE,2020-11-17,spin_off,Alpaca spin_off c3cc5b01-b7ac-41a4-b130-9f09f3e46ec9,yes,Alpaca: PFE spun off VTRS
+MKC,MKC,2020-12-01,split_or_spin,Alpaca forward_split 21f83a61-17e3-40c8-90d8-8616f3a91d57,no,"Alpaca: MKC; forward split record, whole ratio"
+ROL,ROL,2020-12-11,split_or_spin,Alpaca forward_split 5563add3-05a1-4d55-837d-9b05b5c3af02,no,"Alpaca: ROL; forward split record, fractional ratio; from memory, unverified: a 3-for-2 split"
+AIV,AIV,2020-12-15,spin_off,Alpaca spin_off ed321784-4ec1-4b16-8c94-4d4c114981b2,yes,Alpaca: AIV spun off AIRC.WI
+AIV,AIV,2020-12-15,split_or_spin,Alpaca forward_split 3915f4ad-7977-4e8a-a6e7-9fef37c8ffc8; SEC 8-K item 2.01 0001193125-20-317477,yes,"Alpaca: AIV; forward split record, fractional ratio; from memory, unverified: Apartment Income REIT; 8-K item 2.01 filed 2020-12-15"
+CHK,CHK,2021-02-10,new_series,"the lead's memory, unverified; 8-K item 1.03 to confirm",no,Chesapeake's new shares after its bankruptcy
+EXE,EXE,2021-02-10,new_series,"the lead's memory, unverified; 8-K item 1.03 to confirm",no,Chesapeake's new shares after its bankruptcy (EXE's series holds CHK's history)
+FTI,FTI,2021-02-16,spin_off,Alpaca spin_off 632aac30-1b59-44b0-8464-ba2f53eba767,yes,Alpaca: FTI spun off THNPF
+APH,APH,2021-03-05,split_or_spin,Alpaca forward_split 3fbc1b43-2750-426e-98d4-9afd2c70f386,no,"Alpaca: APH; forward split record, whole ratio"
+SHW,SHW,2021-04-01,split_or_spin,Alpaca forward_split 84ec3f13-afd6-4ba7-bffe-d2a1870f1e5b,no,"Alpaca: SHW; forward split record, whole ratio"
+ESV,ESV,2021-05-03,new_series,"the lead's memory, unverified; 8-K item 1.03 to confirm",no,Valaris's new shares after its bankruptcy (ESV's series)
+MRK,MRK,2021-06-03,spin_off,"the lead's and the Opus session's memory, unverified; SEC 8-K item 2.01 0001193125-21-180657",yes,Merck spun off Organon; in none of Alpaca's records; 8-K item 2.01 filed 2021-06-03
+TTD,TTD,2021-06-17,split_or_spin,Alpaca forward_split 8eae22d8-bf5a-452b-9cfc-ca2997552bfb,no,"Alpaca: TTD; forward split record, whole ratio"
+CSGP,CSGP,2021-06-28,split_or_spin,Alpaca forward_split 3f868604-5b6d-40c6-91b9-a582aaee1dfc,no,"Alpaca: CSGP; forward split record, whole ratio"
+CSX,CSX,2021-06-29,split_or_spin,Alpaca forward_split e5df97ec-c839-4940-a9c4-f383cf007c3b,no,"Alpaca: CSX; forward split record, whole ratio"
+DTE,DTE,2021-07-01,spin_off,Alpaca spin_off 0c3daf0a-7a78-4fc4-8e6d-1fc50f5654ce,yes,Alpaca: DTE spun off DTM
+NVDA,NVDA,2021-07-20,split_or_spin,Alpaca forward_split b93f81c1-62e4-4584-aafe-40008e527d12,no,"Alpaca: NVDA; forward split record, whole ratio"
+BBWI,BBWI,2021-08-03,spin_off,SEC 8-K item 2.01 0001140361-21-026658,yes,"distribution on 2021-08-02 read from the 8-K text; date: the first trading day after the distribution day, the filing stating none (sp500_201_reads.csv)"
+RJF,RJF,2021-09-22,split_or_spin,Alpaca forward_split 5abfef1c-9738-4a44-bb15-80f2ea88a07d,no,"Alpaca: RJF; forward split record, fractional ratio; from memory, unverified: a 3-for-2 split"
+IP,IP,2021-10-01,spin_off,Alpaca spin_off 693c2693-8bad-4190-a62f-b899001f9f2d,yes,Alpaca: IP spun off SLVM
+ISRG,ISRG,2021-10-05,split_or_spin,Alpaca forward_split 943c9009-036c-4fde-87dd-fdf07b553938,no,"Alpaca: ISRG; forward split record, whole ratio"
+MCHP,MCHP,2021-10-13,split_or_spin,Alpaca forward_split 40efa1ed-b20d-48d4-b678-0b58f135de3e,no,"Alpaca: MCHP; forward split record, whole ratio"
+DELL,DELL,2021-11-02,split_or_spin,Alpaca forward_split 82be789e-bfbe-44c0-a1ac-d9704ffeffc0; SEC 8-K item 2.01 0001193125-21-315488 0001571996-21-000057,yes,"Alpaca: DELL; forward split record, fractional ratio; 8-K item 2.01 filed 2021-11-01, 2021-11-05"
+IBM,IBM,2021-11-04,spin_off,"the lead's and the Opus session's memory, unverified; SEC 8-K item 2.01 0001558370-21-014643",yes,IBM spun off Kyndryl; in none of Alpaca's records; 8-K item 2.01 filed 2021-11-04
+ADS,ADS,2021-11-08,spin_off,Alpaca spin_off 2a374f41-0275-4bc4-8508-39786f387751,yes,Alpaca: ADS spun off LYLT
+O,O,2021-11-15,spin_off,Alpaca spin_off dc1e5c81-e016-4c8e-b55e-a4b3d926011a,yes,Alpaca: O spun off ONL
+ANET,ANET,2021-11-18,split_or_spin,Alpaca forward_split cadf0601-4602-4a13-8789-5a36be5475da,no,"Alpaca: ANET; forward split record, whole ratio"
+EXC,EXC,2022-02-02,spin_off,Alpaca spin_off 89d71fd6-5938-4c7e-9e36-e8318905938e,yes,Alpaca: EXC spun off CEG
+ZBH,ZBH,2022-03-01,spin_off,Alpaca spin_off 15d7e4fc-0cfa-4204-ad65-b6b6fa196162,yes,Alpaca: ZBH spun off ZIMV
+WRB,WRB,2022-03-24,split_or_spin,Alpaca forward_split b1a867a1-b70f-4f1f-9002-7aade6519e87,no,"Alpaca: WRB; forward split record, fractional ratio; from memory, unverified: a 3-for-2 split"
+DO,DO,2022-03-30,new_series,"the lead's memory, unverified; 8-K item 1.03 to confirm",no,a new security under DO after Diamond Offshore's bankruptcy
+BDX,BDX,2022-04-01,spin_off,Alpaca spin_off d2dce794-8599-448b-ad0f-dabafe620ce2,yes,Alpaca: BDX spun off EMBC
+T,T,2022-04-11,spin_off,Alpaca spin_off 667c35c8-32ec-4975-86a8-f54072938f11,yes,Alpaca: T spun off WBD
+AMZN,AMZN,2022-06-06,split_or_spin,Alpaca forward_split 0995b688-d461-4d30-9e3e-54549a070c0e,no,"Alpaca: AMZN; forward split record, whole ratio"
+DXCM,DXCM,2022-06-13,split_or_spin,Alpaca forward_split 2bd6a6d4-144e-4395-b157-fb5954fc0855,no,"Alpaca: DXCM; forward split record, whole ratio"
+FTNT,FTNT,2022-06-23,split_or_spin,Alpaca forward_split 604e99d8-4f58-432e-af90-9bd3b3d6d757,no,"Alpaca: FTNT; forward split record, whole ratio"
+GOOG,GOOG,2022-07-18,split_or_spin,Alpaca forward_split 2bd887c4-9bfa-4ea6-8211-d8ff4ae00dc3,no,"Alpaca: GOOG; forward split record, whole ratio"
+GOOGL,GOOGL,2022-07-18,split_or_spin,Alpaca forward_split 9fde6185-2545-454f-a181-7a81d7c94c0d,no,"Alpaca: GOOGL; forward split record, whole ratio"
+GME,GME,2022-07-22,split_or_spin,Alpaca forward_split dafbf910-e782-4a29-8a6b-feacaf27561f,no,"Alpaca: GME; forward split record, whole ratio"
+TSLA,TSLA,2022-08-25,split_or_spin,Alpaca forward_split f8489167-4e4b-431d-a0be-6017ae1cf08a,no,"Alpaca: TSLA; forward split record, whole ratio"
+NDAQ,NDAQ,2022-08-29,split_or_spin,Alpaca forward_split b6fc101e-1be0-4a08-9fe5-a95b0352088f,no,"Alpaca: NDAQ; forward split record, whole ratio"
+PANW,PANW,2022-09-14,split_or_spin,Alpaca forward_split f81faa1f-dc51-4e1c-9aa3-9f547ce3642d,no,"Alpaca: PANW; forward split record, whole ratio"
+CPRT,CPRT,2022-11-04,split_or_spin,Alpaca forward_split 9c9f6368-ce77-4110-944b-1355ddf62c47,no,"Alpaca: CPRT; forward split record, whole ratio"
+TECH,TECH,2022-11-30,split_or_spin,Alpaca forward_split 1963f0e1-3e78-4cc2-8a0a-ec6c561ed018,no,"Alpaca: TECH; forward split record, whole ratio"
+FBHS,FBHS,2022-12-15,spin_off,SEC 8-K item 2.01 0001193125-22-306146,yes,distribution on 2022-12-14 read from the 8-K text; date: the filing states it (sp500_201_reads.csv)
+GE,GE,2023-01-04,spin_off,Alpaca spin_off 0b2e940e-e28d-4944-9e08-9e9761769d92,yes,Alpaca: GE spun off GEHC
+JEF,JEF,2023-01-17,spin_off,Alpaca spin_off 8c7df7bc-0805-4872-b5da-daddcc681fb3,yes,Alpaca: JEF spun off VTS
+PCAR,PCAR,2023-02-08,split_or_spin,Alpaca forward_split 45f2d444-26f9-4c68-ad69-b6f1fb8cd6a2,no,"Alpaca: PCAR; forward split record, fractional ratio; from memory, unverified: a 3-for-2 split"
+MNST,MNST,2023-03-28,split_or_spin,Alpaca forward_split 307c1c38-3219-4d80-a715-2e472163ccac,no,"Alpaca: MNST; forward split record, whole ratio"
+LH,LH,2023-07-03,spin_off,Alpaca spin_off 9716d879-d4d4-4a4d-9770-61ac51e07e5a,yes,Alpaca: LH spun off FTRE
+BWA,BWA,2023-07-05,spin_off,Alpaca spin_off 31a6f13d-f0e9-4e3e-b3a9-418f0c9f6d49,yes,Alpaca: BWA spun off PHIN
+SN,SN,2023-07-31,new_series,"the lead's memory, unverified; 8-K item 1.03 to confirm",no,"SharkNinja's listing under SN, a symbol Sanchez Energy used"
+CPRT,CPRT,2023-08-22,split_or_spin,Alpaca forward_split 98f8a7e2-f06d-4358-a0cd-9ed08fcec9ea,no,"Alpaca: CPRT; forward split record, whole ratio"
+SRE,SRE,2023-08-22,split_or_spin,Alpaca forward_split 189bd849-ab9f-4b4d-aaaa-a6d415fd976d,no,"Alpaca: SRE; forward split record, whole ratio"
+DHR,DHR,2023-10-02,spin_off,Alpaca spin_off 6c3b1ef0-d7bc-4993-81b3-f9c6d18543ce,yes,Alpaca: DHR spun off VLTO
+K,K,2023-10-02,spin_off,Alpaca spin_off 991848a6-eee7-43ab-80fc-6559343d02f1,yes,Alpaca: K spun off KLG
+FLEX,FLEX,2024-01-03,spin_off,Alpaca spin_off 36bf564d-3505-42f1-82e9-2428e9f70d16,yes,Alpaca: FLEX spun off NXT
+COO,COO,2024-02-20,split_or_spin,Alpaca forward_split e93ca149-273d-4c19-84d9-68632c18bfd6,no,"Alpaca: COO; forward split record, whole ratio"
+WMT,WMT,2024-02-26,split_or_spin,Alpaca forward_split ec7c676a-2821-4ffb-b09d-5b8e0c086401,no,"Alpaca: WMT; forward split record, whole ratio"
+TPL,TPL,2024-03-27,split_or_spin,Alpaca forward_split e0bc609b-5c1d-4c1f-a15f-795015963ec4,no,"Alpaca: TPL; forward split record, whole ratio"
+ODFL,ODFL,2024-03-28,split_or_spin,Alpaca forward_split 55d601f1-940f-4c45-b9ea-acc8709db260,no,"Alpaca: ODFL; forward split record, whole ratio"
+MMM,MMM,2024-04-01,spin_off,Alpaca spin_off f292f8b1-426d-4756-9d69-cedf8c6cb9c3,yes,Alpaca: MMM spun off SOLV
+GE,GE,2024-04-02,spin_off,Alpaca spin_off 27cadc74-26f2-43fe-b5ef-8cc7e5affc30,yes,Alpaca: GE spun off GEV
+NVDA,NVDA,2024-06-10,split_or_spin,Alpaca forward_split 50199fac-0af8-43ef-9846-eaf64c6d322d,no,"Alpaca: NVDA; forward split record, whole ratio"
+APH,APH,2024-06-12,split_or_spin,Alpaca forward_split da0693c2-bf42-412c-9d30-10a80260ae6c,no,"Alpaca: APH; forward split record, whole ratio"
+ILMN,ILMN,2024-06-25,spin_off,Alpaca spin_off e1b29698-aa63-44b8-9a20-301d95f87dbd,yes,Alpaca: ILMN spun off GRAL
+CMG,CMG,2024-06-26,split_or_spin,Alpaca forward_split 61d0f2ba-e010-44e6-a53f-63d8d14a3f5f,no,"Alpaca: CMG; forward split record, whole ratio"
+WSM,WSM,2024-07-09,split_or_spin,Alpaca forward_split 475fc5e4-3bc8-4133-9c28-e43a20209a3b,no,"Alpaca: WSM; forward split record, whole ratio"
+WRB,WRB,2024-07-11,split_or_spin,Alpaca forward_split 21ac2059-689e-47c1-9ad0-8de1cdbb16f9,no,"Alpaca: WRB; forward split record, fractional ratio; from memory, unverified: a 3-for-2 split"
+AVGO,AVGO,2024-07-15,split_or_spin,Alpaca forward_split ab22e5df-2b84-427e-84c7-c0e6e24c4696,no,"Alpaca: AVGO; forward split record, whole ratio"
+CTAS,CTAS,2024-09-12,split_or_spin,Alpaca forward_split 230d733b-18f6-44d7-abbe-fd3a16b1981a,no,"Alpaca: CTAS; forward split record, whole ratio"
+DECK,DECK,2024-09-17,split_or_spin,Alpaca forward_split c9d86b3e-a2f1-451f-a4f2-d88cac9f1a64,no,"Alpaca: DECK; forward split record, whole ratio"
+J,J,2024-09-30,spin_off,Alpaca spin_off 93ca4966-e179-4076-8c4f-98ec9dd746c6,yes,Alpaca: J spun off AMTM
+SMCI,SMCI,2024-10-01,split_or_spin,Alpaca forward_split 773afff8-255e-4d4b-921d-7b01d0dffe91,no,"Alpaca: SMCI; forward split record, whole ratio"
+LRCX,LRCX,2024-10-03,split_or_spin,Alpaca forward_split 3a7b7f20-0967-4e13-a53d-27f3f7eee61b,no,"Alpaca: LRCX; forward split record, whole ratio"
+INFO,INFO,2024-10-10,new_series,Alpaca stock_merger INFO into SPGI 2022-02-28; dated by the first later bar under INFO,no,IHS Markit merged into S&P Global; a later INFO is another security
+ANET,ANET,2024-12-04,split_or_spin,Alpaca forward_split 8141712a-50dc-4258-849c-94283f504d28,no,"Alpaca: ANET; forward split record, whole ratio"
+ETR,ETR,2024-12-13,split_or_spin,Alpaca forward_split 91a689e9-794b-4b0e-8fac-33b76d8bb119,no,"Alpaca: ETR; forward split record, whole ratio"
+PANW,PANW,2024-12-16,split_or_spin,Alpaca forward_split 35281869-4c47-43db-8ec2-7389c05a4038,no,"Alpaca: PANW; forward split record, whole ratio"
+TSCO,TSCO,2024-12-20,split_or_spin,Alpaca forward_split eba30bc8-abcb-46e0-b871-aacedcff9aad,no,"Alpaca: TSCO; forward split record, whole ratio"
+LEN,LEN,2025-01-21,spin_off,Alpaca spin_off 58374997-f6cd-4485-a6db-0c208087ead4,yes,Alpaca: LEN spun off MRP
+WDC,WDC,2025-02-24,spin_off,Alpaca spin_off 01a8a9fe-a136-4765-ba22-216e6b20d60d,yes,Alpaca: WDC spun off SNDK
+J,J,2025-05-16,spin_off,Alpaca spin_off 424cdfba-c1e4-4030-ac17-05dac54f5894,yes,Alpaca: J spun off AMTM
+FAST,FAST,2025-05-22,split_or_spin,Alpaca forward_split bf05f637-8adf-462f-bc1e-b1bffbcdb973,no,"Alpaca: FAST; forward split record, whole ratio"
+ORLY,ORLY,2025-06-10,split_or_spin,Alpaca forward_split 8b7809df-405c-4805-909b-ab8938206b15,no,"Alpaca: ORLY; forward split record, whole ratio"
+IBKR,IBKR,2025-06-18,split_or_spin,Alpaca forward_split 27de75cb-4a2c-4082-b74f-44511f6167ae,no,"Alpaca: IBKR; forward split record, whole ratio"
+FTV,FTV,2025-06-30,spin_off,Alpaca spin_off 494693d0-43c7-449d-87ce-cc49e5f9e56c,yes,Alpaca: FTV spun off RAL
+GME,GME,2025-10-03,spin_off,Alpaca spin_off 83d8ed5e-8d5a-4021-bf03-552c2b537dfe,yes,Alpaca: GME spun off GME.WS
+HON,HON,2025-10-30,spin_off,Alpaca spin_off 09d778ab-97a9-47ee-9bad-aaa7353323ae,yes,Alpaca: HON spun off SOLS
+DD,DD,2025-11-03,spin_off,Alpaca spin_off a4480242-0951-4793-b024-bc531a2a5caf,yes,Alpaca: DD spun off Q
+NFLX,NFLX,2025-11-17,split_or_spin,Alpaca forward_split d5660152-ba1c-46fd-a525-bb47cf96c0a8,no,"Alpaca: NFLX; forward split record, whole ratio"
+NOW,NOW,2025-12-18,split_or_spin,Alpaca forward_split 54cb334b-3ef5-4733-9494-6efa01f82df0,no,"Alpaca: NOW; forward split record, whole ratio"
+TPL,TPL,2025-12-23,split_or_spin,Alpaca forward_split 4b148d06-4a26-4fd2-a8db-fc8abb2617aa,no,"Alpaca: TPL; forward split record, whole ratio"
+CMCSA,CMCSA,2026-01-05,spin_off,Alpaca spin_off e4131f80-c756-442d-b278-32a15401f42b,yes,Alpaca: CMCSA spun off VSNT
+XRX,XRX,2026-02-09,spin_off,Alpaca spin_off 20564509-56a4-4992-b317-0b1478bf9fb6; Alpaca spin_off eb6bf566-af75-4362-bbe2-2fa4f3a08e6f,yes,Alpaca: XRX spun off XRXDW; Alpaca: XRX spun off XRXDW
+BDX,BDX,2026-02-10,spin_off,Alpaca spin_off 2d714944-6685-4e1e-9b5c-277d276bbe41,yes,Alpaca: BDX spun off WAT
+APTV,APTV,2026-04-01,spin_off,Alpaca spin_off 74278c27-fe65-4a5f-a52b-811b0558d8e1,yes,Alpaca: APTV spun off VGNT
+BKNG,BKNG,2026-04-06,split_or_spin,Alpaca forward_split 504d8fdd-c727-48f1-aeeb-c76530d228bc,no,"Alpaca: BKNG; forward split record, whole ratio"
+CVNA,CVNA,2026-05-08,split_or_spin,Alpaca forward_split 5a09d820-e471-444e-bff2-63695122060e,no,"Alpaca: CVNA; forward split record, whole ratio"
+FDX,FDX,2026-06-01,spin_off,Alpaca spin_off ec9ece1b-bd85-49db-9234-a431ac703c5e,yes,Alpaca: FDX spun off FDXF
+KLAC,KLAC,2026-06-12,split_or_spin,Alpaca forward_split f4b32914-65c9-44f2-9606-90418e2d3603,no,"Alpaca: KLAC; forward split record, whole ratio"
+HON,HON,2026-06-29,spin_off,Alpaca spin_off 87a92cb7-9afb-4814-a146-e3abb46a4fdb,yes,Alpaca: HON spun off HONA
+SPGI,SPGI,2026-07-01,spin_off,Alpaca spin_off d4f8cb93-e10f-4ee9-8484-3ed67053b281,yes,Alpaca: SPGI spun off MBGL
+CRWD,CRWD,2026-07-02,split_or_spin,Alpaca forward_split 040c6d69-f2b6-4cbe-8d51-9e93521ed754,no,"Alpaca: CRWD; forward split record, whole ratio"
+MNST,MNST,2026-08-11,split_or_spin,Alpaca forward_split e639b77a-af3f-411a-878b-fe2b40cff68a,no,"Alpaca: MNST; forward split record, whole ratio"
+APH,APH,2026-09-03,split_or_spin,Alpaca forward_split 37718fa2-c8a7-437d-958a-d762bca815d5,no,"Alpaca: APH; forward split record, whole ratio"
+CTVA,CTVA,2026-10-01,spin_off,Alpaca spin_off 76d237c3-9b37-4f23-a04f-001b16dd28bb,yes,Alpaca: CTVA spun off VYLR
+SNDK,SNDK,2026-11-20,split_or_spin,Alpaca forward_split c87ee742-a99f-4454-9955-918467e2a24e,no,"Alpaca: SNDK; forward split record, whole ratio"
+IP,IP,2026-12-07,spin_off,Alpaca spin_off 7dbc59ac-bf68-4ad8-a912-2c1d4cf96c25,yes,Alpaca: IP spun off SMDS

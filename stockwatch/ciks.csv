@@ -1,0 +1,119 @@
+ticker,cik,company,from,to,note
+AAL,0000006201,American Airlines Group Inc.,,,
+AAPL,0000320193,Apple Inc.,,,
+ABBV,0001551152,AbbVie Inc.,,,
+ABT,0000001800,ABBOTT LABORATORIES,,,
+AET,0001122304,AETNA INC /PA/,,,by hand: not in the current list (acquired 2018); name in cik-lookup-data_2026-12-19.txt; the S&P 500 table's AET; name confirmed in its submissions file of 2026-12-19
+AMD,0000002488,ADVANCED MICRO DEVICES INC,,,
+AMZN,0001018724,AMAZON COM INC,,,
+APTV,0001521332,Aptiv PLC,,,
+AVGO,0001649338,Broadcom Pte. Ltd.,,,"by hand: the ticker's CIK changed: Avago 0001441634 to 2016-02-01, Broadcom Ltd 0001649338 2016-02-02 to 2018-04-03 (both calls), Broadcom Inc 0001730168 from 2018-04-04; the S&P 500 table; name confirmed in its submissions file of 2026-12-19"
+BA,0000012927,BOEING CO,,,
+BAC,0000070858,BANK OF AMERICA CORP /DE/,,,
+BUD,0001668717,Anheuser-Busch InBev SA/NV,,,
+C,0000831001,CITIGROUP INC,,,
+CARR,0001783180,CARRIER GLOBAL Corp,,,
+CAT,0000018230,CATERPILLAR INC,,,
+CBRL,0001067294,"CRACKER BARREL OLD COUNTRY STORE, INC",,,
+CBS,0000813828,CBS CORP,,,"by hand: not in the current list; CBS Corp, later ViacomCBS and Paramount Global, one CIK; name in cik-lookup-data_2026-12-19.txt; name confirmed in its submissions file of 2026-12-19"
+CCL,0000815097,Carnival Corp Ltd.,,,
+CLF,0000764065,CLEVELAND-CLIFFS INC.,,,
+CMCSA,0001166691,COMCAST CORP,,,
+CVS,0000064803,CVS HEALTH Corp,,,
+CVX,0000093410,CHEVRON CORP,,,
+DAL,0000027904,"DELTA AIR LINES, INC.",,,
+DB,0001159508,DEUTSCHE BANK AKTIENGESELLSCHAFT,,,
+DD,0001666700,"DuPont de Nemours, Inc.",,,the one call (2020) is DuPont de Nemours; before 2017-09-01 DD was E. I. du Pont 0000030554; name confirmed in its submissions file of 2026-12-19
+DE,0000315189,DEERE & CO,,,
+DIS,0001001039,WALT DISNEY CO/,,2019-03-19,"by hand: the old Walt Disney Co until the new parent's 8-K12B of 2019-03-20 (its own 25-NSE that day, 15-12B 2019-04-01; now TWDC Enterprises 18 Corp.); 29 calls; name confirmed in its submissions file of 2026-12-19"
+DIS,0001744489,Walt Disney Co,2019-03-20,,the new Walt Disney Co (TWDC Holdco 613) from its 8-K12B of 2019-03-20; 127 calls; name confirmed in its submissions file of 2026-12-19
+DJT,0001849635,Trump Media & Technology Group Corp.,,,
+DWAC,0001849635,DIGITAL WORLD ACQUISITION CORP.,,,"by hand: not in the current list; Digital World, renamed Trump Media & Technology Group on 2024-03-22, trading as DJT from 2024-03-26, one CIK; name in cik-lookup-data_2026-12-19.txt; name confirmed in its submissions file of 2026-12-19"
+F,0000037996,FORD MOTOR CO,,,
+FB,0001326801,FACEBOOK INC,,,"by hand: not in the current list; Facebook, renamed Meta Platforms (META), one CIK; name confirmed in its submissions file of 2026-12-19"
+FCAU,0001605484,FIAT CHRYSLER AUTOMOBILES N.V.,,,"by hand: not in the current list; FCA, renamed Stellantis (STLA), one CIK; name confirmed in its submissions file of 2026-12-19"
+FDX,0001048911,FEDEX CORP,,,
+FOXA,0001308161,"TWENTY-FIRST CENTURY FOX, INC.",,2019-03-18,by hand: 21st Century Fox until Fox Corp's distribution on 2019-03-19 (Fox Corp 8-K 0001193125-19-079678; 21CF's 25-NSE 2019-03-20); 182 calls; name confirmed in its submissions file of 2026-12-19
+FOXA,0001754301,Fox Corp,2019-03-19,,Fox Corp from 2019-03-19: 21CF distributed Fox Corp at 7:25 a.m. that day and its regular-way trading began then (Fox Corp 8-K 0001193125-19-079678); 970 calls; name confirmed in its submissions file of 2026-12-19
+GE,0000040545,GENERAL ELECTRIC CO,,,
+GFS,0001709048,GLOBALFOUNDRIES Inc.,,,
+GILD,0000882095,"GILEAD SCIENCES, INC.",,,
+GLW,0000024741,CORNING INC /NY,,,
+GM,0001467858,General Motors Co,,,
+GOOGL,0001652044,Alphabet Inc.,,,
+GS,0000886982,GOLDMAN SACHS GROUP INC,,,
+GT,0000042582,GOODYEAR TIRE & RUBBER CO /OH/,,,
+HD,0000354950,"HOME DEPOT, INC.",,,
+HOG,0000793952,"HARLEY-DAVIDSON, INC.",,,
+HON,0000773840,HONEYWELL INTERNATIONAL INC,,,
+HUM,0000049071,HUMANA INC,,,
+IBM,0000051143,INTERNATIONAL BUSINESS MACHINES CORP,,,
+INTC,0000050863,INTEL CORP,,,
+JNJ,0000200406,JOHNSON & JOHNSON,,,
+JPM,0000019617,JPMORGAN CHASE & CO,,,
+JWN,0000072333,NORDSTROM INC,,,by hand: not in the current list (taken private 2025); the S&P 500 table's JWN; name confirmed in its submissions file of 2026-12-19
+KO,0000021344,COCA COLA CO,,,
+KVUE,0001944048,Kenvue Inc.,,,by hand: not in the current list; the S&P 500 table's KVUE; name confirmed in its submissions file of 2026-12-19
+LHX,0000202058,"L3HARRIS TECHNOLOGIES, INC. /DE/",,,
+LLY,0000059478,ELI LILLY & Co,,,
+LMT,0000936468,LOCKHEED MARTIN CORP,,,
+LUV,0000092380,SOUTHWEST AIRLINES CO,,,
+M,0000794367,"Macy's, Inc.",,,
+MCD,0000063908,MCDONALDS CORP,,,
+META,0001326801,"Meta Platforms, Inc.",,,
+MMM,0000066740,3M CO,,,
+MRK,0000310158,"Merck & Co., Inc.",,,
+MRNA,0001682852,"Moderna, Inc.",,,
+MS,0000895421,MORGAN STANLEY,,,
+MSFT,0000789019,MICROSOFT CORP,,,
+MU,0000723125,MICRON TECHNOLOGY INC,,,
+NAV,0000808450,NAVISTAR INTERNATIONAL CORP,,,by hand: not in the current list (acquired 2021); name in cik-lookup-data_2026-12-19.txt; name confirmed in its submissions file of 2026-12-19
+NFLX,0001065280,NETFLIX INC,,,
+NKE,0000320187,"NIKE, Inc.",,,
+NMAX,0002026478,Newsmax Inc.,,,
+NOC,0001133421,NORTHROP GRUMMAN CORP /DE/,,,
+NVDA,0001045810,NVIDIA CORP,,,
+NVS,0001114448,NOVARTIS AG,,,
+NWSA,0001564708,NEWS CORP,,,
+NXST,0001142417,"NEXSTAR MEDIA GROUP, INC.",,,
+NYT,0000071691,NEW YORK TIMES CO,,,
+PARA,0000813828,PARAMOUNT GLOBAL,,,"by hand: the current list gives PARA to Parabolic Technologies (0001826011), a reused symbol; Paramount Global is the CBS CIK; the S&P 500 table's PARA; name confirmed in its submissions file of 2026-12-19"
+PFE,0000078003,PFIZER INC,,,
+PLTR,0001321655,Palantir Technologies Inc.,,,
+PSKY,0002041610,PARAMOUNT SKYDANCE CORP,,,by hand: not in the current list; name in cik-lookup-data_2026-12-19.txt; the S&P 500 table's PSKY; name confirmed in its submissions file of 2026-12-19
+PYPL,0001633917,"PayPal Holdings, Inc.",,,
+QCOM,0000804328,QUALCOMM INC/DE,,,
+RCL,0000884887,ROYAL CARIBBEAN CRUISES LTD,,,
+RTX,0000101829,RTX Corp,,,
+RUM,0001830081,RUM Group Inc.,,,
+RXN,0001439288,REXNORD CORP,,,"by hand: not in the current list; Rexnord, later Zurn Elkay Water Solutions; cik-lookup-data_2026-12-19.txt lists three Rexnord CIKs, this is the one later named Zurn; name confirmed in its submissions file of 2026-12-19"
+SBGI,0000912752,SINCLAIR BROADCAST GROUP INC,,,"by hand: the current list gives Sinclair, Inc. 0001971213, the holding company from 2023; all 3 calls (2018) are before, under Sinclair Broadcast Group; name in cik-lookup-data_2026-12-19.txt; name confirmed in its submissions file of 2026-12-19"
+SBUX,0000829224,STARBUCKS CORP,,,
+SRE,0001032208,SEMPRA,,,
+STLA,0001605484,Stellantis N.V.,,,
+STLD,0001022671,STEEL DYNAMICS INC,,,
+T,0000732717,AT&T INC.,,,
+TGNA,0000039899,TEGNA INC,,,by hand: not in the current list; the S&P 500 table's TGNA; name confirmed in its submissions file of 2026-12-19
+TGT,0000027419,TARGET CORP,,,
+TM,0001094517,TOYOTA MOTOR CORP/,,,
+TMO,0000097745,THERMO FISHER SCIENTIFIC INC.,,,
+TMUS,0001283699,"T-Mobile US, Inc.",,,
+TRI,0001075124,THOMSON REUTERS CORP /CAN/,,,
+TSLA,0001318605,"Tesla, Inc.",,,
+TSM,0001046179,TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD,,,
+TWTR,0001418091,"TWITTER, INC.",,,by hand: not in the current list (taken private 2022); the S&P 500 table's TWTR; name confirmed in its submissions file of 2026-12-19
+TWX,0001105705,TIME WARNER INC.,,,"by hand: not in the current list (acquired 2018, now Warner Media LLC); the S&P 500 table's TWX; name confirmed in its submissions file of 2026-12-19"
+UBER,0001543151,"Uber Technologies, Inc",,,
+UPS,0001090727,UNITED PARCEL SERVICE INC,,,
+UTX,0000101829,UNITED TECHNOLOGIES CORP /DE/,,,"by hand: not in the current list; United Technologies, renamed RTX, one CIK; name confirmed in its submissions file of 2026-12-19"
+V,0001403161,VISA INC.,,,
+VG,0002007855,"Venture Global, Inc.",,,
+VIAC,0000813828,VIACOMCBS INC.,,,"by hand: not in the current list; ViacomCBS, the CBS CIK renamed; name in cik-lookup-data_2026-12-19.txt; name confirmed in its submissions file of 2026-12-19"
+VSNT,0002067876,"Versant Media Group, Inc.",,,
+VZ,0000732712,VERIZON COMMUNICATIONS INC,,,
+WBD,0001437107,"Warner Bros. Discovery, Inc.",,,"by hand: not in the current list; the S&P 500 table's WBD; Form 25 filed 2026-10-06 and nothing after 2026-10-16, so its 3 calls after that (2026-10-26 to 2026-11-25) have no listed company; name confirmed in its submissions file of 2026-12-19"
+WFC,0000072971,WELLS FARGO & COMPANY/MN,,,
+WKHS,0001425287,Workhorse Group Inc.,,,
+WMT,0000104169,Walmart Inc.,,,
+X,0001163302,UNITED STATES STEEL CORP,,,by hand: not in the current list (acquired 2025); name in cik-lookup-data_2026-12-19.txt; name confirmed in its submissions file of 2026-12-19
+XOM,0000034088,EXXON MOBIL CORP,,,"by hand: the current list gives ExxonMobil Holdings 0002115436, the parent from 2026-07-01; all 8 calls are before, under Exxon Mobil Corp; the S&P 500 table; name confirmed in its submissions file of 2026-12-19"
